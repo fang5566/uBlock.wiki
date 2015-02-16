@@ -57,22 +57,22 @@ ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求�
 
 Note that the results above are the tail end of running the [reference benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark), except `wait` set to 15, and `repeat` set to 1.  ABP 和 µBlock 都开启了 _EasyList_、_EasyPrivacy_、_"Peter Lowe’s Ad server list"_ 和 _"Malware domains"_ 规则列表。此外 ABP 关闭了_"可接受的广告"_功能，µBlock 使用的是默认设置。
 
-处理器对测试结果的影响很大，我用的是 3.4 GHz 主频的四核 i5-3xxxK CPU 来执行基准测试。
+处理器对测试结果的影响很大，我用的是 3.4 GHz 主频的四核 i5-3xxxK CPU 执行基准测试。
 
 ### 打开网页时增加的内存占用值
 
-Extensions have their own memory footprint, but they also cause increased memory footprint in web pages. Below you can see the added memory footprint in a very simple web page, [Hacker News](https://news.ycombinator.com/). First screenshot is when no extension at all is used, so consider it as the reference memory footprint for this web page, other screenshots show the increased memory footprint caused by each extension. The browser was left on idle after loading the page in order to allow the garbage collector to kick in.
+扩展本身会占用内存，但在打开网页后还会产生额外的内存占用。下面显示的是打开一个非常简单的网页 [Hacker News](https://news.ycombinator.com/) 时增加的内存占用值。第一幅图显示的是不安装任何扩展时所占用的内存，所以可以将它视作该网页所占用内存的参考值。其余两幅图是两个扩展各自额外增加的内存占用。网页载入后浏览器保持空闲状态以便垃圾回收功能自动运行。
 
-**No extension:**<br>
+**不安装扩展：**<br>
 ![No extension](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-alone.png)
 
-**Adblock Plus:**<br>
+**Adblock Plus：**<br>
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-abp.png)
 
-**µBlock:**<br>
+**µBlock：**<br>
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-ublock.png)
 
-Now keep in mind this is the added footprint for a very simple web page which has no embedded frames. You can multiply the added footprint on the main page by the number of frames embedded on a page, so page with frames can end up consuming a _lot_ more memory than they would have otherwise. For instance, a very simple web page with a couple of `iframe` in it, [The Acid3 Test](http://acid3.acidtests.org/):
+别忘了这还是打开一个没有任何框架嵌入的简单网页时增加的内存占用值。You can multiply the added footprint on the main page by the number of frames embedded on a page, 所以有框架嵌入的页面会额外增加大量内存占用，比如这个 [Acid3 的测试页](http://acid3.acidtests.org/)，它在一个非常简单的网页中嵌入了几个`iframe`：
 
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/acid3test-mem.png)<br>
 <sup>Added memory footprint: Left = no extension. Middle = Adblock Plus. Right = µBlock.</sup>
