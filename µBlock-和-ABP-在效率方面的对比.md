@@ -3,7 +3,7 @@
 - [自身内存占用值](#自身内存占用值)
 - [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的-cpu-开销)
 - [打开网页时增加的内存占用值](#打开网页时增加的内存占用值)
-- [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
+- [打开网页时增加的 CPU 开销](#打开网页时增加的-cpu-开销)
 
 顺便说一下，我I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
 
@@ -72,14 +72,14 @@ Note that the results above are the tail end of running the [reference benchmark
 **µBlock：**<br>
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-ublock.png)
 
-别忘了这还是打开一个没有任何框架嵌入的简单网页时增加的内存占用值。You can multiply the added footprint on the main page by the number of frames embedded on a page, 所以有框架嵌入的页面会额外增加大量内存占用，比如这个 [Acid3 的测试页](http://acid3.acidtests.org/)，它在一个非常简单的网页中嵌入了几个`iframe`：
+别忘了这还是打开一个没有任何框架嵌入的简单网页时增加的内存占用值，嵌入了多少个框架就会增加多少倍内存占用，所以有框架嵌入的页面会额外增加大量内存占用，比如这个 [Acid3 的测试页](http://acid3.acidtests.org/)，它在一个非常简单的网页中嵌入了几个 `iframe`：
 
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/acid3test-mem.png)<br>
-<sup>Added memory footprint: Left = no extension. Middle = Adblock Plus. Right = µBlock.</sup>
+<sup>增加的内存占用值：左边是不安装扩展，中间是 Adblock Plus，右边是 µBlock。</sup>
 
 A good stress test which further demonstrate this is the [infamous vim test](https://github.com/gorhill/httpswitchboard/wiki/Adblock-Plus-memory-consumption).
 
-##### µBlock vs. Adblock: memory usage differential during reference benchmark
+##### µBlock 和 Adblock 在参考基准测试中的内存占用值对比
 
 ![µBlock vs. Adblock: memory usage differential during reference benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
 
@@ -89,7 +89,7 @@ The vertical axis represents MB. The horizontal axis is time in seconds, and the
 
 The blue area represents how much more ABP itself consumes more memory than µBlock. The orange area represents how much more ABP causes the web pages themselves to consume more memory. ABP systematically causes web pages to consume more memory, and often quite a lot, north of 100 MB for some sites. This kind of added short term memory overhead is not cheap, as it also means the CPU is working harder.
 
-### Added CPU overhead to web pages
+### 打开网页时增加的 CPU 开销
 
 This is the benchmarks comparing CPU usage in the background page when loading [si.com](http://www.si.com) ten times (so you can shift one decimal to the left for per page figures). Each page load was triggered after the previous page load completed.
 
