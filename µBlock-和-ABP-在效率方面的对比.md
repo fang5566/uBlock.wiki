@@ -5,7 +5,7 @@
 - [打开网页时增加的内存占用值](#打开网页时增加的内存占用值)
 - [打开网页时增加的 CPU 开销](#打开网页时增加的-cpu-开销)
 
-顺便说一下，我I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
+顺便说一下，我在这里要对一个常常出现的天真想法进行澄清，那就是：[Adblock Edge 使用的是 Adblock Plus 的过滤引擎](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png)，所以它**不会**比 ABP 更高效。
 
 ### 自身内存占用值
 
