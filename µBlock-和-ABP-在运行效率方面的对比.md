@@ -101,7 +101,7 @@ ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求�
 
 同时 μBlock 在运行 content 脚本时的工作量也与网页复杂度成比例。正是因为在打开这么臃肿的网页时 µBlock 都能比 ABP 更高效地使用 CPU，所以这个测试反映的也只是 μBlock 的最差情况，可以说 μBlock 执行元素隐藏功能的效率是 ABP 的 2 到 3 倍。
 
-### 相关的 wiki 页面
+### 相关 wiki 页面
 
 - [Counterarguments: Who care about efficiency, I have 8 GB](https://github.com/gorhill/uBlock/wiki/Counterarguments#who-care-about-efficiency-i-have-8-gb)
 - [Net request filtering efficiency: HTTP Switchboard vs. Adblock Plus](https://github.com/gorhill/httpswitchboard/wiki/Net-request-filtering-efficiency:-HTTP-Switchboard-vs.-Adblock-Plus)
