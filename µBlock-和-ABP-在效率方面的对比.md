@@ -1,6 +1,6 @@
 本篇文章从多角度图文对比两者的运行效率。Each extension were tested alone, as the only extension present. Benchmarking was performed with Chromium on Linux Mint 64-bit.
 
-- [Own memory footprint](#own-memory-footprint)
+- [Own memory footprint](#自身内存占用值)
 - [Added CPU overhead to each net request](#added-cpu-overhead-to-each-net-request)
 - [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
