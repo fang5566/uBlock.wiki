@@ -91,15 +91,15 @@ A good stress test which further demonstrate this is the [infamous vim test](htt
 
 ### 打开网页时增加的 CPU 开销
 
-这是一个通过在后台载入 [si.com](http://www.si.com)十次来统计 CPU 占用情况的基准测试 (so you can shift one decimal to the left for per page figures).下一个页面都在上一个页面载入完毕后再开始载入。
+这是一个通过在后台载入 [si.com](http://www.si.com) 10 次来统计 CPU 占用的基准测试（所以如果要按单个网页来算只要将数值小数点左移一位即可） (so you can shift one decimal to the left for per page figures)。每个页面都在上一个页面载入完毕后再开始载入。
 
-**上面一张图** Adblock Plus 1.8.3  **下面一张图** µBlock 0.5.1.0
+**上面一张图**：Adblock Plus 1.8.3  **下面一张图**：µBlock 0.5.1.0
 
 ![CPU benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/bgpage-cpu-si.comx10.png)
 
-I did measure CPU usage for content scripts (above benchmarks are for background pages), but given the web page used for the benchmark is quite a bloated one, the useful figures were drowned in a sea of noise. But the fact that ABP inserts 14,000+ CSS rules caused the CPU to used be much more than µBlock (2-3 to 1 ratio) when comparing content script CPU usage (again, above is background page CPU usage).
+我也同时测量了运行 content 脚本时的 CPU 占用（上面的测试是后台打开网页），但由于测试所用的页面比较臃肿，无法从大量干扰数据中得出有用的数值。不过实际上 ABP 需要插入 14,000 多条 CSS 规则，这导致 content 脚本的 CPU 占用会达到 µBlock 的 2 到 3 倍（再次重申，上面的是指后台打开网页时的 CPU 占用）。
 
-Also, the amount of work µBlock does in its content scripts is proportional to the complexity of a web page. So given µBlock did much better CPU-wise than ABP in its content script for such a bloated web site means it was a worst-case scenario for µBlock, and yet it did its job of hiding elements between 2 and 3 times faster.
+同时 μBlock 在运行 content 脚本时的工作量也与网页复杂度成比例。So given µBlock did much better CPU-wise than ABP in its content script for such a bloated web site means it was a worst-case scenario for µBlock, and yet it did its job of hiding elements between 2 and 3 times faster.
 
 ### 相关的 wiki 页面
 
