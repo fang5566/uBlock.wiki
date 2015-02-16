@@ -1,7 +1,7 @@
 本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试是在 64 位 Linux Mint 系统的Chromium 版本中运行的。
 
 - [自身内存占用值](#自身内存占用值)
-- [Added CPU overhead to each net request](#added-cpu-overhead-to-each-net-request)
+- [Added 处理网络请求所增加的 CPU 开销](#处理网络请求所增加的 CPU 开销)
 - [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
 
@@ -9,7 +9,7 @@
 
 ### 自身内存占用值
 
-下面的截图显示的是通过一个相当[苛刻的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 μBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对内存进行垃圾回收 -- 这步非常重要，因为不这么做的话得出的内存值就不太可信。
+下面的截图显示的是通过一个相当[严苛的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 μBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对内存进行垃圾回收 -- 这步非常重要，因为不这么做的话得出的内存占用值就不太可信。
 
 ##### Adblock Plus
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-own-mem.png)
@@ -17,9 +17,9 @@
 ##### µBlock
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-own-mem.png)
 
-Both extensions had _EasyList_, _EasyPrivacy_, _Peter Lowe's Ad Server_ list, and malware protection (there are more filters in µBlock for this last one).
+两个扩展都开启了 _EasyList_、_EasyPrivacy_、_Peter Lowe's Ad Server_ 列表和恶意软件防护规则(there are more filters in µBlock for this last one)。
 
-### Added CPU overhead to each net request
+### 处理网络请求所增加的 CPU 开销
 
 <sup>Last updated on: 30 January 2015.</sup>
 
