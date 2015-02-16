@@ -83,7 +83,7 @@ ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求�
 
 ![µBlock vs. Adblock: memory usage differential during reference benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
 
-上图大致是用来形容 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**额外内存** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
+上图大致是用来形容 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**内存增量** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
 
 纵轴以 MB 为单位显示内存占用值，横轴是以秒为单位显示时间，而数据是在播放[这个视频](https://www.youtube.com/watch?v=DKM78oV_ftg)时提取出的（请将该视频视作原始数据 -- [这是它对应的 spreadsheet 文件](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods)，有疑问时还可以查看这个文件）。
 
