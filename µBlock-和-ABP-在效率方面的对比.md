@@ -1,7 +1,7 @@
 本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试是在 64 位 Linux Mint 系统的Chromium 版本中运行的。
 
 - [自身内存占用值](#自身内存占用值)
-- [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的 CPU 开销)
+- [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的-CPU-开销)
 - [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
 
