@@ -23,9 +23,9 @@
 
 <sup>Last updated on: 30 January 2015.</sup>
 
-ABP and µBlock need to evaluate the URL of each net request against their dictionary of filters, and eventually tell the waiting browser whether the request should be cancelled or not. Since the browser is waiting for an answer, this is a time critical part and determining whether the request should be allowed or not must be done as fast as possible.
+ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
 
-Below are the average time it takes for each extension to handle a net request in their respective `chrome.webRequest.onBeforeRequest` handler, using the same [benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark).
+下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest`来处理一条网络请求时所花费的平均时间（基于同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
 
 ##### Adblock Plus 1.8.10
 
