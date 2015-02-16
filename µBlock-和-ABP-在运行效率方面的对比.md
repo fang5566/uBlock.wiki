@@ -53,7 +53,7 @@ ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求�
     µBlock> onBeforeRequest: 0.129 毫秒 (9324 个样本)
     µBlock> onBeforeRequest: 0.129 毫秒 (9329 个样本)
 
-##### Methodology
+##### 测试说明
 
 请注意上述结果都是除了 `wait` 等待时间设为 15，`repeat` 重复次数设为 1 以外完整运行[参考基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)后得出的。ABP 和 µBlock 都开启了 _EasyList_、_EasyPrivacy_、_"Peter Lowe’s Ad server list"_ 和 _"Malware domains"_ 规则列表。此外 ABP 关闭了_"可接受的广告"_功能，µBlock 使用的是默认设置。
 
