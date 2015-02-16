@@ -83,17 +83,17 @@ A good stress test which further demonstrate this is the [infamous vim test](htt
 
 ![µBlock vs. Adblock: memory usage differential during reference benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
 
-Above picture gives an overview of how much more memory Adblock Plus consumes over µBlock. It represents the **extra memory** ABP consumes relative to µBlock -- so essentially µBlock is the horizontal axis. If memory consumption of ABP and µBlock were exactly the same, there would be no graph. The [reference benchmark](/gorhill/uBlock/wiki/Reference-benchmark) was used, which consists of visiting 60 front pages of high traffic web sites.
+上图大致是用来形容 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**额外内存** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。The [reference benchmark](/gorhill/uBlock/wiki/Reference-benchmark) was used, which consists of visiting 60 front pages of high traffic web sites.
 
-The vertical axis represents MB. The horizontal axis is time in seconds, and the data was tediously extracted from [this video](https://www.youtube.com/watch?v=DKM78oV_ftg) (consider the video to be the raw data -- [here is the spreadsheet](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods) so people can double check in doubt).
+纵轴以 MB 为单位显示内存占用值，横轴是以秒为单位显示时间，而数据是在播放[这个视频](https://www.youtube.com/watch?v=DKM78oV_ftg)时提取出的（请将该视频视作原始数据 -- [这是它对应的 spreadsheet 文件](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods)，有疑问时还可以查看这个文件）。
 
-The blue area represents how much more ABP itself consumes more memory than µBlock. The orange area represents how much more ABP causes the web pages themselves to consume more memory. ABP systematically causes web pages to consume more memory, and often quite a lot, north of 100 MB for some sites. This kind of added short term memory overhead is not cheap, as it also means the CPU is working harder.
+蓝色区域表示 ABP 本身比起 μBlock 多占用的内存，而橙色区域表示 ABP 导致网页打开时多占用多少内存。ABP 会导致网页系统性地消耗更多内存，在打开某些网站时常常会多达 100MB。This kind of added short term memory overhead is not cheap, as it also means the CPU is working harder.
 
 ### 打开网页时增加的 CPU 开销
 
-This is the benchmarks comparing CPU usage in the background page when loading [si.com](http://www.si.com) ten times (so you can shift one decimal to the left for per page figures). Each page load was triggered after the previous page load completed.
+这是一个通过在后台载入 [si.com](http://www.si.com)十次来统计 CPU 占用情况的基准测试 (so you can shift one decimal to the left for per page figures).下一个页面都在上一个页面载入完毕后再开始载入。
 
-**Top:** Adblock Plus 1.8.3. **Bottom:** µBlock 0.5.1.0.
+**上面一张图** Adblock Plus 1.8.3  **下面一张图** µBlock 0.5.1.0
 
 ![CPU benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/bgpage-cpu-si.comx10.png)
 
@@ -101,7 +101,7 @@ I did measure CPU usage for content scripts (above benchmarks are for background
 
 Also, the amount of work µBlock does in its content scripts is proportional to the complexity of a web page. So given µBlock did much better CPU-wise than ABP in its content script for such a bloated web site means it was a worst-case scenario for µBlock, and yet it did its job of hiding elements between 2 and 3 times faster.
 
-### Related wiki pages
+### 相关的 wiki 页面
 
 - [Counterarguments: Who care about efficiency, I have 8 GB](https://github.com/gorhill/uBlock/wiki/Counterarguments#who-care-about-efficiency-i-have-8-gb)
 - [Net request filtering efficiency: HTTP Switchboard vs. Adblock Plus](https://github.com/gorhill/httpswitchboard/wiki/Net-request-filtering-efficiency:-HTTP-Switchboard-vs.-Adblock-Plus)
