@@ -25,33 +25,33 @@
 
 ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
 
-下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest`来处理一条网络请求时所花费的平均时间（基于同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
+下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求时所花费的平均时间（基于同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
 
 ##### Adblock Plus 1.8.10
 
-    ABP> onBeforeRequest: 0.425 ms (9141 samples)
-    ABP> onBeforeRequest: 0.423 ms (9230 samples)
-    ABP> onBeforeRequest: 0.423 ms (9233 samples)
-    ABP> onBeforeRequest: 0.423 ms (9310 samples)
-    ABP> onBeforeRequest: 0.423 ms (9390 samples)
-    ABP> onBeforeRequest: 0.423 ms (9477 samples)
-    ABP> onBeforeRequest: 0.423 ms (9524 samples)
-    ABP> onBeforeRequest: 0.422 ms (9687 samples)
-    ABP> onBeforeRequest: 0.421 ms (9704 samples)
-    ABP> onBeforeRequest: 0.421 ms (9861 samples)
+    ABP> onBeforeRequest: 0.425 毫秒 (9141 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9230 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9233 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9310 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9390 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9477 个样本)
+    ABP> onBeforeRequest: 0.423 毫秒 (9524 个样本)
+    ABP> onBeforeRequest: 0.422 毫秒 (9687 个样本)
+    ABP> onBeforeRequest: 0.421 毫秒 (9704 个样本)
+    ABP> onBeforeRequest: 0.421 毫秒 (9861 个样本)
 
 ##### µBlock 0.8.7.0
 
-    µBlock> onBeforeRequest: 0.131 ms (8664 samples)
-    µBlock> onBeforeRequest: 0.131 ms (8763 samples)
-    µBlock> onBeforeRequest: 0.131 ms (8839 samples)
-    µBlock> onBeforeRequest: 0.130 ms (8914 samples)
-    µBlock> onBeforeRequest: 0.131 ms (8988 samples)
-    µBlock> onBeforeRequest: 0.131 ms (9033 samples)
-    µBlock> onBeforeRequest: 0.130 ms (9192 samples)
-    µBlock> onBeforeRequest: 0.130 ms (9206 samples)
-    µBlock> onBeforeRequest: 0.129 ms (9324 samples)
-    µBlock> onBeforeRequest: 0.129 ms (9329 samples)
+    µBlock> onBeforeRequest: 0.131 毫秒 (8664 个样本)
+    µBlock> onBeforeRequest: 0.131 毫秒 (8763 个样本)
+    µBlock> onBeforeRequest: 0.131 毫秒 (8839 个样本)
+    µBlock> onBeforeRequest: 0.130 毫秒 (8914 个样本)
+    µBlock> onBeforeRequest: 0.131 毫秒 (8988 个样本)
+    µBlock> onBeforeRequest: 0.131 毫秒 (9033 个样本)
+    µBlock> onBeforeRequest: 0.130 毫秒 (9192 个样本)
+    µBlock> onBeforeRequest: 0.130 毫秒 (9206 个样本)
+    µBlock> onBeforeRequest: 0.129 毫秒 (9324 个样本)
+    µBlock> onBeforeRequest: 0.129 毫秒 (9329 个样本)
 
 ##### Methodology
 
