@@ -1,8 +1,8 @@
-本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试是在 64 位 Linux Mint 系统的Chromium 版本中运行的。
+本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试运行于 64 位 Linux Mint 系统的 Chromium 浏览器。
 
 - [自身内存占用值](#自身内存占用值)
 - [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的-cpu-开销)
-- [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
+- [打开网页时增加的内存占用值](#打开网页时增加的内存占用值)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
 
 顺便说一下，我I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
@@ -55,11 +55,11 @@ ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求�
 
 ##### Methodology
 
-Note that the results above are the tail end of running the [reference benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark), except `wait` set to 15, and `repeat` set to 1. Both ABP and µBlock set to use _EasyList_, _EasyPrivacy_, _"Peter Lowe’s Ad server list"_, _"Malware domains"_. ABP-specific: _"Acceptable ads"_ disabled. µBlock-specific: default settings.
+Note that the results above are the tail end of running the [reference benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark), except `wait` set to 15, and `repeat` set to 1.  ABP 和 µBlock 都开启了 _EasyList_、_EasyPrivacy_、_"Peter Lowe’s Ad server list"_ 和 _"Malware domains"_ 规则列表。此外 ABP 关闭了_"可接受的广告"_功能，µBlock 使用的是默认设置。
 
-The results depend heavily on the processor: I benchmarked on an i5-3xxxK CPU @ 3.4 GHz x 4.
+处理器对测试结果的影响很大，我用的是 3.4 GHz 主频的四核 i5-3xxxK CPU 来执行基准测试。
 
-### Added memory footprint to web pages
+### 打开网页时增加的内存占用值
 
 Extensions have their own memory footprint, but they also cause increased memory footprint in web pages. Below you can see the added memory footprint in a very simple web page, [Hacker News](https://news.ycombinator.com/). First screenshot is when no extension at all is used, so consider it as the reference memory footprint for this web page, other screenshots show the increased memory footprint caused by each extension. The browser was left on idle after loading the page in order to allow the garbage collector to kick in.
 
