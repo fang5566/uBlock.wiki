@@ -1,15 +1,15 @@
-本篇文章从多角度图文对比两者的运行效率。Each extension were tested alone, as the only extension present. Benchmarking was performed with Chromium on Linux Mint 64-bit.
+本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试是在 64 位 Linux Mint 系统的Chromium 版本中运行的。
 
-- [Own memory footprint](#自身内存占用值)
+- [自身内存占用值](#自身内存占用值)
 - [Added CPU overhead to each net request](#added-cpu-overhead-to-each-net-request)
 - [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
 
-By the way, I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
+顺便说一下，我I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
 
 ### 自身内存占用值
 
-These screenshots show the memory footprint of ABP and µBlock _after_ they have gone through this rather [demanding benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark). Once the benchmark was completed, I forced the browser to garbage collect the memory in each extension by clicking the trash icon (in dev console) a couple of times -- this is an _important step_, or else the shown memory footprint is not too reliable.
+下面的截图显示的是通过一个相当[苛刻的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 μBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对内存进行垃圾回收 -- 这步非常重要，因为不这么做的话得出的内存值就不太可信。
 
 ##### Adblock Plus
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-own-mem.png)
