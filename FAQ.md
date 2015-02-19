@@ -1,6 +1,6 @@
 Collection of questions which have been asked, along with the answer I provided, or I would have provided.
 
-#### Does it block Youtube ads?
+#### 能用来屏蔽 Youtube 的广告吗？
 
 If there are filters to block Youtube ads in EasyList, then yes, it will block Youtube ads.
 
