@@ -1,6 +1,6 @@
 Collection of questions which have been asked, along with the answer I provided, or I would have provided.
 
-#### 能用来屏蔽 Youtube 的广告吗？
+#### 能屏蔽 Youtube 的广告吗？
 
 如果 EasyList 有这样的规则，我们就能屏蔽 Youtube 的广告。
 
@@ -45,6 +45,6 @@ Collection of questions which have been asked, along with the answer I provided,
 
 其实 µBlock 挺稳定的。版本号主要是便于区分不同的版本，此外别无他用。
 
-#### YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）
+#### 有YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）吗？
 
-These filter lists do not come with a Creative Common license, thus µBlock is not shipping with these lists. But you can add them manually as custom filter lists. You can find URLs to various external lists on this pahe: [Filter lists from around the web](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web).
+这些规则列表没有标明符合 Creative Common license，所以 µBlock 是不会自带这些规则列表的，不过你可以在自定义规则列表那里手动添加。你可以在这里找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web)。
