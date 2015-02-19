@@ -31,8 +31,8 @@
 
 #### "µBlock 比 Ghostery 或 Disconnec 更节省内存。"
 
-No it doesn't. Last time I checked, µBlock has a larger memory footprint than both 
-[Ghostery](https://www.ghostery.com) and [Disconnect](/disconnectme/disconnect). That's for their own memory footprint. I didn't look into their contributions to the memory footprint added to each web page.
+不会，之前我测试过，μBlock 比
+[Ghostery](https://www.ghostery.com) 和 [Disconnect](/disconnectme/disconnect) 都要占内存。不过这只是针对扩展本身占用的内存来说，我没测过它们在打开网页后的内存占用。
 
 Regarding CPU footprint, I don't know, I didn't measure yet (maybe I will), but my hunch at this point is that the CPU overhead is higher than that of µBlock. I did run [CPU benchmark a very long time ago](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F), and this was the case -- but after such a long time, I have to assume things have changed and I would need to benchmark again -- a time-consuming task.
 
