@@ -4,10 +4,10 @@
 
 #### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
 
-µBlock also parse _EasyList_, _EasyPrivacy_, _Malware domains_ lists, 
-and _Peter Lowes's Ad server_ list out of the box and yet uses less than half the 
-memory of [Adblock Plus](https://adblockplus.org/) ("ABP"), which is itself much more efficient than 
-[AdBlock](https://getadblock.com/) (at least this is what I have measured on Chromium-based browsers).
+µBlock 默认也启用 _EasyList_、_EasyPrivacy_、_Malware domains_、
+和 _Peter Lowes's Ad server_ 规则列表，但消耗的内存仅有 
+ [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，也比 
+[AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的）。
 
 #### "µBlock 囊括了 ABP 的所有功能！"
 
