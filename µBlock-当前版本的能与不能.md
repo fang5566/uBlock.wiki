@@ -4,31 +4,30 @@
 
 #### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
 
-µBlock 默认也启用 _EasyList_、_EasyPrivacy_、_Malware domains_、
-和 _Peter Lowes's Ad server_ 规则列表，但消耗的内存仅有 
+µBlock 默认也启用 _EasyList_、_EasyPrivacy_、_Malware domains_、和 _Peter Lowes's Ad server_ 规则列表，但消耗的内存仅有 
  [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，也比 
-[AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的）。
+[AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的。
 
 #### "µBlock 囊括了 ABP 的所有功能！"
 
-µBlock is its own thing, it doesn't try to be Adblock Plus or any other.
+µBlock 做的是自己，并不想成为像 Adblock Plus 或其他一样的存在。
 
-The `$document` filter option is not supported, see [issue #405](https://github.com/gorhill/uBlock/issues/405). At time of writing, I see 10 such filters in _EasyList_.
+我们不支持 `$document` 规则选项，参见 [issue #405](https://github.com/gorhill/uBlock/issues/405)。在我写作本文时，我看到 _EasyList_ 里有 10 条这样的规则。
 
-**Read carefully:** Not supporting `$document` filter option has absolutely **nothing** to do with µBlock being more efficient than ABP. It's a principle thing: the purpose of the `$document` filter option is to disable a blocker on a specific site. I do not want µBlock to submit itself to 3rd-party filter lists for when it should completely disable it self.
+**请仔细阅读：** 不支持 `$document` 规则选项和 µBlock 比 ABP 更高效的事实之间**没有**一点儿关系。两者有本质上的不同：`$document` 规则选项的目的是在特定站点完全禁用扩展，而我可不想把何时完全禁用扩展的权限交给第三方的规则列表。
 
 #### "ABP 囊括了 μBlock 的所有功能！"
-No. µBlock currently offers you more:
+不，µBlock 目前提供的功能更多：
 
-- [Extends the filter syntax](https://github.com/gorhill/uBlock/wiki/Filter-syntax-extensions).
-- [Local mirroring](https://github.com/gorhill/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring), a currently experimental but promising feature.
-- [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis. I consider this to be a [key feature](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples) of µBlock.
-- Element picker is more modern.
-- Let you select most common filter lists out of the box, without the need to import them first.
-- Supports hosts files (hostnames are translated into the equivalent of `||www.example.com^`).
-- Ability to whitelist single web page, or a whole section of a web site.
-- Ability to not load cosmetic filters (saves lot of memory).
-- A log of the net requests showing allowed/blocked net requests, and which filter, if any, matched each net request.
+- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions).
+- [本地镜像](https://github.com/fang5566/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring)，目前是实验性功能，今后肯定会正式提供。
+- [动态过滤](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis. I consider this to be a [key feature](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples) of µBlock.
+- 更为新式的元素选择工具。
+- 让你默认可以选择更常见的规则列表，无需先手动导入。
+- 支持 hosts 文件（主机名会被翻译为像是 `||www.example.com^` 这样的规则）。
+- 允许将单个网页或整个域名添加为白名单。
+- 允许不加载修饰规则（节省较多内存）。
+- 可在日志中显示哪些网络请求被允许或屏蔽，以及与网络请求匹配的规则。
 
 #### "µBlock 比 Ghostery 或 Disconnec 更节省内存。"
 
