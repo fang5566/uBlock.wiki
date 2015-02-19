@@ -83,11 +83,11 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 
 ![µBlock vs. Adblock: memory usage differential during reference benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
 
-上图大致是用来形容 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**内存增量** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
+上图大致是用来描述 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**内存增量** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
 
 纵轴以 MB 为单位显示内存占用值，横轴是以秒为单位显示时间，而数据是在播放[这个视频](https://www.youtube.com/watch?v=DKM78oV_ftg)时提取出的（请将该视频视作原始数据 -- [这是它对应的 spreadsheet 文件](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods)，有疑问时还可以查看这个文件）。
 
-蓝色区域表示 ABP 本身比起 μBlock 多占用的内存，而橙色区域表示打开网页时 ABP 多占用多少内存。ABP 会导致网页系统性地消耗更多内存，在打开某些网站时常常会多达 100MB。这类短期的内存开销也不便宜，也意味着 CPU 需要更高负荷运行。
+蓝色区域表示 ABP 本身比起 μBlock 多消耗的内存，而橙色区域表示打开网页后 ABP 多消耗多少内存。ABP 会系统性地导致网页消耗更多内存，在打开某些网站时常常会多达 100MB。这类短期的内存开销也不便宜，也意味着 CPU 需要更高负荷运行。
 
 ### 打开网页后增加的 CPU 开销
 
@@ -97,9 +97,9 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 
 ![CPU benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/bgpage-cpu-si.comx10.png)
 
-我也同时测量了运行 content 脚本时的 CPU 占用（上面的测试是后台打开网页），但由于测试所用的页面比较臃肿，无法从大量干扰数据中得出有用的数值。不过实际上 ABP 需要插入 14,000 多条 CSS 规则，这导致 content 脚本的 CPU 占用会达到 µBlock 的 2 到 3 倍（再次重申，上面的是指后台打开网页时的 CPU 占用）。
+我也同时测量了运行 content 脚本时的 CPU 占用（上面的测试是后台打开网页），但由于测试所用的页面比较臃肿，无法从大量干扰数据中得出有用的数值。不过实际上 ABP 需要插入 14,000 多条 CSS 规则，这导致 content 脚本的 CPU 占用会达到 µBlock 的 2 到 3 倍（再次重申，上面的测试是后台打开网页时的 CPU 占用）。
 
-同时 μBlock 在运行 content 脚本时的工作量也与网页复杂度成比例。正是因为在打开这么臃肿的网页时 µBlock 都能比 ABP 更高效地使用 CPU，所以这个测试反映的也只是 μBlock 的最差情况，可以说 μBlock 执行元素隐藏功能的效率是 ABP 的 2 到 3 倍。
+同时 μBlock 在运行 content 脚本时的工作量也与网页复杂度成比例。正是因为在打开这么臃肿的网页时 µBlock 都能比 ABP 更高效地使用 CPU，所以这个测试反映的也只是 μBlock 的最差情况，可以说 μBlock 在元素隐藏方面的运行效率是 ABP 的 2 到 3 倍。
 
 ### 相关 wiki 页面
 
