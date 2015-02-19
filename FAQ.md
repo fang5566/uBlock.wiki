@@ -1,4 +1,4 @@
-Collection of questions which have been asked, along with the answer I provided, or I would have provided.
+收集一些我被问过的问题，有一些我回答过，还有一些我还没回答过。
 
 #### 能屏蔽 Youtube 的广告吗？
 
@@ -47,4 +47,4 @@ Collection of questions which have been asked, along with the answer I provided,
 
 #### 有YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）吗？
 
-这些规则列表没有标明符合 Creative Common license，所以 µBlock 是不会自带这些规则列表的，不过你可以在自定义规则列表那里手动添加。你可以在这里找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web)。
+这些规则列表没有标明符合 Creative Common license，所以 µBlock 是不会自带这些规则列表的，不过你可以在自定义规则列表那里手动添加。你可以在这里找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/fang5566/uBlock/wiki/Filter-lists-from-around-the-web)。
