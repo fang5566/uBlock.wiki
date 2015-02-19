@@ -2,8 +2,8 @@
 
 - [自身内存占用值](#自身内存占用值)
 - [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的-cpu-开销)
-- [打开网页时增加的内存占用值](#打开网页时增加的内存占用值)
-- [打开网页时增加的 CPU 开销](#打开网页时增加的-cpu-开销)
+- [打开网页后增加的内存占用值](#打开网页后增加的内存占用值)
+- [打开网页后增加的 CPU 开销](#打开网页后增加的-cpu-开销)
 
 顺便说一下，在这里我要纠正一个常会出现的天真想法，事实上 [Adblock Edge 使用的是 Adblock Plus 的过滤引擎](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png)，所以它**不会**比 ABP 更高效。
 
@@ -25,7 +25,7 @@
 
 ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL 进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
 
-下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求时所花费的平均时间（基于同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
+下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求所花费的平均时间（运行同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
 
 ##### Adblock Plus 1.8.10
 
@@ -59,9 +59,9 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 
 处理器对测试结果的影响很大，这里我用的是 3.4 GHz 主频的四核 i5-3xxxK CPU。
 
-### 打开网页时增加的内存占用值
+### 打开网页后增加的内存占用值
 
-扩展本身会占用内存，但在打开网页后还会产生额外的内存占用。下面显示的是打开一个非常简单的网页 [Hacker News](https://news.ycombinator.com/) 时增加的内存占用值。第一幅图显示的是不安装任何扩展时所占用的内存，所以可以将它视作该网页所占用内存的参考值。其余两幅图是两个扩展各自额外增加的内存占用。网页载入后浏览器保持空闲状态以便垃圾回收功能自动运行。
+扩展本身会占用内存，但在打开网页后还会额外占用内存。下面显示的是打开一个非常简单的网页 [Hacker News](https://news.ycombinator.com/) 时增加的内存占用值。第一幅图是不安装任何扩展时所占用的内存，所以可以将它视作该网页所占用内存的参考值。其余两幅图是两个扩展各自额外增加的内存占用。网页载入后浏览器保持空闲状态以便垃圾回收功能自动运行。
 
 **不安装扩展：**<br>
 ![No extension](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-alone.png)
@@ -72,12 +72,12 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 **µBlock：**<br>
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-ublock.png)
 
-别忘了这还是打开一个没有任何框架嵌入的简单网页时增加的内存占用值，嵌入了多少个框架就会增加多少倍内存占用，所以有框架嵌入的页面会额外增加大量内存占用，比如这个 [Acid3 的测试页](http://acid3.acidtests.org/)，它在一个非常简单的网页中嵌入了几个 `iframe`：
+别忘了这还是打开一个没有任何框架嵌入的简单网页所增加的内存占用值，嵌入了多少个框架就会增加多少倍内存占用，所以有框架嵌入的页面会额外占用大量内存，比如这个 [Acid3 的测试页](http://acid3.acidtests.org/)，它在一个非常简单的网页中嵌入了几个 `iframe`：
 
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/acid3test-mem.png)<br>
 <sup>增加的内存占用值：左边是不安装扩展，中间是 Adblock Plus，右边是 µBlock。</sup>
 
-这里还有一个 [著名的 vim 压力测试](https://github.com/gorhill/httpswitchboard/wiki/Adblock-Plus-memory-consumption)更能说明情况。
+这里还有一个[著名的 vim 压力测试](https://github.com/gorhill/httpswitchboard/wiki/Adblock-Plus-memory-consumption)更能说明情况。
 
 ##### µBlock 和 Adblock 在参考基准测试中的内存占用值对比
 
@@ -89,7 +89,7 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 
 蓝色区域表示 ABP 本身比起 μBlock 多占用的内存，而橙色区域表示打开网页时 ABP 多占用多少内存。ABP 会导致网页系统性地消耗更多内存，在打开某些网站时常常会多达 100MB。这类短期的内存开销也不便宜，也意味着 CPU 需要更高负荷运行。
 
-### 打开网页时增加的 CPU 开销
+### 打开网页后增加的 CPU 开销
 
 这是一个通过在后台载入 [si.com](http://www.si.com) 10 次来统计 CPU 占用的基准测试（所以如果要按单个网页来算只要将数值小数点左移一位即可）。每个页面都在上一个页面载入完毕后再开始载入。
 
