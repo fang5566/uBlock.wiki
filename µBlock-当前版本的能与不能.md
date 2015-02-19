@@ -1,15 +1,15 @@
-#### "µBlock is just a stripped-down version of HTTP Switchboard".
+#### "µBlock 只是 HTTP Switchboard 的简化版"
 
 No. µBlock started off by extracting the pattern-filtering engines (net and cosmetic filters) from [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) ("HTTPSB"). These engines needed more work to bring them to maturity. Most of that work won't be ported back to HTTPSB. See ["The road ahead"](https://github.com/gorhill/httpswitchboard/issues/378) for details.
 
-#### "The memory usage isn't actually ABP's fault, _EasyList_ is like 40,000+ lines of rules that all have to be parsed by ABP".
+#### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 那 40,000 多行规则".
 
 µBlock also parse _EasyList_, _EasyPrivacy_, _Malware domains_ lists, 
 and _Peter Lowes's Ad server_ list out of the box and yet uses less than half the 
 memory of [Adblock Plus](https://adblockplus.org/) ("ABP"), which is itself much more efficient than 
 [AdBlock](https://getadblock.com/) (at least this is what I have measured on Chromium-based browsers).
 
-#### "µBlock has all the features ABP has!"
+#### "µBlock 包括了 ABP 的所有功能！"
 
 µBlock is its own thing, it doesn't try to be Adblock Plus or any other.
 
