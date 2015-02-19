@@ -4,25 +4,25 @@ Collection of questions which have been asked, along with the answer I provided,
 
 If there are filters to block Youtube ads in EasyList, then yes, it will block Youtube ads.
 
-#### Fails to block Google Search ads
+#### 无法屏蔽 Google 搜索的广告
 
 If you have EasyList enabled, µBlock will block ads in Google Search results.
 
 If you feed µBlock with an invalid cosmetic filter in the _"My filters"_ pane in the dashboard, this will break cosmetic filtering, and a symptom of this is that ads will not be blocked in Google Search results.
 
-#### Is Firefox version considered stable?
+#### 有考虑推出 Firefox 的稳定版吗？
 
-Yes.
+有。
 
-#### Is µBlock related to µTorrent?
+#### µBlock 和 µTorrent 有关系吗？
 
-No.
+没关系。
 
-#### How often are filter lists updated?
+#### 规则列表多久更新一次？
 
 Currently, after four days a filter list is deemed "obsolete".
 
-#### How to show the google text ads?
+#### 怎么才能显示 google 的文字广告？
 
 You can create a whitelist directive *only* for Google Search page. For example, in my case it would be:
 
@@ -32,7 +32,7 @@ In your case, just replace `google.ca` with whatever is your Google search domai
 
 Whitelist directives are those appearing in the _Whitelist_ tab in µBlock's dashboard, and which serves to disable µBlock completely.
 
-#### Web pages appear only as text
+#### 貌似网页只剩下文字了
 
 You probably have a bad filter entry in your _"My filters"_ pane in the dashboard. You will have to find it and remove it. For examples, filter entries which look like:
 
@@ -41,10 +41,10 @@ You probably have a bad filter entry in your _"My filters"_ pane in the dashboar
 
 Will cause that exact problem.
 
-#### I am worried about stability, should I wait for v1.0?
+#### 我担心它不稳定，我要等 1.0 版本出来再用吗？
 
 µBlock is considered stable. The version number is just a convenience to differentiate one release from another one. It doesn't have any more meaning than this.
 
-#### YouTube filtering options à la ABP (or, Facebook filtering options à la ABP)
+#### YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）
 
 These filter lists do not come with a Creative Common license, thus µBlock is not shipping with these lists. But you can add them manually as custom filter lists. You can find URLs to various external lists on this pahe: [Filter lists from around the web](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web).
