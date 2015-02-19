@@ -19,7 +19,7 @@
 #### "ABP 囊括了 μBlock 的所有特性！"
 不，µBlock 目前提供的功能更多：
 
-- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions).
+- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions)。
 - [本地镜像](https://github.com/fang5566/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring)，目前是实验性功能，今后会正式提供。
 - [动态过滤](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)，允许鼠标指向并点击来屏蔽第一方或第三方的 `script` 和 `iframe` 标签。我认为这是 μBlock 的一项[关键特性](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples)。
 - 更为新式的元素选择工具。
