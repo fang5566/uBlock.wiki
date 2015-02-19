@@ -25,5 +25,5 @@
 - [Filter lists: gorhill](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill)
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [Various videos showing side by side comparison of the load speed of complex sites](/gorhill/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
-- [µBlock 当前版本的能和不能](/gorhill/uBlock/wiki/What-%C2%B5Block-can-and-can-not-(currently)-do)
+- [µBlock 当前版本的能和不能](/fang5566/uBlock/wiki/%C2%B5Block-%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC%E7%9A%84%E8%83%BD%E4%B8%8E%E4%B8%8D%E8%83%BD)
 - [Why don't you accept donations?](/gorhill/uBlock/wiki/Why-don't-you-accept-donations%3F)
