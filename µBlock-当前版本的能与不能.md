@@ -8,7 +8,7 @@
  [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，也比 
 [AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的。
 
-#### "µBlock 囊括了 ABP 的所有功能！"
+#### "µBlock 囊括了 ABP 的所有特性！"
 
 µBlock 做的是自己，并不想成为像 Adblock Plus 或其他一样的存在。
 
@@ -16,12 +16,12 @@
 
 **请仔细阅读：** 不支持 `$document` 规则选项和 µBlock 比 ABP 更高效的事实之间**没有**一点儿关系。两者有本质上的不同：`$document` 规则选项的目的是在特定站点完全禁用扩展，而我可不想把何时完全禁用扩展的权限交给第三方的规则列表。
 
-#### "ABP 囊括了 μBlock 的所有功能！"
+#### "ABP 囊括了 μBlock 的所有特性！"
 不，µBlock 目前提供的功能更多：
 
 - [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions).
-- [本地镜像](https://github.com/fang5566/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring)，目前是实验性功能，今后肯定会正式提供。
-- [动态过滤](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis. I consider this to be a [key feature](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples) of µBlock.
+- [本地镜像](https://github.com/fang5566/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring)，目前是实验性功能，今后会正式提供。
+- [动态过滤](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)，允许鼠标指向并点击来屏蔽第一方或第三方的 `script` 和 `iframe` 标签。我认为这是 μBlock 的一项[关键特性](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples)。
 - 更为新式的元素选择工具。
 - 让你默认可以选择更常见的规则列表，无需先手动导入。
 - 支持 hosts 文件（主机名会被翻译为像是 `||www.example.com^` 这样的规则）。
