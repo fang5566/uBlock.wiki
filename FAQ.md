@@ -2,13 +2,13 @@ Collection of questions which have been asked, along with the answer I provided,
 
 #### 能用来屏蔽 Youtube 的广告吗？
 
-If there are filters to block Youtube ads in EasyList, then yes, it will block Youtube ads.
+如果 EasyList 有这样的规则，我们就能屏蔽 Youtube 的广告。
 
 #### 无法屏蔽 Google 搜索的广告
 
-If you have EasyList enabled, µBlock will block ads in Google Search results.
+如果你开启了 EasyList，µBlock 就会屏蔽 Google 搜索结果中的广告。
 
-If you feed µBlock with an invalid cosmetic filter in the _"My filters"_ pane in the dashboard, this will break cosmetic filtering, and a symptom of this is that ads will not be blocked in Google Search results.
+如果你在 μBlock 控制面板_"我的规则"_ 板块中添加了无效的修饰规则，它会破坏了整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
 
 #### 有考虑推出 Firefox 的稳定版吗？
 
@@ -20,30 +20,30 @@ If you feed µBlock with an invalid cosmetic filter in the _"My filters"_ pane i
 
 #### 规则列表多久更新一次？
 
-Currently, after four days a filter list is deemed "obsolete".
+目前来说，一份规则列表四天后就认为是“过期”了。
 
 #### 怎么才能显示 google 的文字广告？
 
-You can create a whitelist directive *only* for Google Search page. For example, in my case it would be:
+你可以*专门* 针对 Google 搜索页面建立一份白名单，我自己是这样子的：
 
     www.google.ca/search*
 
-In your case, just replace `google.ca` with whatever is your Google search domain name.
+如果是你，只要将 `google.ca` 替换为你要的 Google 搜索域名了。
 
-Whitelist directives are those appearing in the _Whitelist_ tab in µBlock's dashboard, and which serves to disable µBlock completely.
+在 μBlock 控制面板的_白名单_标签页下就是白名单了，它可以用来完全禁用 μBlock。
 
 #### 貌似网页只剩下文字了
 
-You probably have a bad filter entry in your _"My filters"_ pane in the dashboard. You will have to find it and remove it. For examples, filter entries which look like:
+可能是你在控制面板的_"我的规则"_板块添加了错误的规则，你得找到并删除那条规则。比如说，像这样的规则：
 
     http:
     /
 
-Will cause that exact problem.
+肯定会产生上述问题。
 
 #### 我担心它不稳定，我要等 1.0 版本出来再用吗？
 
-µBlock is considered stable. The version number is just a convenience to differentiate one release from another one. It doesn't have any more meaning than this.
+其实 µBlock 挺稳定的。版本号主要是便于区分不同的版本，此外就没什么用处了。
 
 #### YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）
 
