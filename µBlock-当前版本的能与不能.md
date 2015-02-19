@@ -34,9 +34,9 @@
 不会，之前我测试过，μBlock 比
 [Ghostery](https://www.ghostery.com) 和 [Disconnect](/disconnectme/disconnect) 都要占内存。不过这只是针对扩展本身占用的内存来说，我没测过它们在打开网页后的内存占用。
 
-Regarding CPU footprint, I don't know, I didn't measure yet (maybe I will), but my hunch at this point is that the CPU overhead is higher than that of µBlock. I did run [CPU benchmark a very long time ago](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F), and this was the case -- but after such a long time, I have to assume things have changed and I would need to benchmark again -- a time-consuming task.
+至于 CPU 占用，我不太清楚，因为我还没测过（也许今后会测），但我的直觉是 CPU 占用要比 μBlock 高。我[很早以前执行过 CPU 基准测试 ](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F)，结论正如我所说的那样，但时间过了这么久，情况应该有所变化，我需要重测一遍， 我不得不说这是一件很费时的事情。
 
-Keep in mind that µBlock, like ABP, Adguard, and some others allows users to enter their own filters, something not possible with Ghostery or Disconnect.
+别忘了 µBlock、ABP、Adguard 和其他一些扩展允许用户自定义过滤规则，而 Ghostery 或 Disconnect 却做不到。
 
-There are also other differences, or similarities: µBlock, _Disconnect_
-and ABP are licensed under [GPL](http://en.wikipedia.org/wiki/GNU_General_Public_License). Also, there is [this](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares).
+此外它们还有一些异同，比如：µBlock、_Disconnect_
+和 ABP 都通过了 [GPL](http://en.wikipedia.org/wiki/GNU_General_Public_License) 许可，还有[这点](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)。
