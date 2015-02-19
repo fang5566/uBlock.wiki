@@ -1,4 +1,4 @@
-本篇文章从多角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试运行于 64 位 Linux Mint 系统的 Chromium 浏览器。
+本文从多个角度图文对比两者的运行效率。就像图中唯一的扩展所示，每个扩展都是单独安装测试。基准测试运行于 64 位 Linux Mint 的 Chromium 浏览器。
 
 - [自身内存占用值](#自身内存占用值)
 - [处理网络请求所增加的 CPU 开销](#处理网络请求所增加的-cpu-开销)
@@ -9,7 +9,7 @@
 
 ### 自身内存占用值
 
-下面的截图显示的是通过一个相当[严苛的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 μBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对内存进行垃圾回收 -- 这步非常重要，因为不这么做的话得出的内存占用值就不太可信。
+下面截图显示的是通过一个相当[严苛的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 μBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对扩展内存进行垃圾回收 -- 这一步非常重要，因为不这么做的话得出的内存占用值就不太可信。
 
 ##### Adblock Plus
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-own-mem.png)
@@ -17,13 +17,13 @@
 ##### µBlock
 ![uBlock](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-own-mem.png)
 
-两个扩展都开启了 _EasyList_、_EasyPrivacy_、_Peter Lowe's Ad Server_ 列表和恶意软件防护规则（ μBlock 的恶意软件防护规则相比起来还更多）。
+两个扩展都开启了 _EasyList_、_EasyPrivacy_、_Peter Lowe's Ad Server_ 列表和恶意软件防护规则（μBlock 的恶意软件防护规则相比起来还更多）。
 
 ### 处理网络请求所增加的 CPU 开销
 
-<sup>Last updated on: 30 January 2015.</sup>
+<sup>最近一次更新时间：2015 年 1月 30 日。</sup>
 
-ABP 和 µBlock 都需要根据各自的过滤规则库来对每个网络请求进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
+ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL 进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
 
 下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求时所花费的平均时间（基于同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
 
