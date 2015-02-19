@@ -28,9 +28,9 @@ Collection of questions which have been asked, along with the answer I provided,
 
     www.google.ca/search*
 
-如果是你，只要将 `google.ca` 替换为你要的 Google 搜索域名了。
+如果是你，只要将 `google.ca` 替换为你要的 Google 搜索域名。
 
-在 μBlock 控制面板的_白名单_标签页下就是白名单了，它可以用来完全禁用 μBlock。
+在 μBlock 控制面板的_白名单_标签页下就是白名单，它可以用来完全禁用 μBlock。
 
 #### 貌似网页只剩下文字了
 
@@ -39,11 +39,11 @@ Collection of questions which have been asked, along with the answer I provided,
     http:
     /
 
-肯定会产生上述问题。
+肯定会引起上述问题。
 
 #### 我担心它不稳定，我要等 1.0 版本出来再用吗？
 
-其实 µBlock 挺稳定的。版本号主要是便于区分不同的版本，此外就没什么用处了。
+其实 µBlock 挺稳定的。版本号主要是便于区分不同的版本，此外别无他用。
 
 #### YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）
 
