@@ -1,15 +1,15 @@
-#### "µBlock 只是 HTTP Switchboard 的简化版"
+#### "µBlock 只是 HTTP Switchboard 的简化版。"
 
 No. µBlock started off by extracting the pattern-filtering engines (net and cosmetic filters) from [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) ("HTTPSB"). These engines needed more work to bring them to maturity. Most of that work won't be ported back to HTTPSB. See ["The road ahead"](https://github.com/gorhill/httpswitchboard/issues/378) for details.
 
-#### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 那 40,000 多行规则".
+#### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
 
 µBlock also parse _EasyList_, _EasyPrivacy_, _Malware domains_ lists, 
 and _Peter Lowes's Ad server_ list out of the box and yet uses less than half the 
 memory of [Adblock Plus](https://adblockplus.org/) ("ABP"), which is itself much more efficient than 
 [AdBlock](https://getadblock.com/) (at least this is what I have measured on Chromium-based browsers).
 
-#### "µBlock 包括了 ABP 的所有功能！"
+#### "µBlock 囊括了 ABP 的所有功能！"
 
 µBlock is its own thing, it doesn't try to be Adblock Plus or any other.
 
@@ -17,7 +17,7 @@ The `$document` filter option is not supported, see [issue #405](https://github.
 
 **Read carefully:** Not supporting `$document` filter option has absolutely **nothing** to do with µBlock being more efficient than ABP. It's a principle thing: the purpose of the `$document` filter option is to disable a blocker on a specific site. I do not want µBlock to submit itself to 3rd-party filter lists for when it should completely disable it self.
 
-#### "ABP has all the features µBlock has!"
+#### "ABP 囊括了 μBlock 的所有功能！"
 No. µBlock currently offers you more:
 
 - [Extends the filter syntax](https://github.com/gorhill/uBlock/wiki/Filter-syntax-extensions).
@@ -30,7 +30,7 @@ No. µBlock currently offers you more:
 - Ability to not load cosmetic filters (saves lot of memory).
 - A log of the net requests showing allowed/blocked net requests, and which filter, if any, matched each net request.
 
-#### "µBlock has a smaller memory footprint than Ghostery or Disconnect."
+#### "µBlock 比 Ghostery 或 Disconnec 更节省内存。"
 
 No it doesn't. Last time I checked, µBlock has a larger memory footprint than both 
 [Ghostery](https://www.ghostery.com) and [Disconnect](/disconnectme/disconnect). That's for their own memory footprint. I didn't look into their contributions to the memory footprint added to each web page.
