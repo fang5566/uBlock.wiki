@@ -8,7 +8,7 @@
  [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，也比 
 [AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的。
 
-#### "µBlock 囊括了 ABP 的所有特性！"
+#### "µBlock 拥有 ABP 的所有特性！"
 
 µBlock 做的是自己，并不想成为像 Adblock Plus 或其他一样的存在。
 
@@ -16,7 +16,7 @@
 
 **请仔细阅读：** 不支持 `$document` 规则选项和 µBlock 比 ABP 更高效的事实之间**没有**一点儿关系。两者有本质上的不同：`$document` 规则选项的目的是在特定站点完全禁用扩展，而我可不想把何时完全禁用扩展的权限交给第三方的规则列表。
 
-#### "ABP 囊括了 μBlock 的所有特性！"
+#### "ABP 拥有 μBlock 的所有特性！"
 不，µBlock 目前提供的功能更多：
 
 - [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions)。
