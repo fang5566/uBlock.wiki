@@ -8,7 +8,7 @@
 
 The statement above is plain fear-using-disinformation. That kind of disinformation also happens to be convenient to the incumbent blockers, and also to those who have an interest in people using those incumbent blockers.
 
-μBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/en/filters)，分别是网络规则和修饰规则，其中_修饰规则_可以认为是 Adblock Plus("ABP") 的_元素隐藏_规则。
+μBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filters)，分别是网络规则和修饰规则，其中_修饰规则_可以认为是 Adblock Plus("ABP") 的_元素隐藏_规则。
 
 #### Network filters
 
