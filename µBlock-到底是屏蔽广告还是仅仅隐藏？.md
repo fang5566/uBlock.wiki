@@ -1,16 +1,14 @@
-I've seen an increase in misrepresentation and disinformation lately regarding µBlock -- and not surprisingly always from anonymous sources.
+最近我听到许多关于 μBlock 的不实消息，这些消息并不意外地都来自匿名的渠道。
 
-I will set the official record here.
+我会将它们正式记录在这里。
 
-First, let's just say µBlock is a real threat to Adblock Plus owner's business model, Eyeo GmbH, and to those [who paid Eyeo GmbH](http://www.theregister.co.uk/2015/02/02/google_amazon_taboola_microsoft_adplock_plus_unblock/) to be part of the "acceptable ads" marketing campaign. It is also a threat to other big-name blockers as well. Add to this [not everybody](https://forums.lanik.us/viewtopic.php?f=64&t=17842) [is pleased](https://github.com/gorhill/uBlock/issues/564) with µBlock enabling _EasyPrivacy_ by default.
+最近有很多人在各种场合用低劣的手段抨击 μBlock，下面是一个典型的说辞：
 
-There seems to be underhanded attempts to discredit µBlock lately in various venues. Here is a typical comment: 
-
-> uBlock who is recently found to not actually "block" ads, but rather hide them after its been displayed. Adblock actually blocks them before they can even display them.
+> 最近有人发现 uBlock 实际上没有"屏蔽"广告，仅仅是在显示以后隐藏它们，而 Adblock 才真正是在广告显示之前就屏蔽了。 
 
 The statement above is plain fear-using-disinformation. That kind of disinformation also happens to be convenient to the incumbent blockers, and also to those who have an interest in people using those incumbent blockers.
 
-There are two kinds of [ABP-compatible filters](https://adblockplus.org/en/filters): network filters and cosmetic filters. _Cosmetic filters_ are referred to as _element hiding_ filters by Adblock Plus ("ABP").
+μBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/en/filters)，分别是网络规则和修饰规则，其中_修饰规则_可以认为是 Adblock Plus("ABP") 的_元素隐藏_规则。
 
 #### Network filters
 
