@@ -18,9 +18,9 @@ The statement above is plain fear-using-disinformation. That kind of disinformat
 
 #### 修饰规则
 
-These filters serve to remove DOM elements from a web page. They have no value privacy-wise, it is essentially to make web page look better by removing unwanted content, which usually cannot be blocked using network filters. Just like ABP, µBlock will hide DOM elements on a web page which match cosmetic filters. µBlock uses a [different method](https://github.com/gorhill/uBlock/wiki/Cosmetic-filtering-in-%C2%B5Block:-version-0.4.0.0-update) than other big-name blockers to hide the DOM elements though.
+修饰规则的作用是移除网页上的 DOM 元素，在保护隐私方面它没什么价值。它基本上是用来移除无用的内容来让网页更美观，而通常网络规则无法屏蔽这些元素。就像 ABP 一样，µBlock 会根据匹配的修饰规则隐藏网页上的 DOM 元素，但 µBlock 的实现方式却[有所不同](https://github.com/gorhill/uBlock/wiki/Cosmetic-filtering-in-%C2%B5Block:-version-0.4.0.0-update)。
 
-Different classes of cosmetic filters are applied differently:
+不同类型的修饰规则的实现方式是不同的：
 
 - Specific cosmetic filters: injected before page's root DOM is loaded
 - Generic cosmetic filters: injected after page's root DOM is loaded
