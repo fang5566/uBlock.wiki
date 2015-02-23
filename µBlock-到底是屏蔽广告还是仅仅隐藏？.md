@@ -10,13 +10,13 @@ The statement above is plain fear-using-disinformation. That kind of disinformat
 
 μBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filters)，分别是网络规则和修饰规则，其中_修饰规则_可以认为是 Adblock Plus("ABP") 的_元素隐藏_规则。
 
-#### Network filters
+#### 网络规则
 
 The purpose of network filter is to prevent a network request to be made to a remote server, so as to prevent downloading a remote resource. µBlock will prevent the network request from even being made. This saves bandwidth, decrease privacy exposure -- as the remote server won't be able to log anything if you do not contact it.
 
 **Short answer:** resources blocked: network requests are cancelled before they leave the browser.
 
-#### Cosmetic filters
+#### 修饰规则
 
 These filters serve to remove DOM elements from a web page. They have no value privacy-wise, it is essentially to make web page look better by removing unwanted content, which usually cannot be blocked using network filters. Just like ABP, µBlock will hide DOM elements on a web page which match cosmetic filters. µBlock uses a [different method](https://github.com/gorhill/uBlock/wiki/Cosmetic-filtering-in-%C2%B5Block:-version-0.4.0.0-update) than other big-name blockers to hide the DOM elements though.
 
@@ -29,7 +29,7 @@ Different classes of cosmetic filters are applied differently:
 
 **Short answer:** resources hidden -- in various ways depending on the class of cosmetic filters.
 
-#### Hosts file
+#### Hosts 文件
 
 µBlock also support the parsing and enforcing of hosts files -- something which ABP does not. All entries in a hosts file are parsed as network filters, i.e. no resource will be fetch from a remote server which appear in a hosts file, no connection will even be attempted.
 
