@@ -1,7 +1,7 @@
 - [Change log](https://github.com/gorhill/uBlock/releases) ([old one](https://github.com/gorhill/uBlock/wiki/Change-log))
 - [快速指南：弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
-- [Does µBlock block ads or just hide them?](https://github.com/gorhill/uBlock/wiki/Does-%C2%B5Block-blocks-ads-or-just-hide-them%3F)
+- [μBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/%C2%B5Block-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%EF%BC%9F)
 - [关于扩展需要获得的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%BE%97%E7%9A%84%E6%9D%83%E9%99%90)
 - [Memory footprint: what happens inside µBlock after installation](https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-%C2%B5Block-after-installation)
 - [About that CSS selector with "www.faceporn.net" in it...](https://github.com/gorhill/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
