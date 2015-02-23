@@ -12,9 +12,9 @@ The statement above is plain fear-using-disinformation. That kind of disinformat
 
 #### 网络规则
 
-The purpose of network filter is to prevent a network request to be made to a remote server, so as to prevent downloading a remote resource. µBlock will prevent the network request from even being made. This saves bandwidth, decrease privacy exposure -- as the remote server won't be able to log anything if you do not contact it.
+网络规则是用来阻止网页发送网络请求给远程服务器来下载远程资源，µBlock 甚至可以阻止发送中的网络请求，达到节省带宽，减少隐私暴露的目的，毕竟如果你没有连接远程服务器它是无法记录你的任何信息的。
 
-**Short answer:** resources blocked: network requests are cancelled before they leave the browser.
+**简答：** 网络规则是用来屏蔽资源的，网络请求在离开浏览器之前就已经被取消。
 
 #### 修饰规则
 
