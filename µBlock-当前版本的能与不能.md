@@ -1,6 +1,6 @@
 #### "µBlock 只是 HTTP Switchboard 的简化版。"
 
-不，µBlock 开发伊始确实提取了 [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) ("HTTPSB") 的 pattern-filtering 引擎用在网络规则和修饰规则上，但这些引擎还需要不断改进力求完善，而所有这些改进是无法回馈给 HTTPSB 的。详情可以查看 ["The road ahead"](https://github.com/gorhill/httpswitchboard/issues/378) 这个 issue。
+不，µBlock 开发伊始确实提取了 [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) ("HTTPSB") 的 pattern-filtering 引擎用在网络规则和修饰规则上，但这些引擎还需要不断改进力求完善，而所有这些改进是无法回馈给 HTTPSB 的。详情可以查看 [issue:378 "The road ahead"](https://github.com/gorhill/httpswitchboard/issues/378)。
 
 #### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
 
