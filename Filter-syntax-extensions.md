@@ -1,18 +1,18 @@
-µBlock supports most of [Adblock Plus filter syntax](https://adblockplus.org/en/filter-cheatsheet). However µBlock does not support some very specific case, and also added its own extensions to ABP filter syntax.
+µBlock 支持大部分的 [Adblock Plus 过滤规则语法](https://adblockplus.org/zh_CN/filter-cheatsheet)。对于一些很特殊的应用场合 μBlock 不计划支持，相反还进行了扩充，增加了一些自己的语法。
 
-### Not supported		
+### 不支持的语法		
 
-`document`:
+`document`：
 
 Not supported. The purpose of the `document` option is to disable µBlock completely. The reason it is not supported is to be sure that users explicitly disable µBlock themselves if they wish (through [whitelisting](https://github.com/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)), not having some external filter list decide for them.
 
-### Extended syntax
+### 扩充的语法
 
-µBlock extends Adblock Plus filter syntax.
+下面是 µBlock 针对 Adblock Plus 增加的语法。
 
-#### Network filters
+#### 网络规则
 
-`important`:
+`important`：
 
 The filter option `important` means to ignore all _exception_ filters (those prefixed with `@@`).
 
@@ -20,11 +20,11 @@ It applies only to net _block_ filters. The `important` option will allow you to
 
 Example: `||google-analytics.com^$important,third-party` will block all net requests to `google-analytics.com`, disregarding any existing network _exception_ filters. Another example: `||twitter.com^$important,third-party`. Etc.
 
-`inline-script`:
+`inline-script`：
 
-To specifically disable inline script tags in a main page: `||example.com^$inline-script`.
+专门用来屏蔽主页面里面内联的 script 标签，例如：`||example.com^$inline-script`。
 
-#### Cosmetic filters
+#### 修饰规则
 
 **Entity-based cosmetic filters:** Filters which are to be applied to a specific _entity_.
 
