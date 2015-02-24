@@ -1,47 +1,47 @@
-I've seen a couple of feedbacks in the store of people who wish it was possible to whitelist a web site, i.e. to disable µBlock on a specific web site.
+我收到许多用户的反馈希望增加能将网站加为白名单的功能，也就是在特定的网站禁用 μBlock。
 
-The feature is already available, it is the big power button: it serves to whitelist the current web site, its state will be remembered next time you visit the web site.
+其实这项功能已经有了，就是那个巨大的电源按钮。点击这个按钮你可以将当前网站加入白名单，下次在你访问该网站时仍会记住你的选择。
 
 ![µBlock's popup](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/popup-1.png)
 
-### Detailed syntax
+### 语法详细说明
 
-All whitelist directives are matched against the URL address of web pages.
+所有的白名单规则都是根据网页的 URL 地址进行匹配。
 
-As of version 0.8.2.0, the whitelist directive syntax is split into three classes:
-- Plain
-- Complex
-- Comment
+从 0.8.2.0 版本开始，白名单规则的语法被分成三类：
+- 普通语法
+- 复杂语法
+- 注释
 
-Plain syntax is when using only hostname label(s), which means only the hostname portion of a URL will be taken into account. With plain syntax, the matching is performed by comparing the right-most portion of the page hostname with the whitelist directive. Wildcards are not allowed when using plain syntax.
+普通语法是只使用主机名标识，这表示只检查一条 URL 的主机名部分。在使用普通语法进行匹配时，白名单规则只会和一个页面主机名的最右侧部分进行比较，这时无法使用通配符。
 
-Complex syntax occurs if and only if at least one `/` appears in a whitelist directive. Optionally, wildcard `*` can be used with complex directives for more flexibility.
+复杂语法只表示那些至少有一个 `/` 出现的白名单规则，你也可以在复杂语法中使用通配符 `*`，这样使用起来更灵活。
 
-A comment is a line prefixed with `#`. Comments are ignored by µBlock.
+注释是在规则的最前面加上 `#`，注释会自动被 μBlock 忽略。
 
-If no `/` appears in a whitelist directive, and if the directive contains characters which are not allowed for plain hostname, then the whitelist directive will be commented out and ignored by µBlock. This allows you to fix your directive.
+如果白名单规则里面没有出现 `/`，或者白名单规则包含普通主机名不允许出现的字符，则这条规则会自动变成注释被 µBlock 忽略，这时你得先修复这条规则。
 
-#### Plain hostname
+#### 普通的主机名
 
-- `example.com`: whitelist all pages from `example.com` or above (i.e. `example.com`, `www.example.com`).
-- `www.example.org`: whitelist all pages from `www.example.org` or above (i.e. `www.example.org`, `forums.www.example.org`, but not `example.org`).
-- `org`: whitelist all pages from TLD `org` (i.e. `example.org`, `wikipedia.org`).
+- `example.com`：针对所有 `example.com` 及其下级域名的网页，例如 `example.com`、`www.example.com`。
+- `www.example.org`：针对所有 `www.example.org` 及其下级域名的网页，例如 `www.example.org`、`forums.www.example.org`，但不包括 `example.org`。
+- `org`：将 `org` 这个顶级域名下的所有网页都加为白名单，例如 `example.org`、`wikipedia.org`。
 
-#### Single web page
+#### 单个网页
 
-- `http://www.twitch.tv/letofski`: whitelist only this one page, i.e. when the URL in the address bar **matches exactly** `http://www.twitch.tv/letofski`.
+- `http://www.twitch.tv/letofski`：仅仅将该网页加为白名单，也就是地址栏的 URL 必须**精确匹配** `http://www.twitch.tv/letofski` 才生效。
 
-#### Section of a web site
+#### 网站的一部分
 
- - `http://www.twitch.tv/letofski*`: whitelist this one page, and everything underneath, i.e. when the URL in the address bar **starts exactly** with `http://www.twitch.tv/letofski`.
+ - `http://www.twitch.tv/letofski*`：针对该网页以及以此打头的所有网页，也就是地址栏的 URL 必须严格以 `http://www.twitch.tv/letofski` **打头**。
 
-#### Specific pattern
+#### 特殊情形
 
 - `*reddit.com/r/privacy/*`
 
 Wildcards can be used at any position. However, when a wildcard is used within the hostname portion of a directive, it cannot be at the end of the hostname, and also must be at the boundary of a hostname label.
 
-#### A Youtube channel
+#### Youtube 频道
 
 - Follow step 1 to 4 in ["YouTube - whitelist channels in Adblock Plus"](https://greasyfork.org/en/scripts/4168-youtube-whitelist-channels-in-adblock-plus)
 - Extract the author's name as directed
@@ -53,6 +53,6 @@ Wildcards can be used at any position. However, when a wildcard is used within t
 
 That's all.
 
-### Other details
+### 其他细节
 
 If you re-enable µBlock by clicking the whitelist button in the popup while a whitelist directive you handcrafted is in effect, your handcrafted whitelist directive will simply be commented out. This way you can bring it back to life if ever you un-whitelisted by mistake.
