@@ -5,7 +5,7 @@
 - [关于扩展需要获得的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%BE%97%E7%9A%84%E6%9D%83%E9%99%90)
 - [Memory footprint: what happens inside µBlock after installation](https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-%C2%B5Block-after-installation)
 - [About that CSS selector with "www.faceporn.net" in it...](https://github.com/gorhill/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
-- [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
+- [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
 - Install from [Chrome store](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera store](https://addons.opera.com/en-gb/extensions/details/ublock/), or [manually](/gorhill/uBlock/tree/master/dist#install).
     - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
 - [Privacy stuff](https://github.com/gorhill/uBlock/wiki/Privacy-stuff)
