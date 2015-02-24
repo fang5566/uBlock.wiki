@@ -51,8 +51,8 @@
     - 将 `[AUTHOR NAME]` 替换为你刚获得的作者名
     - 例如：`*youtube.com/*&user=jacksfilms*`
 
-如何添加白名单的方法就是这样了。
+白名单规则的语法全部说明完毕。
 
 ### 其他细节
 
-If you re-enable µBlock by clicking the whitelist button in the popup while a whitelist directive you handcrafted is in effect, your handcrafted whitelist directive will simply be commented out. This way you can bring it back to life if ever you un-whitelisted by mistake.
+如果你在手动建立的白名单规则生效时通过点击弹出界面的电源按钮来重新启用 μBlock，你的这条规则会自动变为注释，这样即使你不小心加为了白名单你也可以快速去掉。
