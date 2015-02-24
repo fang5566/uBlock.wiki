@@ -1,4 +1,4 @@
-µBlock 支持大部分的 [Adblock Plus 过滤规则语法](https://adblockplus.org/zh_CN/filter-cheatsheet)。对于一些很特殊的应用场合 μBlock 不计划支持，相反还进行了扩充，增加了一些自己的语法。
+µBlock 支持大部分的 [Adblock Plus 过滤规则语法](https://adblockplus.org/zh_CN/filter-cheatsheet)。对于一些很特殊的应用场合 μBlock 不计划支持，相反它对 ABP 的过滤规则语法进行了扩充，增加了一些自己的语法。
 
 ### 不支持的语法		
 
