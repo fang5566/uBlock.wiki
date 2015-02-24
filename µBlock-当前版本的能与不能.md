@@ -34,7 +34,7 @@
 不会，之前我测试过，μBlock 比
 [Ghostery](https://www.ghostery.com) 和 [Disconnect](/disconnectme/disconnect) 都要占内存。不过这只是针对扩展本身占用的内存来说，我没测过它们在打开网页后的内存占用。
 
-至于 CPU 占用，我不太清楚，因为我还没测过（也许今后会测），但我的直觉是 CPU 占用要比 μBlock 高。我[很早以前执行过 CPU 基准测试 ](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F)，结论正如我所说的那样，但时间过了这么久，情况应该有所变化，我需要重测一遍， 我不得不说这是一件很费时的事情。
+至于 CPU 占用，我不太清楚，因为我还没测过（也许今后会测），但我的直觉是 CPU 占用要比 μBlock 高。我[很早以前进行过 CPU 基准测试 ](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F)，结论正如我所说的那样，但时间过了这么久，情况应该有所变化，我需要重测一遍， 我不得不说这是一件很费时的事情。
 
 别忘了 µBlock、ABP、Adguard 和其他一些扩展允许用户自定义过滤规则，而 Ghostery 或 Disconnect 却做不到。
 
