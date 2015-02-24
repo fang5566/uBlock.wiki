@@ -29,7 +29,7 @@
 - 允许不加载修饰规则（节省较多内存）。
 - 可在日志中显示哪些网络请求被允许或屏蔽，以及与网络请求匹配的规则。
 
-#### "µBlock 比 Ghostery 或 Disconnec 更节省内存。"
+#### "µBlock 比 Ghostery 或 Disconnect 更节省内存。"
 
 不会，之前我测试过，μBlock 比
 [Ghostery](https://www.ghostery.com) 和 [Disconnect](/disconnectme/disconnect) 都要占内存。不过这只是针对扩展本身占用的内存来说，我没测过它们在打开网页后的内存占用。
