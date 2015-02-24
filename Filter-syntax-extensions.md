@@ -4,7 +4,7 @@
 
 `document`：
 
-Not supported. The purpose of the `document` option is to disable µBlock completely. The reason it is not supported is to be sure that users explicitly disable µBlock themselves if they wish (through [whitelisting](https://github.com/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)), not having some external filter list decide for them.
+这个选项不再支持的原因是它是用来完全禁用 μBlock，但 μBlock 本身完全应该由用户自己根据意愿来禁用（通过[白名单](https://github.com/fang5566/uBlock/wiki/How-to-whitelist-a-web-site)），而不是让外部规则列表来替他们做决定。
 
 ### 扩充的语法
 
@@ -14,11 +14,11 @@ Not supported. The purpose of the `document` option is to disable µBlock comple
 
 `important`：
 
-The filter option `important` means to ignore all _exception_ filters (those prefixed with `@@`).
+这个 `important` 选项的作用是忽略所有_例外_规则（`@@` 打头的过滤规则）。
 
-It applies only to net _block_ filters. The `important` option will allow you to block with 100% certainty specific net requests.
+这个选项只适用于屏蔽请求的网络规则，允许你百分之百屏蔽特定的网络请求。
 
-Example: `||google-analytics.com^$important,third-party` will block all net requests to `google-analytics.com`, disregarding any existing network _exception_ filters. Another example: `||twitter.com^$important,third-party`. Etc.
+例如：`||google-analytics.com^$important,third-party` 会屏蔽所有发送到 `google-analytics.com` 的网络请求，无视任何已有的_例外_ 规则。再比如： `||twitter.com^$important,third-party` 等等。
 
 `inline-script`：
 
@@ -26,8 +26,8 @@ Example: `||google-analytics.com^$important,third-party` will block all net requ
 
 #### 修饰规则
 
-**Entity-based cosmetic filters:** Filters which are to be applied to a specific _entity_.
+**基于实体的修饰规则**：是指那些只在特定的 _实体_(Entity) 生效的规则。
 
-An _entity_ is defined as follow: a formal domain name with the Public Suffix part replaced by a wildcard.
+所谓_实体_的定义是一个正式的域名，其公用后缀 (Public Suffix) 部分用通配符来代替。
 
-Examples: `google.*`  will apply to all similar Google domain names: `google.com`, `google.com.br`, `google.ca`, `google.co.uk`, etc. Another example: `facebook.*` will apply to all similar Facebook domain names: `facebook.com`, `facebook.net`.
+例如：`google.*`  会对所有类似的 Google 域名生效，像是 `google.com`、`google.com.br`、`google.ca`、`google.co.uk` 等域名。再比如：`facebook.*` 会对所有类似的 Facebook 域名生效，像是 `facebook.com`、`facebook.net`。
