@@ -13,7 +13,7 @@
 - 复杂语法
 - 注释
 
-普通语法是只使用主机名标识，这表示只检查一条 URL 的主机名部分。在使用普通语法进行匹配时，白名单规则只会和一个页面主机名的最右侧部分进行比较，这时无法使用通配符。
+普通语法是只使用主机名标识 (hostname label)，这表示只检查一条 URL 的主机名部分。在使用普通语法进行匹配时，白名单规则只会和一个页面主机名的最右侧部分进行比较，这时无法使用通配符。
 
 复杂语法只表示那些至少有一个 `/` 出现的白名单规则，你也可以在复杂语法中使用通配符 `*`，这样使用起来更灵活。
 
@@ -39,19 +39,19 @@
 
 - `*reddit.com/r/privacy/*`
 
-Wildcards can be used at any position. However, when a wildcard is used within the hostname portion of a directive, it cannot be at the end of the hostname, and also must be at the boundary of a hostname label.
+通配符可以放在任意位置，除了应用在白名单规则的主机名部分时不能放在主机名的末尾，并且要在主机名标识的边界位置。
 
 #### Youtube 频道
 
-- Follow step 1 to 4 in ["YouTube - whitelist channels in Adblock Plus"](https://greasyfork.org/en/scripts/4168-youtube-whitelist-channels-in-adblock-plus)
-- Extract the author's name as directed
-- Once you have the author's name:
-    - Go to the _Whitelist_ tab in µBlock's dashboard
-    - Add the line `*youtube.com/*&user=[AUTHOR NAME]*`
-    - Replace `[AUTHOR NAME]` with the author name you extracted earlier
-    - Example: `*youtube.com/*&user=jacksfilms*`
+- 先按 ["YouTube - whitelist channels in Adblock Plus"](https://greasyfork.org/en/scripts/4168-youtube-whitelist-channels-in-adblock-plus) 中的第一步到第四步操作
+- 根据说明提取出作者名
+- 一旦你有了作者名：
+    - 打开 µBlock 控制面板的_白名单_标签页
+    - 添加一行规则 `*youtube.com/*&user=[AUTHOR NAME]*`
+    - 将 `[AUTHOR NAME]` 替换为你刚获得的作者名
+    - 例如：`*youtube.com/*&user=jacksfilms*`
 
-That's all.
+如何添加白名单的方法就是这样了。
 
 ### 其他细节
 
