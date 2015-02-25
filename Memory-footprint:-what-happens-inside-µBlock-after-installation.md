@@ -1,24 +1,24 @@
 1. µBlock 会载入默认选择的过滤规则列表：
     - 这时会出现短时的内存波动（因为在载入、解析、排序和保存），但最终会被垃圾收集器回收
-    - 所有这些短时的内存波动会导致 μBlock 的基准内存占用值增加
+    - 所有这些短时内存波动会导致 μBlock 的基准内存占用值增加
 1. **几分钟之后**，µBlock 会检查是否有过滤规则列表需要更新
-1. If one or more filter lists need to be updated, µBlock will launch a background task which will fetch an updated version of whatever filter list is deemed obsolete
-1. Once all filter lists are brought up to date, µBlock will flush from memory all filters and reload with the latest version
-    - This will causes another round of short-term memory churning, which short-term memory will be garbage-collected eventually
-    - Again, all this short term memory churning causes µBlock's baseline memory footprint to grow further
-    - You can disable auto-update if you want, but it is optimal to let µBlock take care of this, i.e. manually forcing an update is sub-optimal
-1. **A few minutes later**, assuming no change in selection of filter lists, or change in the content of selected filter lists, µBlock will make a selfie
-    - A selfie allows µBlock to skip the parsing/sorting of data next time it loads
-    - Generating the selfie also causes short-term memory churning, which short-term memory will be garbage-collected eventually
-    - Again, this short term memory churning causes µBlock's baseline memory footprint to grow further
-    - Any change in the selection of filter lists, or change in the content of selected filter lists will invalidate µBlock's selfie
-1. Even after the growth in memory baseline, µBlock's _own memory_ footprint is still quite smaller than that of Adblock Plus -- once the garbage collector does its job.
-1. µBlock's much smaller _contributed memory_ footprint to web pages is much smaller than that of ABP
-    - The contributed footprint to web pages is part of the memory footprint of the web pages themselves 
-    - As opposed to an extension's own memory footprint, visible using Chromium's _"Task Manager"_, the contributed memory footprint to web pages cannot be easily seen by users
-    - Though this measure is not readily visible, it's where you get the biggest bang for the buck with µBlock relative to ABP -- because µBlock **does not** inject thousands of CSS rules into pages and embedded frames.
+1. 如果有一个或多个规则列表需要更新，µBlock 会启动后台任务以获取规则列表的最新版本，无论列表实际是否过期。
+1. 一旦所有规则列表更新完毕，µBlock 就会从内存中刷新并载入最新版本的列表
+    - 这时又会出现一轮短时的内存波动，但最终会被垃圾收集器回收
+    - 同样地所有这些短时内存波动会导致 μBlock 的基准内存占用值增加
+    - 你可以根据自己需要禁止自动更新，但建议让 μBlock 来管理，手动强制更新还是作为第二选择吧
+1. **几分钟之后**，如果没再选择其他规则列表或列表内容没有发生变化，µBlock 会生成一个快照
+    - 有了快照 µBlock 下次载入时就可以跳过解析和排列数据的步骤
+    - 生成快照同样也会导致短时的内存波动，但最终也会被垃圾收集器回收
+    - 同样地所有这些短时内存波动会导致 μBlock 的基准内存占用值增加
+    - 任何更改规则列表的选择和列表内容发生变化都会使 μBlock 的快照作废
+1. 即使基准内存占用值增加，在进行垃圾回收以后 μBlock 的_自身内存占用_依然要比 Adblock Plus 要少一些。
+1. µBlock 在打开网页之后 _增加的一小部分内存占用_也远比 ABP 来的少
+    - 打开网页以后增加的内存占用只是网页本身内存占用的一部分
+    - 相对于用 Chromium 的_"任务管理器"_查看的扩展自身内存占用值，打开网页后增加的内存占用值用户是无法轻易查看到的
+    - 虽然这个值不太直观，但已经足以得出 μBlock 比 ABP 节省内存的结论了，毕竟 µBlock **没有**将数千条 CSS  规则插入到网页和嵌入框架当中
 
-Now if you have reached the point where there is a valid µBlock selfie, this is when µBlock will run the most efficiently.
+所以如果你此时的 µBlock 已经有了一份有效的快照，µBlock 的运行效率就最高。
 
 The next time you launch µBlock and there is a valid selfie, the load time will be a fraction of the load time when no selfie is available, and µBlock's baseline memory footprint will be smaller than when µBlock launches without a selfie available.
 
