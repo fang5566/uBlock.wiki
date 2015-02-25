@@ -12,17 +12,17 @@
     - 生成快照同样也会导致短时的内存波动，但最终也会被垃圾收集器回收
     - 同样地所有这些短时内存波动会导致 μBlock 的基准内存占用值增加
     - 任何更改规则列表的选择和列表内容发生变化都会使 μBlock 的快照作废
-1. 即使基准内存占用值增加，在进行垃圾回收以后 μBlock 的_自身内存占用_依然要比 Adblock Plus 要少一些。
-1. µBlock 在打开网页之后 _增加的一小部分内存占用_也远比 ABP 来的少
+1. 即使基准内存占用值增加，在进行垃圾回收以后 μBlock 的_自身内存占用_ 依然要比 Adblock Plus 要少一些。
+1. µBlock 在打开网页之后 _增加的一小部分内存占用_ 也远比 ABP 来的少
     - 打开网页以后增加的内存占用只是网页本身内存占用的一部分
-    - 相对于用 Chromium 的_"任务管理器"_查看的扩展自身内存占用值，打开网页后增加的内存占用值用户是无法轻易查看到的
+    - 相对于用 Chromium 的_"任务管理器"_ 查看的扩展自身内存占用值，打开网页后增加的内存占用值用户是无法轻易查看到的
     - 虽然这个值不太直观，但已经足以得出 μBlock 比 ABP 节省内存的结论了，毕竟 µBlock **没有**将数千条 CSS  规则插入到网页和嵌入框架当中
 
-所以如果你此时的 µBlock 已经有了一份有效的快照，µBlock 的运行效率就最高。
+如果你此时的 µBlock 已经有了一份有效的快照，那么它的运行效率就最高。
 
-The next time you launch µBlock and there is a valid selfie, the load time will be a fraction of the load time when no selfie is available, and µBlock's baseline memory footprint will be smaller than when µBlock launches without a selfie available.
+因为下次你启动 µBlock 时如果有一份有效的快照，那它的载入时间就会比没有快照时缩短很多，基准内存占用也比没有时要少。
 
-So my point is that µBlock will perform best efficiency wise if you leave it time to optimize itself after installation: In subsequent launches, µBlock will perform more efficiently than what you may have observed right after you installed it.
+所以我的观点是如果你让 µBlock 在安装以后自我优化，那它的运行效率就会最高，意思是 µBlock 在后续启动时的运行效率比你初次安装时观察到的要更高。
 
 ***
 
