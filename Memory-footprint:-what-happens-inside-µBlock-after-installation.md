@@ -24,6 +24,7 @@
 
 所以我的观点是如果你让 µBlock 在安装以后自我优化，那它的运行效率就会最高，意思是 µBlock 在后续启动时的运行效率比你初次安装时观察到的要更高。
 
+<sub>[1] 参见 <https://www.youtube.com/watch?v=BpypOeK10N8></sub>
 ***
 
 Also, if you want to look at memory figures, aside the above notes regarding garbage collection, keep in mind:
@@ -33,7 +34,6 @@ Also, if you want to look at memory figures, aside the above notes regarding gar
 - Sometimes a browser's garbage collector ("GC") is lazier than others, i.e. it may takes longer to kick in.
     - In my benchmarks, it has happened I had to force a GC cycle using dev tools.
 
-<sub>[1] 参见 <https://www.youtube.com/watch?v=BpypOeK10N8></sub>
 ***
 
 - Notes: the above is especially true for Chromium-based browser. However with the [early preview of the Firefox version](https://github.com/gorhill/uBlock/issues/27#issuecomment-67308172), the memory churning referred to above seems to result in much smaller memory peak usage.
