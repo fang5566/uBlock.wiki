@@ -27,15 +27,15 @@
 <sub>[1] 参见 <https://www.youtube.com/watch?v=BpypOeK10N8></sub>
 ***
 
-Also, if you want to look at memory figures, aside the above notes regarding garbage collection, keep in mind:
+如果你想自行观察内存占用，除了上面提到的垃圾回收，还要注意以下一些事项：
 
-- The [Chromium bug](https://code.google.com/p/chromium/issues/detail?id=441500) which causes systemetically a memory leak when opening an extension popup UI.
-- Currently opened extension option page(s) contribute to increase the extension's memory use
-- Sometimes a browser's garbage collector ("GC") is lazier than others, i.e. it may takes longer to kick in.
-    - In my benchmarks, it has happened I had to force a GC cycle using dev tools.
+- 这个 [Chromium 的 bug](https://code.google.com/p/chromium/issues/detail?id=441500) 会导致打开扩展弹出界面时系统性地产生内存泄漏
+- 当前打开的扩展选项页面会增加扩展本身的内存占用值
+- 有时一个浏览器的垃圾回收功能 ("GC") 会比其他浏览器来的懒，也就是更迟才执行
+    - 在测试时发生过我得使用开发工具强制执行 GC 的情形
 
 ***
 
-- Notes: the above is especially true for Chromium-based browser. However with the [early preview of the Firefox version](https://github.com/gorhill/uBlock/issues/27#issuecomment-67308172), the memory churning referred to above seems to result in much smaller memory peak usage.
-- Related: ["Notes on memory benchmarks, selfies"](https://github.com/gorhill/uBlock/wiki/Notes-on-memory-benchmarks,-selfies)
-- Beware: ["Popup UI of extensions causes systematic memory leaks"](https://code.google.com/p/chromium/issues/detail?id=441500)
+- 注意：上述情况是从基于 Chromium 的浏览器中测出的，但在[早期的 Firefox 预览版本](https://github.com/gorhill/uBlock/issues/27#issuecomment-67308172)当中，内存波动导致的内存占用峰值来得更小。
+- 相关文章：["关于内存占用基准测试以及快照的注意事项"](https://github.com/fang5566/uBlock/wiki/Notes-on-memory-benchmarks,-selfies)
+- 提示：["扩展弹出界面会产生系统性的内存泄漏"](https://code.google.com/p/chromium/issues/detail?id=441500)
