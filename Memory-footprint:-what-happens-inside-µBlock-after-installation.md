@@ -1,7 +1,7 @@
-1. µBlock will load the default selection of filter lists:
-    - This causes short-term memory churning (loading/parsing/sorting/storing), which short-term memory will be garbage-collected eventually
-    - All this short-term memory churning causes µBlock's baseline memory footprint to grow further
-1. **A few minutes later**, µBlock will look whether one or more filter lists need to be updated
+1. µBlock 会载入默认选择的过滤规则列表：
+    - 这时会出现短时的内存波动（因为在载入、解析、排序和保存），但最终会被垃圾收集器回收
+    - 所有这些短时的内存波动会导致 μBlock 的基准内存占用值增加
+1. **几分钟之后**，µBlock 会检查是否有过滤规则列表需要更新
 1. If one or more filter lists need to be updated, µBlock will launch a background task which will fetch an updated version of whatever filter list is deemed obsolete
 1. Once all filter lists are brought up to date, µBlock will flush from memory all filters and reload with the latest version
     - This will causes another round of short-term memory churning, which short-term memory will be garbage-collected eventually
