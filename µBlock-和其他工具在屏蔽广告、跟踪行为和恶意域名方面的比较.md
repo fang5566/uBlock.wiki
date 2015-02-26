@@ -11,7 +11,7 @@
 ![Privacy benchmark graph](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/privex-201502-16.png)
 注：连接到第三方服务器的网络请求数量，柱状图越低表示越少连接到第三方服务器
 
-说明："第三方"是指和当前页面的域名不一样的网域。其实有很多所谓的"第三方"网域与网页所在域名同属一个主体，例如 `yimg.com` 属于 `yahoo.com` 所有。但基准测试的代码无法知晓这些，除非用了存有谁拥有哪些域名的综合数据库，这我也做不到。而且在比较不同过滤工具及不使用过滤工具的差别时基准测试也很有用。
+说明："第三方"是指和当前页面的域名不一样的网域。其实有很多所谓的"第三方"网域与网页所在域名同属一个主体，例如 `yimg.com` 属于 `yahoo.com` 所有。但基准测试的代码无法知晓这些，除非用了存有谁拥有哪些域名的综合数据库，这我也做不到。在比较不同过滤工具及不使用过滤工具的差别时这项基准测试仍旧很有用。
 
 这里使用的是来自[参考基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)的 84 条 URL。
 
