@@ -10,7 +10,7 @@
 
 #### "µBlock 拥有 ABP 的所有特性！"
 
-µBlock 做的是自己，并不想成为像 Adblock Plus 或其他一样的存在。
+µBlock 走自己的路，并不想成为 Adblock Plus 们。
 
 我们不支持 `$document` 规则选项，参见 [issue #405](https://github.com/gorhill/uBlock/issues/405)。在我写作本文时，我看到 _EasyList_ 里有 10 条这样的规则。
 
