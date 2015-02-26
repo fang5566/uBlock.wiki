@@ -21,7 +21,7 @@
     - [Myth: µBlock consumes over 80MB](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-consumes-over-80MB)
     - [Myth: µBlock is just slightly less resource intensive than Adblock Plus](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
-- [µBlock and others: Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)
+- [µBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](/fang5566/uBlock/wiki/%C2%B5Block-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83)
 - [gorhill 用的过滤规则列表](https://github.com/fang5566/uBlock/wiki/gorhill-%E7%94%A8%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [通过不同视频来并排比较复杂网页的载入速度](/fang5566/uBlock/wiki/%E9%80%9A%E8%BF%87%E4%B8%8D%E5%90%8C%E8%A7%86%E9%A2%91%E6%9D%A5%E5%B9%B6%E6%8E%92%E6%AF%94%E8%BE%83%E5%A4%8D%E6%9D%82%E7%BD%91%E9%A1%B5%E7%9A%84%E8%BD%BD%E5%85%A5%E9%80%9F%E5%BA%A6)
