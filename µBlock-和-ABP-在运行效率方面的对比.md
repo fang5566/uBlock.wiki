@@ -85,7 +85,7 @@ ABP 和 µBlock 需要根据各自的过滤规则库对每个网络请求的 URL
 
 上图大致是用来描述 Adblock Plus 比 μBlock 多占用了多少内存，它显示出 ABP 比起 μBlock 所占用的**内存增量** -- 所以基本上 μBlock 就是上图的横轴。如果 ABP 和 μBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
 
-纵轴以 MB 为单位显示内存占用值，横轴是以秒为单位显示时间，而数据是在播放[这个视频](https://www.youtube.com/watch?v=DKM78oV_ftg)时提取出的（请将该视频视作原始数据 -- [这是它对应的 spreadsheet 文件](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods)，有疑问时还可以查看这个文件）。
+纵轴以 MB 为单位显示内存占用值，横轴是以秒为单位显示时间，而数据是在播放[这个视频](https://www.youtube.com/watch?v=DKM78oV_ftg)时提取出的（请将该视频视作原始数据 -- [这是它对应的电子表格文件](https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/ublock-vs-abp-timeline.ods)，有疑问时还可以查看这个文件）。
 
 蓝色区域表示 ABP 本身比起 μBlock 多消耗的内存，而橙色区域表示打开网页后 ABP 多消耗多少内存。ABP 会系统性地导致网页消耗更多内存，在打开某些网站时常常会多达 100MB。这类短期的内存开销也不便宜，也意味着 CPU 需要更高负荷运行。
 
