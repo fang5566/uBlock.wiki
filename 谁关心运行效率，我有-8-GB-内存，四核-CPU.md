@@ -26,8 +26,7 @@
 
 CPU 占用<br>
 ![CPU overhead](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/cpu-usage-overall-chart-20141226.png)
-统计在基准测试中扩展本身累计的内存占用
-基准测试中收集到的CPU占用率样本（每秒的百分比）总和
+统计在基准测试中扩展本身累计的内存占用；基准测试中收集到的CPU占用率样本（每秒的百分比）总和
 
 内存占用值<br>
 ![Memory overhead](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-overall-chart-20141224.png)
