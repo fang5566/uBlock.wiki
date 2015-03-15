@@ -14,7 +14,7 @@
 
 ***
 
-> "来吧，哥们儿，我们花钱买硬件就是为了用它们" [[原文](https://news.ycombinator.com/item?id=8803595)]
+> "来吧，哥们儿，这些硬件就是买来用的" [[原文](https://news.ycombinator.com/item?id=8803595)]
 
 这是_浪费_ 而非_使用_。
 
