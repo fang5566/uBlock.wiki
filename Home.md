@@ -16,8 +16,8 @@
 - [µBlock 和 ABP 在运行效率方面的对比](/fang5566/uBlock/wiki/%C2%B5Block-%E5%92%8C-ABP-%E5%9C%A8%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%E6%96%B9%E9%9D%A2%E7%9A%84%E5%AF%B9%E6%AF%94)
     - [Own memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
-- Myths and counterpoints
-    - [Counterpoint: Who care about efficiency, I have 8 GB and/or a quad-core CPU](https://github.com/gorhill/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU)
+- 流言和反对声
+    - [反对声：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
     - [Myth: µBlock consumes over 80MB](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-consumes-over-80MB)
     - [Myth: µBlock is just slightly less resource intensive than Adblock Plus](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
