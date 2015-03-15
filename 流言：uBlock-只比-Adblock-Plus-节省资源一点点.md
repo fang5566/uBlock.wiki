@@ -1,15 +1,15 @@
-No: it is significantly less resource intensive than Adblock Plus ("ABP").
+不，它比 Adblock Plus  ("ABP") 节省资源多了。
 
-Sloppy benchmarks can lead to the myth that uBlock is just a tad less resource intensive than ABP.
+只有马虎的测试结果才会得出 uBlock 只比 Adblock Plus 节省资源一点点的结论。
 
-Rigorous benchmarks demonstrate that uBlock is significantly more efficient than ABP.
+只要是严格的测试都会显示出 uBlock 的运行效率比 ABP 高出许多。
 
-Examples of sloppiness:
+以下是我所说的马虎问题：
 
-- Using memory footprint figures **before** the browser's garbage collector kicks in
-- Not taking measures to avoid tainting memory footprint with [Chromium bug 441500](https://code.google.com/p/chromium/issues/detail?id=441500)
-- Using memory footprint figures while option pages for one of the extension are opened
-- Disregarding the [contributed memory footprint to web pages](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
-- Comparing memory footprint after extensions have run for a significantly different amount of time
-- Using memory footprint figures after one of the extension has performed a one-time resource-intensive task (updating filter lists, etc.)
-- Not taking into account the amount of filters in both extensions
+- 在执行垃圾回收**之前**就得出内存占用值
+- 没有采取措施避免内存占用值受到 [Chromium bug 441500](https://code.google.com/p/chromium/issues/detail?id=441500) 的影响
+- 得出内存占用值时有扩展的选项页面打开着
+- 没有注意到[打开网页时引起的内存占用值增加](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
+- 在扩展运行不同的一段时间后再比较内存占用值
+- 得出内存占用值是在扩展曾经执行过耗费资源的任务（比如更新过滤规则列表等等）的情况下
+- 没有考虑两个扩展各自开启的过滤规则数量
