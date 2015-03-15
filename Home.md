@@ -19,7 +19,7 @@
 - 流言和反对声
     - [反对声：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
     - [Myth: µBlock consumes over 80MB](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-consumes-over-80MB)
-    - [Myth: µBlock is just slightly less resource intensive than Adblock Plus](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
+    - [流言：uBlock 只比 Adblock Plus 节省资源一点点](https://github.com/fang5566/uBlock/wiki/%E6%B5%81%E8%A8%80%EF%BC%9AuBlock-%E5%8F%AA%E6%AF%94-Adblock-Plus-%E8%8A%82%E7%9C%81%E8%B5%84%E6%BA%90%E4%B8%80%E7%82%B9%E7%82%B9)
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
 - [µBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](/fang5566/uBlock/wiki/%C2%B5Block-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83)
 - [gorhill 用的过滤规则列表](https://github.com/fang5566/uBlock/wiki/gorhill-%E7%94%A8%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)
