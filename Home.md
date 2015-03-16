@@ -1,4 +1,4 @@
-- [更新日志](https://github.com/gorhill/uBlock/releases) ([旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log))
+- [更新日志](https://github.com/gorhill/uBlock/releases) （[旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log)）
 - [快速指南：弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [μBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/%C2%B5Block-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
