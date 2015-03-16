@@ -47,4 +47,4 @@
 
 #### 有YouTube 规则的选项类似 ABP（或是 Facebook 规则的选项类似 ABP）吗？
 
-这些规则列表没有标明符合 Creative Common license，所以 µBlock 是不会自带这些规则列表的，不过你可以在自定义规则列表那里手动添加。你可以在这里找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/fang5566/uBlock/wiki/Filter-lists-from-around-the-web)。
+这些规则列表没有标明符合 Creative Common license，所以 µBlock 是不会自带这些规则列表的，不过你可以在自定义规则列表那里手动添加。你可以在这里找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/fang5566/uBlock/wiki/%E6%9D%A5%E8%87%AA%E4%BA%92%E8%81%94%E7%BD%91%E5%90%84%E5%A4%84%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)。
