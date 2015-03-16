@@ -16,8 +16,8 @@
 - [µBlock 和 ABP 在运行效率方面的对比](/fang5566/uBlock/wiki/%C2%B5Block-%E5%92%8C-ABP-%E5%9C%A8%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%E6%96%B9%E9%9D%A2%E7%9A%84%E5%AF%B9%E6%AF%94)
     - [Own memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
-- 流言和反对声
-    - [反对声：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
+- 流言和不同观点
+    - [不同观点：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
     - [流言：uBlock 消耗超过 80MB 的内存](https://github.com/fang5566/uBlock/wiki/%E6%B5%81%E8%A8%80%EF%BC%9AuBlock-%E6%B6%88%E8%80%97%E8%B6%85%E8%BF%87-80MB-%E7%9A%84%E5%86%85%E5%AD%98)
     - [流言：uBlock 只比 Adblock Plus 稍微节省资源一点](https://github.com/fang5566/uBlock/wiki/%E6%B5%81%E8%A8%80%EF%BC%9AuBlock-%E5%8F%AA%E6%AF%94-Adblock-Plus-%E7%A8%8D%E5%BE%AE%E8%8A%82%E7%9C%81%E8%B5%84%E6%BA%90%E4%B8%80%E7%82%B9)
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
