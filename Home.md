@@ -1,7 +1,7 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) （[旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log)）
 - [快速指南：弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
-- [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/%C2%B5Block-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
+- [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
 - [关于扩展需要获得的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%BE%97%E7%9A%84%E6%9D%83%E9%99%90)
 - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](/fang5566/uBlock/wiki/%E4%BB%8E%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E8%A7%92%E5%BA%A6%E9%98%90%E8%BF%B0-%CE%BCBlock-%E5%AE%89%E8%A3%85%E4%BB%A5%E5%90%8E%E5%86%85%E9%83%A8%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88)
 - [About that CSS selector with "www.faceporn.net" in it...](https://github.com/gorhill/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
