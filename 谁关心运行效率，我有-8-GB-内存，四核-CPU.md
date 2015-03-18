@@ -1,4 +1,4 @@
-做的更多，要的更少是软件应有的品质，对于 μBlock 的用户来说，它体现在：
+做的更多，要的更少是软件应有的品质，对于 uBlock 的用户来说，它体现在：
 
 - 载入网页时 CPU 波动情况更少，意味着网页载入速度明显更快。
 - 更高的内存消耗与更高的 CPU 消耗相关：所有额外消耗的内存都是需要通过垃圾回收进行分配/写入/读取（至少一次）的内存。
@@ -22,7 +22,7 @@
 
 还不够有说服力？试试用[这个在线工具](http://www.numion.com/StopWatch/index.html)来比较一下不同过滤工具在网页载入速度上的差别。
 
-如果你有一个多核 CPU，当然就有大量空闲的 CPU 资源，那你可能感受不到明显的差别，但比起 μBlock，其他过滤工具绝对会使用更多空闲的 CPU资源（见下图）来执行相同的任务。
+如果你有一个多核 CPU，当然就有大量空闲的 CPU 资源，那你可能感受不到明显的差别，但比起 uBlock，其他过滤工具绝对会使用更多空闲的 CPU资源（见下图）来执行相同的任务。
 
 CPU 占用<br>
 ![CPU overhead](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/cpu-usage-overall-chart-20141226.png)
