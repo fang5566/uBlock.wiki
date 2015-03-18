@@ -1,0 +1,42 @@
+#### "uBlock 只是 HTTP Switchboard 的简化版。"
+
+不，uBlock 开发伊始确实提取了 [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) ("HTTPSB") 的 pattern-filtering 引擎用在网络规则和修饰规则上，但这些引擎还需要不断改进力求完善，而所有这些改进是无法回馈给 HTTPSB 的。详情可以查看 [issue #378 "The road ahead"](https://github.com/gorhill/httpswitchboard/issues/378)。
+
+#### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
+
+uBlock 默认也启用 _EasyList_、_EasyPrivacy_、_Malware domains_、和 _Peter Lowes's Ad server_ 规则列表，但消耗的内存仅有 
+ [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，也比 
+[AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器中测出来是这样的。
+
+#### "uBlock 拥有 ABP 的所有特性！"
+
+uBlock 走自己的路，并不想成为 Adblock Plus 们。
+
+我们不支持 `$document` 规则选项，参见 [issue #405](https://github.com/gorhill/uBlock/issues/405)。在我写作本文时，我看到 _EasyList_ 里有 10 条这样的规则。
+
+**请仔细阅读：** 不支持 `$document` 规则选项和 uBlock 比 ABP 更高效的事实之间**没有**一点儿关系。两者有本质上的不同：`$document` 规则选项的目的是在特定站点完全禁用扩展，而我可不想把何时完全禁用扩展的权限交给第三方的规则列表。
+
+#### "ABP 拥有 uBlock 的所有特性！"
+不，uBlock 目前提供的功能更多：
+
+- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/Filter-syntax-extensions)。
+- [本地镜像](https://github.com/fang5566/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring)，目前是实验性功能，今后会正式提供。
+- [动态过滤](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)，允许鼠标指向并点击来屏蔽第一方或第三方的 `script` 和 `iframe` 标签。我认为这是 uBlock 的一项[关键特性](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples)。
+- 更为新式的元素选择工具。
+- 让你默认可以选择更常见的规则列表，无需先手动导入。
+- 支持 hosts 文件（主机名会被翻译为像是 `||www.example.com^` 这样的规则）。
+- 允许将单个网页或整个域名添加为白名单。
+- 允许不加载修饰规则（节省较多内存）。
+- 可在日志中显示哪些网络请求被允许或屏蔽，以及与网络请求匹配的规则。
+
+#### "uBlock 比 Ghostery 或 Disconnect 更节省内存。"
+
+不会，之前我测试过，uBlock 比
+[Ghostery](https://www.ghostery.com) 和 [Disconnect](/disconnectme/disconnect) 都要占内存。不过这只是针对扩展本身占用的内存来说，我没测过它们在打开网页后的内存占用。
+
+至于 CPU 占用，我不太清楚，因为我还没测过（也许今后会测），但我的直觉是 CPU 占用要比 uBlock 高。我[很早以前进行过 CPU 基准测试 ](https://github.com/gorhill/httpswitchboard/wiki/Doesn't-HTTPSB-add-a-significant-overhead-to-network-traffic%3F)，结论正如我所说的那样，但时间过了这么久，情况应该有所变化，我需要重测一遍， 我不得不说这是一件很费时的事情。
+
+别忘了 uBlock、ABP、Adguard 和其他一些扩展允许用户自定义过滤规则，而 Ghostery 或 Disconnect 却做不到。
+
+此外它们还有一些异同，比如：uBlock、_Disconnect_
+和 ABP 都通过了 [GPL](http://en.wikipedia.org/wiki/GNU_General_Public_License) 许可，还有[这点](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)。
