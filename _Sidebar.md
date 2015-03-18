@@ -1,1 +1,1 @@
-[Wiki home](https://github.com/fang5566/uBlock/wiki/)
+[维基首页](https://github.com/fang5566/uBlock/wiki/)
