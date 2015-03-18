@@ -17,7 +17,7 @@
 
 结果：数值分别是指"第三方数目/全部数目"，过滤工具按连接到的第三方网域数目从少到多排列，数值越小，隐私保护得越好。
 
-#### µBlock 0.8.8.1
+#### uBlock 0.8.8.1
 
 - 成对的第一方/第三方网域：**491**
 - 脚本：980 / 1635
@@ -62,15 +62,15 @@
 
 这里显示的是**未屏蔽**内容的差别，如果如果有些内容出现在 A 侧，但没有出现在 B 侧，说明 B 侧屏蔽了 A 侧未屏蔽的内容，反之亦然。
 
-- µBlock/ABP: https://www.diffchecker.com/czy6h5lq
-- µBlock/Ghostery: https://www.diffchecker.com/zapbh5b9
-- µBlock/Disconnect: https://www.diffchecker.com/386c367m
+- uBlock/ABP: https://www.diffchecker.com/czy6h5lq
+- uBlock/Ghostery: https://www.diffchecker.com/zapbh5b9
+- uBlock/Disconnect: https://www.diffchecker.com/386c367m
 
-这些差别可以帮助你决定是否要在其他过滤工具基础上加装 μBlock，但别忘了你也可以让 µBlock 屏蔽更多内容（动态过滤在这方面可能很有用）。
+这些差别可以帮助你决定是否要在其他过滤工具基础上加装 uBlock，但别忘了你也可以让 uBlock 屏蔽更多内容（动态过滤在这方面可能很有用）。
 
 ### 结果观察
 
-有了数据差异比较，用户就能观察 μBlock + 默认设置下的屏蔽内容，我们可以看到有很大一部分隐私暴露给了以下域名：
+有了数据差异比较，用户就能观察 uBlock + 默认设置下的屏蔽内容，我们可以看到有很大一部分隐私暴露给了以下域名：
 
 - `facebook.net` (45)
 - `facebook.com` (44)
@@ -89,7 +89,7 @@
     facebook.com facebook.net * noop
     twitter.com twitter.com * noop
 
-有了这几条动态过滤规则，你就可以将 μBlock 中_"成对的第一方/第三方网域 "_数值从 491 减少到 318，附带网页载入速度明显提高。
+有了这几条动态过滤规则，你就可以将 uBlock 中_"成对的第一方/第三方网域 "_数值从 491 减少到 318，附带网页载入速度明显提高。
 
 如果要在特定站点将上面所屏蔽的域名放行也很简单，比如你想在访问 AnandTech 时使用 Twitter 的 widget，只要将 `twitter.com` 设置为本地 _noop_ 即可，在使用动态过滤矩阵时鼠标指向并点击一下就可以了。
 
@@ -98,7 +98,7 @@
 所有过滤工具都按如下方式配置以便两两对比：
 
 - **Ghostery**：选中 "Widgets" 以外的所有 trackers，不勾选 _"GhostRank"_，点击 _"Update now"_ 来确保使用最新的过滤规则。
-- **µBlock**：初始设置，不做任何修改。
+- **uBlock**：初始设置，不做任何修改。
 - **Adblock Plus**：勾选 _"EasyList"_ + _"EasyPrivacy"_、_"Peter Lowe's list"_ 和 _"Malware Domains"_ 列表，不勾选_"允许非侵入式广告 "_并点击_"立即更新 "_
 - **Disconnect**：初始设置，不做任何修改。
 
