@@ -81,7 +81,7 @@ _静态过滤_ 是指存在于过滤规则列表中的过滤规则，例如使�
 
 #### 注意
 
-请记住 _noop_ 规则**只**会忽略其他动态过滤规则，静态过滤规则仍完全保持不变，意味着你在内嵌的 Youtube 视频里不会看到广告。
+请记住 _noop_ 规则**只**会忽略范围更广的动态过滤规则，静态过滤规则仍完全保持不变，意味着你在内嵌的 Youtube 视频里不会看到广告。
 
 ***
 
@@ -119,12 +119,12 @@ _allow_ 规则最适合用来恢复某些被静态过滤规则破坏的页面。
 
 对用户来说，鼠标指向并点击一下就可以解决问题，明显比手动创建一条 `@@||boldchat.com$~third-party` 这样的例外静态规则更方便，后者还会强制重新载入所有静态规则（引起内存波动）。
 
-<sup>另一个恢复破损页面的[例子](https://www.youtube.com/watch?v=8bzB6tESynM)。</sup>
+<sup>另一个恢复被破坏页面的[例子](https://www.youtube.com/watch?v=8bzB6tESynM)。</sup>
 ***
 
 #### 注意
 
-Typically, use only narrow _allow_ dynamic filtering rules to un-break sites. As these _allow_ rules override any static filtering, this means if you use a too broad _allow_ dynamic filtering rule you could start to allow in ads/trackers/annoyances.
+通常情况下请使用更精确的 _allow_ 动态过滤规则来恢复被破坏的页面，因为这些 _allow_ 规则会覆盖所有静态规则，意味着如果你使用了宽泛的  _allow_ 规则， 广告、跟踪者和其他干扰可能又会冒出来。
 
 ***
 
@@ -135,4 +135,4 @@ All dynamic rules are temporary by default: Click the padlock if you want to per
 - If you <kbd>Ctrl</kbd>-click to set/unset a rule, it will be immediately persisted (<kbd>command ⌘</kbd>-click on Mac)
 
 ***
-More: [Take control of your privacy in your own hands](https://github.com/gorhill/uBlock/issues/433#issuecomment-68488686) (will move this here eventually, I need a break)
+更多内容参见：[将隐私掌控在你手中](https://github.com/gorhill/uBlock/issues/433#issuecomment-68488686)（等我稍微休息一下再把文章搬过来）
