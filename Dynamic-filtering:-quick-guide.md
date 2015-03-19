@@ -128,11 +128,11 @@ _allow_ 规则最适合用来恢复某些被静态过滤规则破坏的页面。
 
 ***
 
-All dynamic rules are temporary by default: Click the padlock if you want to persist the ruleset for a specific web site.
-- The padlock will be visible **if and only if** there is at least one temporary rule in the pane
-- This is really the optimal way to use dynamic filtering, as using this feature is often a matter of trial and error
-- This prevents ruleset pollution: your ruleset will be only those which you will have explicitly persisted
-- If you <kbd>Ctrl</kbd>-click to set/unset a rule, it will be immediately persisted (<kbd>command ⌘</kbd>-click on Mac)
+默认情况下所有动态过滤规则都是临时规则，点击规则上的锁可以将其加入到该站点的永久规则集。
+- **当且仅当**面板中至少有一条临时规则时才会出现一把锁
+- 这是使用动态过滤相对更好的做法，毕竟使用动态过滤常常伴随着尝试和出错
+- 这样做会避免污染规则集，你的规则集只会有你明确永久加入的规则。
+- 如果你按住 <kbd>Ctrl</kbd> 并点击来创建或取消一条规则，它会立刻加入永久规则集（Mac 上是按住 <kbd>command ⌘</kbd>并点击。
 
 ***
 更多内容参见：[将隐私掌控在你手中](https://github.com/gorhill/uBlock/issues/433#issuecomment-68488686)（等我稍微休息一下再把文章搬过来）
