@@ -2,7 +2,7 @@
 
 ***
 
-下图显示的是动态过滤面板 ([只针对高级用户开启](https://github.com/fang5566/uBlock/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7%E7%89%B9%E6%80%A7)):
+下图显示的是动态过滤面板（[只针对高级用户开启](https://github.com/fang5566/uBlock/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7%E7%89%B9%E6%80%A7)）：
 
 ![figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-01.png)
 
@@ -49,39 +49,39 @@ _静态过滤_ 是指存在于过滤规则列表中的过滤规则，例如使�
 
 #### 注意
 
-**_Dynamic filtering_ overrides _static filtering_**. This means a _block_ dynamic rule will override any existing _allow_ static filters. This means you can block with 100% certainty using dynamic filtering rules. Similarly, an _allow_ dynamic filtering rule will override any existing _block_ static filters, i.e. you can allow with 100% certainty with dynamic filtering (useful to un-break sites broken by some static filters).
+**_动态过滤_ 会覆盖_静态过滤_**，也就是说一条用于_屏蔽_ 的动态规则会覆盖任何已有的用于_允许_ 的静态规则。这表示你可以用动态过滤规则达到 100% 的屏蔽目的（适用于恢复被某些静态规则破坏的页面）。
 
 ***
 
-All embedded 3rd-party frames were blocked on the page. Good. However it appears there was an embedded Youtube video in the article:
+很好，所有嵌入页面的第三方帧框架都被屏蔽了。不过似乎这个网页有一个 Youtube 视频嵌入：
 
 ![figure 6](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-06.png)
 
-If you want to block all 3rd-party frames by default, except for embedded Youtube videos on that particular site, two solutions.
+如果你想默认屏蔽某个网站的所有第三方帧框架，但不屏蔽内嵌的 Youtube 视频，有两个办法：
 
-##### First solution
+##### 第一种办法
 
-Create a local  _noop_ rule for 3rd-party frames:
+为第三方帧框架创建一条本地 _noop_ 规则：
 
 ![figure 7](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-07.png)
 
-It works, the embedded Youtube video can now be played.
+正常了，现在内嵌的 Youtube 视频显示出来了。
 
-However the above rule would result in all 3rd-party frames on the site to be unblocked. Not so good.
+但上面的规则会导致该站点的所有第三方帧框架都被允许，这可不太好。
 
-##### Second solution
+##### 第二种办法
 
-Create a local _noop_ rule for `youtube.com`:
+为 `youtube.com` 创建一条本地 _noop_ 规则：
 
 ![figure 8](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-08.png)
 
-This will prevent dynamic filtering rules to apply to anything from `youtube.com`, but only on that site.
+这会阻止动态过滤规则对 `youtube.com` 的一切生效，但只适用于该站点。
 
 ***
 
-#### Important
+#### 注意
 
-Remember that _noop_ rules bypass **only** broader dynamic filtering rules, static filtering is left completely intact, which means you won't see ads in the embedded Youtube videos.
+请记住 _noop_ rules bypass **only** broader dynamic filtering rules, static filtering is left completely intact, which means you won't see ads in the embedded Youtube videos.
 
 ***
 
