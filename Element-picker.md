@@ -1,19 +1,19 @@
 元素选择器是用来辅助用户创建网络规则或修饰规则。
 
-If there is an element on a web page you wish to remove forever, open the extension's popup menu, and click the small ["eye-dropper" icon](http://fontawesome.io/icon/eyedropper/). You will enter the interactive element picker-mode.
+如果你要永久去除页面上的某个元素，先打开扩展的弹出界面，然后点击那个小小的["吸管"图标](http://fontawesome.io/icon/eyedropper/)，进入交互式操作的元素选择器模式。
 
-![Element picker](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ss-element-picker.png)
+![元素选择器](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ss-element-picker.png)
 
-Once in element-picker mode, you have to point and click on the element you wish to remove.
+进入元素选择器模式后，你可以鼠标指向并点击要去除的元素。
 
-Once you click on the element, you will be presented with a modal dialog box which allows you to select, and optionally edit and create a filter for the element you wish to remove from the web page.
+点击后会显示一个模态窗口让你选择、编辑并创建相应的过滤规则来去除页面上的元素。
 
-If possible, a network filter will be offered, and a list of cosmetic filters, aka CSS selectors which have been derived from the element you clicked. These CSS selectors are to be used as cosmetic filters. The top most CSS selector is the most specific which could be derived from the element you clicked. The bottom-most is the farthest, the least specific.
+如果合适的话，它会给出对应的网络规则以及一系列修饰规则，即从你点击的元素那里得到的 CSS 选择符。这些 CSS 选择符会被当作修饰规则来使用。最上面那个 CSS 选择符最精确，最下面那个最不精确。
 
-When you click on one of the pre-computed CSS selector, you will be shown what effect it will have on the page. You may want to ensure a CSS selector will not also get rid of useful items on the page. If you hold `ctrl` while clicking on an entry in the list, only the selector of the entry itself will be used, rather than the full path of selectors.
+点击其中一个预计算的 CSS 选择符时你会看到页面发生了变化，你需要确保这条 CSS 选择符不会干掉页面其他有用的内容。如果按住 `ctrl` 再点击一个 CSS 选择符，则只会使用这个选择符本身，而不是选择符的完整路径。
 
-You may manually edit the selector. However the result needs to be a valid filter, otherwise you won't be allowed to create a filter out of it. A valid filter in the context of the element picker is one which matches at least one element on the web page.
+你可以手动编辑选择符，但必须保证最终是有效的规则，否则你无法成功创建。一条有效的过滤规则必须至少匹配网页里的一个元素。
 
-You may quit the interactive element picker by clicking the _Quit_ button (or press _Esc_). You may close the modal dialog and go pick an element again by clicking the _Pick_ button.
+点击_放弃_按钮或按 _Esc_ 键可以离开元素选择器模式，点击_选择_按钮可以关闭窗口重新选择元素。
 
-The _Create_ button will be enabled only if a proper filter can be created from the content of the text area. Once you click the _Create_ button, the element picker will add the necessary tokens to ensure the filter apply **only** to the current web site, will add it to your custom list of filters and save it.
+只有在文本框中有适合创建的规则时_创建_按钮才可点击。点击_创建_按钮之后，元素选择器会添加必要的参数将过滤规则**限定**在当前站点，并保存到你的自定义过滤规则列表。
