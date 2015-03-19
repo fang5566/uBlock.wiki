@@ -49,7 +49,7 @@ _静态过滤_ 是指存在于过滤规则列表中的过滤规则，例如使�
 
 #### 注意
 
-**_动态过滤_ 会覆盖_静态过滤_**，也就是说一条用于_屏蔽_ 的动态规则会覆盖任何已有的用于_允许_ 的静态规则。这表示你可以用动态过滤规则达到 100% 的屏蔽目的（适用于恢复被某些静态规则破坏的页面）。
+**_动态过滤_ 会覆盖_静态过滤_**，也就是说一条 _block_ 动态规则会覆盖任何现有的 _allow_ 静态规则。这表示你可以用动态过滤规则达到 100% 的屏蔽目的（适用于恢复被某些静态规则破坏的页面）。
 
 ***
 
@@ -81,48 +81,48 @@ _静态过滤_ 是指存在于过滤规则列表中的过滤规则，例如使�
 
 #### 注意
 
-请记住 _noop_ rules bypass **only** broader dynamic filtering rules, static filtering is left completely intact, which means you won't see ads in the embedded Youtube videos.
+请记住 _noop_ 规则**只**会忽略其他动态过滤规则，静态过滤规则仍完全保持不变，意味着你在内嵌的 Youtube 视频里不会看到广告。
 
 ***
 
-What if you want to block 3rd-party frames everywhere by default, but want whatever embedded Youtube video to not be blocked by default on any site?
+如果你想默认屏蔽所有网站的第三方帧框架，但不屏蔽任何网站内嵌的 Youtube 视频，那又该怎么办？
 
-It is just a matter of creating a global _noop_ rule for `youtube.com`:
+只要为 `youtube.com` 创建一条全局 _noop_ 规则就可以了：
 
 ![figure 9](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-09.png)
 
-Which means: do not apply any dynamically filtering rule to `youtube.com` by default (i.e. everywhere).
+上图表示所有动态过滤规则默认不会在 `youtube.com` 任何地方生效。
 
 ***
 
-#### Important
+#### 注意
 
-**_Local_ dynamic filtering rules override _global_ ones.**
+**_本地_ 动态过滤规则会覆盖_全局_ 规则。**
 
-In other words: **More specific dynamic filtering rules override less specific ones.** For example, dynamic filtering rules for `youtube.com` (specific) override dynamic filtering rules for `3rd-party frames` (generic).
+换句话说：**更专用的动态过滤规则会覆盖较不专用的规则。**例如，`youtube.com` 的动态过滤规则（专用）会覆盖`第三方帧框架`的动态过滤规则（通用） 。
 
 ***
 
-We covered the _block_ and _noop_ dynamic filtering rules. What about the _allow_ rule?
+我们已经谈过了_block_ 和 _noop_ 这两种动态过滤规则，那 _allow_ 规则呢？
 
-The dynamic filtering _allow_ rule is most useful to un-break sites broken by some static filters.
+_allow_ 规则最适合用来恢复某些被静态过滤规则破坏的页面。
 
-[Someone found out](https://twitter.com/r3volution11/status/549584186320117760) Boldchat site was broken when using µBlock:
+[有些人遇到过](https://twitter.com/r3volution11/status/549584186320117760) Boldchat 的页面被 uBlock 给破坏了：
 
 ![figure 10](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-10.png)
 
-The content of the dynamic filtering pane makes it clear that there is a static filter somewhere blocking network requests to `boldchat.com`. Turned out there was static filter `boldchat.com` in _"Peter Lowe's Ad Server"_ list.
+从动态过滤面板显示的内容我们很容易看出应该在哪里有一条静态过滤规则屏蔽了到 `boldchat.com` 的网络请求。最后我们发现在 _"Peter Lowe's Ad Server"_ 列表里有一条 `boldchat.com` 静态规则。
 
-Using a local  _allow_ dynamic filtering rule fixes the breakage:
+接着可以使用一条本地 _allow_ 规则来修复破损的页面：
 
 ![figure 11](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-11.png)
 
-It is easier for a user to point-and-click for a quick fix then to actually craft an exception static filter like `@@||boldchat.com$~third-party` and force a reload of all static filters (big memory churning).
+对用户来说，鼠标指向并点击一下就可以解决问题，明显比手动创建一条 `@@||boldchat.com$~third-party` 这样的例外静态规则更方便，后者还会强制重新载入所有静态规则（引起内存波动）。
 
-<sup>[Another example](https://www.youtube.com/watch?v=8bzB6tESynM) of un-breaking a site.</sup>
+<sup>另一个恢复破损页面的[例子](https://www.youtube.com/watch?v=8bzB6tESynM)。</sup>
 ***
 
-#### Important
+#### 注意
 
 Typically, use only narrow _allow_ dynamic filtering rules to un-break sites. As these _allow_ rules override any static filtering, this means if you use a too broad _allow_ dynamic filtering rule you could start to allow in ads/trackers/annoyances.
 
