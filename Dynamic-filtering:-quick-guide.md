@@ -1,53 +1,53 @@
-[Back to "Dynamic-filtering"](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
+[返回"动态过滤"页面](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4)
 
 ***
 
-Dynamic filtering pane ([available only to advanced users](https://github.com/gorhill/uBlock/wiki/Advanced-user-features)):
+下图显示的是动态过滤面板 ([只针对高级用户开启](https://github.com/fang5566/uBlock/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7%E7%89%B9%E6%80%A7)):
 
 ![figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-01.png)
 
 ***
 
-#### Important
+#### 注意
 
-_Static filtering_ refers to the filters which comes from the filter lists, i.e. _EasyList_, _EasyPrivacy_, hpHosts, etc. _Dynamic filtering_ are those filtering rules which have an air of firewall rules.
+_静态过滤_ 是指存在于过滤规则列表中的过滤规则，例如使用 _EasyList_、_EasyPrivacy_、hpHosts 等等。_动态过滤_ 则是好比防火墙规则那样的过滤规则。
 
 ***
 
-**First column**: what is to be dynamically filtered:
+**第一列**是动态过滤的对象：
 
 ![figure 2](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-02.png)
 
-As you can see, you can create dynamic filtering rules for object types, or hostnames according to their origin.
+如你所见，你可以按照对象类型或主机名的源地址创建动态过滤规则。
 
-The color of an entry indicate whether all requests were blocked (reddish), all requests were allowed (greenish), or some were blocked some were allowed (yellowish).
+每个条目的颜色可以用来判断所有请求是被屏蔽（红色），被允许（绿色），还是部分屏蔽部分允许（黄色）。
 
-In bold, domain names. Domain names are hostnames, but hostnames are not necessarily domain names from µBlock's point of view: domain names are extracted as per [Mozilla Public Suffix list](https://publicsuffix.org/).
+加粗的是域名，域名可以看作是主机名，但主机名不能看成是域名，因为 uBlock 所认可的域名必须来自 [Mozilla Public Suffix 列表](https://publicsuffix.org/)。
 
-**Second column**: **_global_** dynamic filtering rules, i.e. whatever rule appears in this column applies everywhere, on _all_ sites:
+**第二列**是**_全局_** 的动态过滤规则，所有在这列出现的过滤规则在_任何_ 网站的任何位置均可生效：
 
 ![figure 3](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-03.png)
 
-**Third column**: **_local_** dynamic filtering rules, i.e. whatever rule appears in this column applies to the _current_ site only:
+**第三列**是**_本地_** 的动态过滤规则，所有在这列出现的过滤规则只在_当前_ 网站生效：
 
 ![figure 4](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-04.png)
 
-The cells in the third column gives an overview of how many requests were blocked/allowed:
+第三列的单元格总体显示有多少请求被屏蔽或允许：
 
-- `-` or `+` = between 1-9 network requests were blocked or allowed, respectively
-- `--` or `++` = between 10-99 network requests were blocked or allowed, respectively
-- `---` or `+++` = 100 or more network requests were blocked or allowed, respectively
-- blank cell = no network requests occurred for the specific hostname
+- `-` or `+`：分别有 1-9 条网络请求被屏蔽或允许
+- `--` or `++`：分别有 10-99 条网络请求被屏蔽或允许
+- `---` or `+++`：分别有 100 或更多网络请求被屏蔽或允许
+- 空白单元格：该主机名没有任何网络请求被屏蔽或允许
 
-So there are **global** dynamic filtering rules, and **local** dynamic filtering rules.
+所以动态过滤规则既有**全局**的规则，也有**本地**的规则。
 
-Sensible security- and privacy-wise: blocking all 3rd-party frames by default everywhere: 
+出于对安全性和隐私的保护，默认所有网页的第三方帧框架都被屏蔽： 
 
 ![figure 5](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-05.png)
 
 ***
 
-#### Important
+#### 注意
 
 **_Dynamic filtering_ overrides _static filtering_**. This means a _block_ dynamic rule will override any existing _allow_ static filters. This means you can block with 100% certainty using dynamic filtering rules. Similarly, an _allow_ dynamic filtering rule will override any existing _block_ static filters, i.e. you can allow with 100% certainty with dynamic filtering (useful to un-break sites broken by some static filters).
 
