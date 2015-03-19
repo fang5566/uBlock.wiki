@@ -1,4 +1,4 @@
-The element picker's purpose is to assist the user in the creation of network or cosmetic filters.
+元素选择器是用来辅助用户创建网络规则或修饰规则。
 
 If there is an element on a web page you wish to remove forever, open the extension's popup menu, and click the small ["eye-dropper" icon](http://fontawesome.io/icon/eyedropper/). You will enter the interactive element picker-mode.
 
