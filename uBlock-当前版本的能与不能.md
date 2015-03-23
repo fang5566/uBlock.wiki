@@ -20,7 +20,7 @@ uBlock 走自己的路，并不想成为 Adblock Plus 们。
 不，uBlock 目前提供的功能更多：
 
 - [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/%E6%89%A9%E5%85%85%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E8%AF%AD%E6%B3%95)。
-- [本地镜像](https://github.com/fang5566/uBlock/wiki/%E5%AE%9E%E9%AA%8C%E9%98%B6%E6%AE%B5%E7%89%B9%E6%80%A7#%E5%87%8F%E5%B0%91%E9%9A%90%E7%A7%81%E6%9A%B4%E9%9C%B2%E6%9C%AC%E5%9C%B0%E9%95%9C%E5%83%8F)，目前是实验性功能，今后会正式提供。
+- [本地镜像](https://github.com/fang5566/uBlock/wiki/%E5%AE%9E%E9%AA%8C%E9%98%B6%E6%AE%B5%E7%89%B9%E6%80%A7#%E5%87%8F%E5%B0%91%E9%9A%90%E7%A7%81%E6%9A%B4%E9%9C%B2%E6%9C%AC%E5%9C%B0%E9%95%9C%E5%83%8F)，目前是实验阶段特性，今后会正式提供。
 - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4)，允许鼠标指向并点击来屏蔽第一方或第三方的 `script` 和 `iframe` 标签。我认为这是 uBlock 的一项[关键特性](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples)。
 - 更为新式的元素选择工具。
 - 让你默认可以选择更常见的规则列表，无需先手动导入。
