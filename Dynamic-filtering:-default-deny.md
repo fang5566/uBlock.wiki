@@ -1,16 +1,16 @@
-[Back to "Dynamic-filtering"](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
+[返回"动态过滤"页面](https://github.com/fang5566/uBlock/wiki/动态过滤)
 
 ***
 
-Default-deny is an awesome blocking mode for whoever is ready for the task of having to un-break web sites during the first visit, and agrees that in general most 3rd-party resources from web pages:
+默认拒绝是动态过滤特性提供的一种强大的屏蔽模式，适合用户准备好初次访问页面时就遇到需要恢复被屏蔽元素，并接受以下关于大多数第三方资源的看法，即大多数第三方资源：
 
-- are not really _all_ required
-- increase privacy exposure
+- 并不_都_ 要获取
+- 增加了隐私暴露
 
-![Default-deny](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-01.png)<br>
-<sup>Default-deny engaged, through the default blocking of 3rd-party network requests.</sup>
+![默认拒绝](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-01.png)<br>
+<sup>开启默认拒绝模式，默认屏蔽所有第三方网络请求。</sup>
 
-The 3rd-party status of a network request is determined as follow: if the domain of a network request does not match the domain of the web page from which it originates, the network request is deemed 3rd-party. The domain information is extracted as per the official [Public Suffix List](https://publicsuffix.org/).
+关于一条网络请求是否为第三方的定义如下：如果一条网络请求的域名与产生这条请求的网页的域名不一致，则为第三方请求。这里说的域名信息都来自官方的 [Public Suffix 列表](https://publicsuffix.org/)。
 
 The benefits of using default-deny are plenty:
 
