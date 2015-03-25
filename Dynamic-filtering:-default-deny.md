@@ -12,23 +12,23 @@
 
 关于一条网络请求是否为第三方的定义如下：如果一条网络请求的域名与产生这条请求的网页的域名不一致，则为第三方请求。这里说的域名信息都来自官方的 [Public Suffix 列表](https://publicsuffix.org/)。
 
-The benefits of using default-deny are plenty:
+使用默认拒绝模式的好处有很多，比如：
 
-- Faster page load
-- Reduction of bandwidth consumption
-- Reduction of privacy exposure
-- Increase browser security
-- Easier on your browser's memory and CPU footprint
+- 提高网页载入速度
+- 减少带宽消耗
+- 减少隐私暴露
+- 提高浏览器安全性
+- 节省浏览器内存和 CPU 占用
 
-The advantages do not come for free. Often, default-deny will require a bit of work the first time you visit a web site. Using [The Guardian](http://www.theguardian.com/) as our current example:
+但这些好处并非唾手可得，通常默认拒绝模式需要你在初次访问网页时做些调整。以访问 [The Guardian](http://www.theguardian.com/) 网站为例：
 
-![Default-deny](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-03.png)
+![默认拒绝](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-03.png)
 
-As seen in the picture above, a few 3rd-party domains related to `theguardian.com` had to be un-blocked for the page to display and behave properly. Notice that `noop` rules (dark gray) were used to un-block the domains.
+如上图所示， 你需要解除对 `theguardian.com` 相关的一些第三方域名的屏蔽，否则网页无法正常显示和运行。注意那些深灰色的 `noop` 规则就是用来解除域名屏蔽的。
 
-A `noop` rule is different than an `allow` rule (green): an `allow` rule will cause all block filters from static filtering to be bypassed, while a `noop` rule will just disengage dynamic filtering and keep static filtering engaged.
+`noop` 规则与 `allow` 规则（绿色）的不同之处在于：`allow` 规则会忽略所有用于屏蔽的静态过滤规则，而 `noop` 规则只会忽略动态过滤规则，对静态过滤规则不会有任何影响。
 
-~~Keep in mind that all rules are permanent as soon as they are set (or unset).~~ As of v0.8.8.0, you need to click the padlock to save your rules: all rules are now temporary by default. This allows users to fiddle with rules without worries about polluting their good ruleset. When you want to keep rules for a specific site, click the padlock. The padlock appears if and only if there is at least one temporary rules in the pane.
+~~别忘了所有规则一旦设置（或取消设置）完就立刻变成了永久规则。~~ 从 v0.8.8.0 开始你需要点击锁头图标才可以保存你的规则，因为默认所有规则都是临时规则。你可以随意把玩这些规则而不用担心污染了已有的规则集。如果你想保存某个站点的规则，只要点击锁头图标就可以了，但必须保证面板至少有条临时规则时才会出现。
 
 You can disengage default-deny for the current site with one click: set the "3rd-party" local setting to `noop` if you prefer to work this way:
 
