@@ -30,16 +30,16 @@
 
 ~~别忘了所有规则一旦设置（或取消设置）完就立刻变成了永久规则。~~ 从 v0.8.8.0 开始你需要点击锁头图标才可以保存你的规则，因为默认所有规则都是临时规则。你可以随意把玩这些规则而不用担心污染了已有的规则集。如果你想保存某个站点的规则，只要点击锁头图标就可以了，但必须保证面板至少有一条临时规则图标才会出现。
 
-You can disengage default-deny for the current site with one click: set the "3rd-party" local setting to `noop` if you prefer to work this way:
+你可以一键点击关闭当前站点的默认拒绝模式，只要点击 "3rd-party" 那里的本地单元格将其设置为 `noop` 即可，就像下面这样：
 
-![Default-deny](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-02.png)<br>
-<sup>Default-deny cancelled locally. Notice that the blocking of 3rd-party frames is still in effect: cells with higher precedence won't have their rules overriden by cells with lower precedence.</sup>
+![默认拒绝](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-dd-02.png)<br>
+<sup>默认拒绝模式已取消。请注意图中 3rd-party frames（第三方框架）仍处于屏蔽状态：高优先级单元格的规则不会被低优先级单元格的规则覆盖。</sup>
 
-This results in default-deny being disengaged for the current site ([The Guardian](http://www.theguardian.com/) in our example), **while** keeping engaged static filtering (_EasyList_, _EasyPrivacy_, etc.). In this particular example, as can be seen in the picture, 3rd-party frames will still be blocked (usually a [good thing privacy- and security-wise](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)).
+关闭当前站点（上例的 [The Guardian](http://www.theguardian.com/) 网站）的默认拒绝模式对静态过滤规则（例如 _EasyList_、_EasyPrivacy_ 等）**没有**任何影响。以上图为例，所有第三方框架仍处于屏蔽状态，[有利于保护用户隐私和安全](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-Benefits-of-blocking-3rd-party-iframe-tags)。
 
 ***
 
-This is an important aspect of  µBlock's dynamic filtering compared to [µMatrix](https://github.com/gorhill/uMatrix), [RequestPolicy](https://addons.mozilla.org/en-us/firefox/addon/requestpolicy/), [Policeman](https://addons.mozilla.org/en-us/firefox/addon/policeman/): in µBlock, rules are ternary, not binary.
+与 [µMatrix](https://github.com/gorhill/uMatrix)、[RequestPolicy](https://addons.mozilla.org/zh-CN/firefox/addon/requestpolicy/) 和 [Policeman](https://addons.mozilla.org/zh-CN/firefox/addon/policeman/) 相比， uBlock 动态过滤特性最大的不同是规则都是三进制的，而不是二进制。
 
 ***
 > working on it.. topic to cover:
