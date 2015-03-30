@@ -2,7 +2,7 @@
 
 ***
 
-有很多人要求我增加完全关闭 uBlock 的功能，比如：[#40](https://github.com/gorhill/uBlock/issues/40) 和 [#403](https://github.com/gorhill/uBlock/issues/403)。
+有很多人要求我增加完全关闭 uBlock 的功能，比如 [#40](https://github.com/gorhill/uBlock/issues/40) 和 [#403](https://github.com/gorhill/uBlock/issues/403)。
 
 其实我并打算提供这项功能，既然浏览器本身可以禁用扩展，我又何必要在 uBlock 里面实现呢？
 
@@ -10,4 +10,4 @@
 
 ![全局允许所有请求](https://cloud.githubusercontent.com/assets/585534/6097114/04368716-af7e-11e4-8ca8-49ffdaa49fa6.png)
 
-虽然它更像是_"允许所有域名下的所有请求 "_，但作用和_"全局关闭 uBlock "_ 是完全一样的。
+虽然它更像是_"允许所有域名下的所有请求 "_，但作用和_"全局关闭 uBlock"_ 是完全一样的。
