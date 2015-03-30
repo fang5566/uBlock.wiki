@@ -2,12 +2,12 @@
 
 ***
 
-The ability to turned off uBlock everywhere has been requested many times: [#40](https://github.com/gorhill/uBlock/issues/40), [#403](https://github.com/gorhill/uBlock/issues/403).
+有很多人要求我增加完全关闭 uBlock 的功能，比如：[#40](https://github.com/gorhill/uBlock/issues/40) 和 [#403](https://github.com/gorhill/uBlock/issues/403)。
 
-I wasn't really planning to provide this functionality as I fail to see why it should be implemented in uBlock when the browsers themselves offer this ability through the disabling of extensions.
+其实我并打算提供这项功能，既然浏览器本身可以禁用扩展，我又何必要在 uBlock 里面实现呢？
 
-In any case, the ability to "disable" uBlock everywhere is now available, as a side effect of the ability to create a global `allow` rule for all network requests:
+但不管怎样，我还是增加了完全"禁用" uBlock 的功能，只不过它是通过创建一条针对所有网络请求的全局 `allow` 规则来实现的：
 
-![Allow everything everwhere](https://cloud.githubusercontent.com/assets/585534/6097114/04368716-af7e-11e4-8ca8-49ffdaa49fa6.png)
+![全局允许所有请求](https://cloud.githubusercontent.com/assets/585534/6097114/04368716-af7e-11e4-8ca8-49ffdaa49fa6.png)
 
-Though it's more _"allow everything from everywhere"_, it's as good as _"globally turn off uBlock"_.
+虽然它更像是_"允许所有域名下的所有请求 "_，但作用和_"全局关闭 uBlock "_ 是完全一样的。
