@@ -1,4 +1,4 @@
-The filtering of behind-the-scene network request is available to [advanced users](https://github.com/gorhill/uBlock/wiki/Behind-the-scene-network-requests).
+动态过滤后台网络请求的功能适合于[高级用户](https://github.com/fang5566/uBlock/wiki/%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7%E7%89%B9%E6%80%A7)使用。
 
 ### What are behind-the-scene network requests
 
