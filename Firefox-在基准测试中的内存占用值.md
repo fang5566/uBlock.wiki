@@ -1,4 +1,4 @@
-[![Vim test](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)<br><sup>Infamous VIM test: ABP 1,900 MB vs. uBlock 392 MB. Firefox 35 64-bit. ABP systematically adds around 3.5 MB per page **and per-frame** on a page, when using only _EasyList_.</sup>
+[![Vim test](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)<br><sup>著名的 VIM 测试结果： ABP 1,900 MB vs. uBlock 392 MB，使用的是 64 位 Firefox 35。ABP 的每个页面以及一个页面的**每个帧框架**都会系统性多占用 3.5 MB 内存，而且还是在只开启了 _EasyList_ 的情况下。</sup>
 
 #### 预设置
 
