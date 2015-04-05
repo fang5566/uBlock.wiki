@@ -2,7 +2,7 @@
 
 #### 预设置
 
-1. 确保只启用这一个广告过滤扩展（避免测试结果被其他扩展污染）
+1. 确保只启用一个广告过滤扩展（避免测试结果被其他扩展污染）
 1. 确保开始测试之前启用了插件点击后运行或类似的功能
 1. 测试所用的过滤扩展开启下列过滤规则列表：
     - EasyList
@@ -45,22 +45,22 @@
     - **Adblock Plus** 2.6.6：**625.05 MB**（比参考值**多** 11.5 MB）
     - **µBlock** 0.8.2.0：**426.85 MB**（比参考值**少** 186.7 MB，比 ABP **少** 198.2 MB）
 - **Chromium**
-    - No blocker: **1,169.35 MB** (reference memory usage)
-    - **Adblock Plus** 1.8.8: **1,509.05 MB** (reference _plus_ 339.7 MB)
-    - **µBlock** 0.8.2.0: **1,042.94 MB** (reference _minus_ 126.41 MB, ABP _minus_ 466.11 MB)
+    - 不安装过滤扩展：**1,169.35 MB**（将此作为参考值）
+    - **Adblock Plus** 1.8.8：**1,509.05 MB**（比参考值**多**  339.7 MB）
+    - **µBlock** 0.8.2.0：**1,042.94 MB**（比参考值**少** 126.41 MB，比 ABP **少** 466.11 MB）
 
-**Important:** You can't compare directly the figures between the browsers -- they are taken using different methodology from one browser to the other. The benchmarks are more to compare the figures for various blockers within the same browser.
+**重要说明：** 你不能直接比较两款浏览器的内存占用值，它们各自的运行机制不尽相同。本基准测试更多的是比较同一个浏览器里不同过滤扩展的内存占用值。
 
-#### Notes
+#### 注意事项
 
-Tested on Firefox 34 64-bit and Chromium 39 64-bit on Linux Mint. No other extensions were present.
+本次测试是在 Linux Mint 系统的 64 位 Firefox 34 和 64 位 Chromium 39 浏览器中进行的，并且不启用其他任何扩展。
 
-For Firefox, I chose the _"Explicit Allocations"_  figure because as per Firefox, it is "the single best number to focus on" with regard to memory usage.
+对于 Firefox，我之所以采用 _"Explicit Allocations"_ 的值是因为它是内存使用方面"最值得关注的一个值"。
 
-Without going into details, hardware is i5 quadcore + 8 GB
+不详细说明的情况下本次测试配置为 i5 四核 CPU 外加 8 GB 物理内存。
 
-If other users feel like repeating the tests, it would be nice just to confirm I got everything right.
+如果你有兴趣重复我的测试，不妨确认一下我测试结果的正确性。
 
-#### Raw data
+#### 原始数据
 
 <https://github.com/gorhill/uBlock/blob/master/doc/benchmarks/mem-usage-overall-20141224.ods>
