@@ -1,5 +1,8 @@
-- [更新日志](https://github.com/gorhill/uBlock/releases) （[旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log)）
-- [快速指南：弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
+- [更新日志](https://github.com/chrisaljoudi/uBlock/releases) （[旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log)）
+- 快速指南：
+    - [弹出界面](https://github.com/chrisaljoudi/uBlock/wiki/Quick-guide:-popup-user-interface)
+    - [The network request logger](https://github.com/chrisaljoudi/uBlock/wiki/The-network-request-logger)
+    - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering:-quick-guide)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
 - [关于扩展需要获得的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%BE%97%E7%9A%84%E6%9D%83%E9%99%90)
@@ -26,4 +29,4 @@
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [通过不同视频来并排比较复杂网页的载入速度](/fang5566/uBlock/wiki/%E9%80%9A%E8%BF%87%E4%B8%8D%E5%90%8C%E8%A7%86%E9%A2%91%E6%9D%A5%E5%B9%B6%E6%8E%92%E6%AF%94%E8%BE%83%E5%A4%8D%E6%9D%82%E7%BD%91%E9%A1%B5%E7%9A%84%E8%BD%BD%E5%85%A5%E9%80%9F%E5%BA%A6)
 - [uBlock 当前版本的能与不能](/fang5566/uBlock/wiki/uBlock-%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC%E7%9A%84%E8%83%BD%E4%B8%8E%E4%B8%8D%E8%83%BD)
-- [为什么你不接受捐助？](/fang5566/uBlock/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E4%B8%8D%E6%8E%A5%E5%8F%97%E6%8D%90%E5%8A%A9%EF%BC%9F)
+- [Forks and "forks" of uBlock](https://github.com/chrisaljoudi/uBlock/wiki/Forks-and-%22forks%22-of-uBlock)
