@@ -1,25 +1,25 @@
 动态过滤可以用来屏蔽更多网页元素，做到比使用默认规则列表时更加积极。虽然网页势必受损更严重，但对许多用户来说，只要网页内容依然可以阅读，这一切他们还是可以接受。
 
-以下几个示例分别比较使用动态过滤和不使用动态过滤（只依靠静态过滤规则）时的屏蔽效果，两者都只是用默认的过滤规则列表。The top row in each table shows the used bandwidth.
+以下几个示例分别比较使用动态过滤和不使用动态过滤（只依靠静态过滤规则）时的屏蔽效果，两者都只是用默认的过滤规则列表。每张表格第二行显示的是它们所消耗的带宽。
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-4.png" /><br><sup>3rd-party scripts and 3rd-party frames blocked by default on all sites.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-4.png" /><br><sup>所有网站默认屏蔽第三方脚本和框架。</sup></p>
 
-I didn't report below the comparative results without a blocker, that would be a lot of noise detracting from the main topic here, but I provide a summary of what would have happened without µBlock with default filter lists. (That is with click-to-play enabled for plugins -- it would be much worst without this.)
+我并没有在下面的表格中体现不使用过滤工具时的结果，因为我觉得它会干扰到文章讨论的主题，但我会总结一下禁用 uBlock 以后的测试结果。以下示例均提前启用了插件点击后运行功能，否则结果更不乐观。
 
-I used my [HAR parser](http://raymondhill.net/httpsb/har-parser.html) tool to extract the results.
+测试结果我是使用 [HAR 解析](http://raymondhill.net/httpsb/har-parser.html)工具提取的。
 
-- [An article on TechCrunch](#example-1----an-article-on-techcrunch)
-- [An article on The New Yorker](#example-2----an-article-on-the-new-yorker)
-- [An article on Bloomberg](#example-3----an-article-on-bloomberg)
-- [An article on Live Mint](#example-4----an-article-on-live-mint)
-- [An article on SecureList](#example-5----an-article-on-securelist)
-- [An article on Wired](#example-6----an-article-on-wired)
-- [An article on CNN](#example-7----an-article-on-cnn)
-- [An article on VICE](#example-8----an-article-on-vice)
-- [An article on Nautilus](#example-9----an-article-on-nautilus)
-- [An article on International Business Times](#example-10----an-article-on-international-business-times)
+- [TechCrunch 上的一篇文章](#例 1 -- TechCrunch-上的一篇文章)
+- [纽约客上的一篇文章](#example-2----an-article-on-the-new-yorker)
+- [彭博社上的一篇文章](#example-3----an-article-on-bloomberg)
+- [Mint 上的一篇文章](#example-4----an-article-on-live-mint)
+- [SecureList 上的一篇文章](#example-5----an-article-on-securelist)
+- [Wired 上的一篇文章](#example-6----an-article-on-wired)
+- [CNN 上的一篇文章](#example-7----an-article-on-cnn)
+- [VICE 上的一篇文章](#example-8----an-article-on-vice)
+- [Nautilus 上的一篇文章](#example-9----an-article-on-nautilus)
+- [International Business Times 上的一篇文章](#example-10----an-article-on-international-business-times)
 
-### Example 1 -- An article on TechCrunch
+### 例 1 -- TechCrunch 上的一篇文章
 
 URL: <http://techcrunch.com/2014/10/07/yahoo-lays-off-employees-in-india-reportedly-up-to-2000-affected/>
 
