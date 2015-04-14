@@ -65,7 +65,7 @@ Without µBlock enabled at all, 24 different hostnames were hit.
 | www.googletagservices.com | |
 | www.newyorker.com | www.newyorker.com |
 
-### Example 3 -- An article on Bloomberg
+### 例 3：彭博社的一篇文章
 
 URL: <http://www.bloomberg.com/news/2014-10-03/yahoo-said-close-to-investing-in-snapchat-at-10b-value.html>
 
@@ -91,7 +91,7 @@ Without µBlock enabled at all, 48 different hostnames were hit, with bandwidth 
 | trc.taboola.com | |
 | www.bloomberg.com | www.bloomberg.com |
 
-### Example 4 -- An article on Live Mint
+### 例 4：Mint 的一篇文章
 
 URL: <http://www.livemint.com/Industry/TM8tDvrv3OfeYjeXkEPXZI/Flipkart-hits-100-million-sales-target-in-10-hours.html>
 
@@ -113,7 +113,7 @@ Without µBlock enabled at all, 25 different hostnames were hit, with bandwidth 
 | trc.taboola.com | |
 | www.livemint.com | www.livemint.com |
 
-### Example 5 -- An article on SecureList
+### 例 5：SecureList 的一篇文章
 
 URL: <http://securelist.com/blog/research/66988/tyupkin-manipulating-atm-machines-with-malware/>
 
@@ -133,7 +133,7 @@ Without µBlock enabled at all, 18 different hostnames were hit, with bandwidth 
 | www.google.com | |
 | www.youtube.com | |
 
-### Example 6 -- An article on Wired
+### 例 6：Wired 的一篇文章
 
 URL: <http://www.wired.com/2014/10/feds-silk-road-hack-legal/>
 
@@ -159,7 +159,7 @@ Without µBlock enabled at all, 46 different hostnames were hit, with bandwidth 
 | www.scribd.com | |
 | www.wired.com | www.wired.com |
 
-### Example 7 -- An article on CNN
+### 例 7：CNN 的一篇文章
 
 URL: <http://www.cnn.com/2014/10/07/opinion/maynard-assisted-suicide-cancer-dignity/index.html?hpt=hp_c2>
 
@@ -189,7 +189,7 @@ Without µBlock enabled at all, 57 different hostnames were hit, with bandwidth 
 | www.cnn.com | www.cnn.com |
 | z.cdn.turner.com | z.cdn.turner.com |
 
-### Example 8 -- An article on VICE
+### 例 8：VICE 的一篇文章
 
 URL: <http://www.vice.com/read/research-drugs-and-the-grey-market>
 
@@ -206,7 +206,7 @@ Without µBlock enabled at all, 38 different hostnames were hit, with bandwidth 
 | www.google.com | |
 | www.vice.com | www.vice.com |
 
-### Example 9 -- An article on Nautilus
+### 例 9：Nautilus 的一篇文章
 
 URL: <http://nautil.us/issue/18/genius/shakespeares-genius-is-nonsense>
 
@@ -226,7 +226,7 @@ Without µBlock enabled at all, 22 different hostnames were hit with bandwidth c
 | static.nautil.us | static.nautil.us |
 | use.typekit.net | |
 
-### Example 10 -- An article on International Business Times
+### 例 10：International Business Times 的一篇文章
 
 URL: <http://www.ibtimes.com/imgur-unveils-gif-future-better-faster-sharper-1702314>
 
