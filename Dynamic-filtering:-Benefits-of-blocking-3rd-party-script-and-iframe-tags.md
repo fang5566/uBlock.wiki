@@ -1,6 +1,6 @@
-Dynamic filtering can be used to block much more aggressively than what would normally happen when relying only on the default filter lists. With dynamic filtering, web pages are definitely more likely to break, but for many users this is acceptable, so long as the content of a web page can still be read.
+动态过滤可以用来屏蔽更多网页元素，做到比使用默认规则列表时更加积极。虽然网页势必受损更严重，但对许多用户来说，只要网页内容依然可以阅读，这一切他们还是可以接受。
 
-Following are some examples of using dynamic filtering vs. not using dynamic filtering (i.e. relying solely on the static filter lists), with both scenarios using the default filter lists. The top row in each table shows the used bandwidth.
+以下几个示例分别比较使用动态过滤和不使用动态过滤（只依靠静态过滤规则）时的屏蔽效果，两者都只是用默认的过滤规则列表。The top row in each table shows the used bandwidth.
 
 <p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-4.png" /><br><sup>3rd-party scripts and 3rd-party frames blocked by default on all sites.</sup></p>
 
