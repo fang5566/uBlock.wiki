@@ -17,7 +17,7 @@
 - [CNN 的一篇文章](#例-7cnn-的一篇文章)
 - [VICE 的一篇文章](#例-8vice-的一篇文章)
 - [Nautilus 的一篇文章](#例-9nautilus-的一篇文章)
-- [International Business Times 的一篇文章](#example-10international-business-times-的一篇文章)
+- [International Business Times 的一篇文章](#例-10international-business-times-的一篇文章)
 
 ### 例 1：TechCrunch 的一篇文章
 
