@@ -8,7 +8,7 @@
 
 测试结果我是使用 [HAR 解析](http://raymondhill.net/httpsb/har-parser.html)工具提取的。
 
-- [TechCrunch 上的一篇文章](#例1：TechCrunch上的一篇文章)
+- [TechCrunch 上的一篇文章](#例1：techcrunch上的一篇文章)
 - [纽约客上的一篇文章](#example-2----an-article-on-the-new-yorker)
 - [彭博社上的一篇文章](#example-3----an-article-on-bloomberg)
 - [Mint 上的一篇文章](#example-4----an-article-on-live-mint)
