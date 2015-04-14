@@ -8,18 +8,18 @@
 
 测试结果我是使用 [HAR 解析](http://raymondhill.net/httpsb/har-parser.html)工具提取的。
 
-- [TechCrunch 的一篇文章](#例1techcrunch-的一篇文章)
-- [纽约客的一篇文章](#example-2----an-article-on-the-new-yorker)
-- [彭博社的一篇文章](#example-3----an-article-on-bloomberg)
-- [Mint 的一篇文章](#example-4----an-article-on-live-mint)
-- [SecureList 的一篇文章](#example-5----an-article-on-securelist)
-- [Wired 的一篇文章](#example-6----an-article-on-wired)
-- [CNN 的一篇文章](#example-7----an-article-on-cnn)
-- [VICE 的一篇文章](#example-8----an-article-on-vice)
-- [Nautilus 的一篇文章](#example-9----an-article-on-nautilus)
-- [International Business Times 的一篇文章](#example-10----an-article-on-international-business-times)
+- [TechCrunch 的一篇文章](#例-1techcrunch-的一篇文章)
+- [纽约客的一篇文章](#例-2纽约客的一篇文章)
+- [彭博社的一篇文章](#例-3[彭博社的一篇文章)
+- [Mint 的一篇文章](#例-4mint-的一篇文章)
+- [SecureList 的一篇文章](#例-5securelist-的一篇文章)
+- [Wired 的一篇文章](#例-6wired-的一篇文章)
+- [CNN 的一篇文章](#例-7cnn-的一篇文章)
+- [VICE 的一篇文章](#例-8vice-的一篇文章)
+- [Nautilus 的一篇文章](#例-9nautilus-的一篇文章)
+- [International Business Times 的一篇文章](#example-10international-business-times-的一篇文章)
 
-### 例1：TechCrunch 的一篇文章
+### 例 1：TechCrunch 的一篇文章
 
 URL: <http://techcrunch.com/2014/10/07/yahoo-lays-off-employees-in-india-reportedly-up-to-2000-affected/>
 
@@ -44,7 +44,7 @@ Without µBlock enabled at all, 61 different hostnames were hit, with the consum
 | techcrunch.com | techcrunch.com |
 | zor.livefyre.com | |
 
-### Example 2 -- An article on The New Yorker
+### 例 2：纽约客的一篇文章
 
 URL: <http://www.newyorker.com/magazine/2013/03/11/up-all-night-2?currentPage=all>
 
