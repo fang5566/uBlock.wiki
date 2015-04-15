@@ -21,13 +21,13 @@
 
 ### 例 1：TechCrunch 的一篇文章
 
-URL: <http://techcrunch.com/2014/10/07/yahoo-lays-off-employees-in-india-reportedly-up-to-2000-affected/>
+URL：<http://techcrunch.com/2014/10/07/yahoo-lays-off-employees-in-india-reportedly-up-to-2000-affected/>
 
-The article could be read all fine with dynamic filtering. For many users it's often only what matters for most sites.
+这篇文章在使用了动态过滤以后依然可以正常阅读，对许多用户来说，绝大多数站点都这样这点很重要。
 
-Without µBlock enabled at all, 61 different hostnames were hit, with the consumed bandwidth at 2,627,068 bytes.
+完全关闭 uBlock 以后，我们统计出 61 个不同的主机名，消耗带宽 2,627,068 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,144,039 | 418,578 |
 | 0.gravatar.com | | 
@@ -46,13 +46,13 @@ Without µBlock enabled at all, 61 different hostnames were hit, with the consum
 
 ### 例 2：纽约客的一篇文章
 
-URL: <http://www.newyorker.com/magazine/2013/03/11/up-all-night-2?currentPage=all>
+URL：<http://www.newyorker.com/magazine/2013/03/11/up-all-night-2?currentPage=all>
 
-The article could be read all fine with dynamic filtering.
+这篇文章在使用了动态过滤以后依然可以正常阅读。
 
-Without µBlock enabled at all, 24 different hostnames were hit.
+完全关闭 uBlock 以后，我们统计出 21 个不同的主机名
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,346,535 | 487,095 |
 | ajax.googleapis.com | |
@@ -67,13 +67,13 @@ Without µBlock enabled at all, 24 different hostnames were hit.
 
 ### 例 3：彭博社的一篇文章
 
-URL: <http://www.bloomberg.com/news/2014-10-03/yahoo-said-close-to-investing-in-snapchat-at-10b-value.html>
+URL：<http://www.bloomberg.com/news/2014-10-03/yahoo-said-close-to-investing-in-snapchat-at-10b-value.html>
 
-The article could be read all fine with dynamic filtering, though an interactive widget to display a graph of Yahoo's stock price over time didn't display at all.
+这篇文章在使用了动态过滤以后依然可以正常阅读，只有一个会不时出现的 Yahoo 股票价格互动 widget 显示不出来。
 
-Without µBlock enabled at all, 48 different hostnames were hit, with bandwidth consumption at 2,095,142 bytes.
+完全关闭 uBlock 以后，我们统计出 48 个主机名，消耗带宽  2,095,142 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,615,283 | 141,590 |
 | a.disquscdn.com | |
@@ -93,13 +93,13 @@ Without µBlock enabled at all, 48 different hostnames were hit, with bandwidth 
 
 ### 例 4：Mint 的一篇文章
 
-URL: <http://www.livemint.com/Industry/TM8tDvrv3OfeYjeXkEPXZI/Flipkart-hits-100-million-sales-target-in-10-hours.html>
+URL：<http://www.livemint.com/Industry/TM8tDvrv3OfeYjeXkEPXZI/Flipkart-hits-100-million-sales-target-in-10-hours.html>
 
-The article could be read all fine with dynamic filtering, though commenting through Disqus was not possible. Of course, if ever you care commenting, turning off whatever dynamic filters for a specific site is as simple as point-and-click.
+这篇文章在使用了动态过滤以后依然可以正常阅读，只是不能通过 Disqus 添加评论。当然，如果你想找回评论的功能，只要鼠标指向并点击来禁止动态过滤在这个站点生效就可以了。
 
-Without µBlock enabled at all, 25 different hostnames were hit, with bandwidth consumption at 1,276,894 bytes.
+完全关闭 uBlock 以后，我们统计出 25 个不同的主机名，消耗带宽 1,276,894 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 736,197 | 281,111 |
 | a.disquscdn.com | |
@@ -115,13 +115,13 @@ Without µBlock enabled at all, 25 different hostnames were hit, with bandwidth 
 
 ### 例 5：SecureList 的一篇文章
 
-URL: <http://securelist.com/blog/research/66988/tyupkin-manipulating-atm-machines-with-malware/>
+URL：<http://securelist.com/blog/research/66988/tyupkin-manipulating-atm-machines-with-malware/>
 
-The article could be read all fine with dynamic filtering. An embedded Youtube video was reduced to an hyperlink (which is a good thing IMO).
+这篇文章在使用了动态过滤以后依然可以正常阅读，只有一个内嵌的 YouTube 视频变成了超链接（我看这样挺不错的）。
 
-Without µBlock enabled at all, 18 different hostnames were hit, with bandwidth consumption at 1,969,789 bytes.
+完全关闭 uBlock 以后，我们统计出 18 个不同的主机名，消耗带宽 1,969,789 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,657,834 | 1,131,906 |
 | 25zbkz3k00wn2tp5092n6di7b5k.<br>wpengine.netdna-cdn.com | 25zbkz3k00wn2tp5092n6di7b5k.<br>wpengine.netdna-cdn.com |
@@ -135,13 +135,13 @@ Without µBlock enabled at all, 18 different hostnames were hit, with bandwidth 
 
 ### 例 6：Wired 的一篇文章
 
-URL: <http://www.wired.com/2014/10/feds-silk-road-hack-legal/>
+URL：<http://www.wired.com/2014/10/feds-silk-road-hack-legal/>
 
-The article could be read all fine with dynamic filtering. The Disqus comments were not loaded though -- a nice side-effect IMO.
+这篇文章在使用了动态过滤以后依然可以正常阅读，但不会载入 Disqus 的评论，我看挺不错的。
 
-Without µBlock enabled at all, 46 different hostnames were hit, with bandwidth consumption at 3,459,474 bytes.
+完全关闭 uBlock 以后，我们统计出 46 个不同的主机名，消耗带宽 3,459,474 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 2,643,977 | 1,520,884 |
 | a.disquscdn.com | |
@@ -161,13 +161,13 @@ Without µBlock enabled at all, 46 different hostnames were hit, with bandwidth 
 
 ### 例 7：CNN 的一篇文章
 
-URL: <http://www.cnn.com/2014/10/07/opinion/maynard-assisted-suicide-cancer-dignity/index.html?hpt=hp_c2>
+URL：<http://www.cnn.com/2014/10/07/opinion/maynard-assisted-suicide-cancer-dignity/index.html?hpt=hp_c2>
 
-The article could be read all fine with dynamic filtering. Disqus comments were not loaded. I noticed the CPU churning and network activity after the page loaded with µBlock disabled. This is not uncommon with bloated pages ridden with tracking et al. javascript code. After I re-enabled µBlock with dynamic filtering turned on and forced a reload of the page, the CPU went to rest.
+这篇文章在使用了动态过滤以后依然可以正常阅读，只有 Disqus 评论无法加载。我注意到 uBlock 关闭以后页面载入完出现了 CPU 波动，并伴随着网络活动出现，不过对于充斥着 javascript 跟踪代码的臃肿网页来说这很常见。重新启用 uBlock 并手动刷新页面以后 CPU 就闲下来了。
 
-Without µBlock enabled at all, 57 different hostnames were hit, with bandwidth consumption at 2,216,736 bytes.
+完全关闭 uBlock 以后，我们统计出 57 个不同的主机名，消耗带宽 2,216,736 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,466,984 | 613,012 |
 | a.disquscdn.com | |
@@ -191,13 +191,13 @@ Without µBlock enabled at all, 57 different hostnames were hit, with bandwidth 
 
 ### 例 8：VICE 的一篇文章
 
-URL: <http://www.vice.com/read/research-drugs-and-the-grey-market>
+URL：<http://www.vice.com/read/research-drugs-and-the-grey-market>
 
-The article could be read all fine with dynamic filtering.
+这篇文章在使用了动态过滤以后依然可以正常阅读。
 
-Without µBlock enabled at all, 38 different hostnames were hit, with bandwidth consumption at 2,046,372 bytes.
+完全关闭 uBlock 以后，我们统计出 38 个不同的主机名，消耗带宽 2,046,372 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,509,663 | 1,267,643 |
 | assets.vice.com | assets.vice.com |
@@ -208,13 +208,13 @@ Without µBlock enabled at all, 38 different hostnames were hit, with bandwidth 
 
 ### 例 9：Nautilus 的一篇文章
 
-URL: <http://nautil.us/issue/18/genius/shakespeares-genius-is-nonsense>
+URL：<http://nautil.us/issue/18/genius/shakespeares-genius-is-nonsense>
 
-The article could be read all fine with dynamic filtering of 3rd-party scripts and frames. Disqus comment section did not load (fine by me).
+这篇文章在过滤了第三方脚本和框架以后依然可以正常阅读，只有 Disques 评论无法加载，我看这也挺好的。
 
-Without µBlock enabled at all, 22 different hostnames were hit with bandwidth consumption at 4,780,294 bytes.
+完全关闭 uBlock 以后，我们统计出 22 个不同的主机名，消耗带宽 4,780,294 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 4,629,924 | 4,185,531 |
 | a.disquscdn.com | |
@@ -228,13 +228,13 @@ Without µBlock enabled at all, 22 different hostnames were hit with bandwidth c
 
 ### 例 10：International Business Times 的一篇文章
 
-URL: <http://www.ibtimes.com/imgur-unveils-gif-future-better-faster-sharper-1702314>
+URL：<http://www.ibtimes.com/imgur-unveils-gif-future-better-faster-sharper-1702314>
 
-This six paragraph article could be read all fine with dynamic filtering of 3rd-party scripts and frames.
+这六段文章在过滤了第三方脚本和框架以后依然可以正常阅读。
 
-Without µBlock enabled at all, 93 different hostnames were hit with bandwidth consumption at 2,981,242 bytes.
+完全关闭 uBlock 以后，我们统计出 93 个不同的主机名，消耗带宽 2,981,242 字节。
 
-| No dynamic filtering | Dynamic filtering<br>3rd-party `<script>`<br>3rd-party `<iframe>` |
+| 无动态过滤 | 动态过滤<br>第三方 `<script>`<br>第三方 `<iframe>` |
 |---------------------:|------------------------------------------------------:|
 | 1,197,157 | 936,224 |
 | ajax.googleapis.com | |
