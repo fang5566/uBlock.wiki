@@ -10,7 +10,7 @@ URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privil
 
 被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 作为恶意代码，最近的例子是 [jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/) 。
 
-这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器下载从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入第三方来源的 `<iframe>`。
+这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入第三方来源的 `<iframe>`。
 
 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 - [_"Democracy in Hong Kong Under Attack"_](http://www.volexity.com/blog/?p=33)
@@ -21,7 +21,7 @@ URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privil
 
 <p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub>volexity.com 的 <a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a> 博文。</sub><br><sup>uBlock 会显示一个提醒帮助用户屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
 
-Simply blocking 3rd-party `<iframe>` by default foils such exploit.
+只要默认屏蔽第三方 `<iframe>` 就可以阻止被渗透。
 
 In the above case, blocking 3rd-party scripts would have been even better, as the malicious code would have been prevented from creating the malicious `<iframe>` in the first place. But for users with low tolerance to site breakage, blocking 3rd-party `<iframe>` by default (i.e. on all sites by default) is really the best solution.
 
@@ -29,7 +29,7 @@ Ultimately, if a site breaks because it really does need legitimate 3rd-party `<
 
 <p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites,<br><b>except</b> for the current site (this was for github.com).</sup></p>
 
-### Tracking protection
+### 跟踪保护
 
 URL: <http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block>
 
