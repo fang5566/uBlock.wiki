@@ -23,21 +23,21 @@ URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privil
 
 只要默认屏蔽第三方 `<iframe>` 就可以阻止被渗透。
 
-In the above case, blocking 3rd-party scripts would have been even better, as the malicious code would have been prevented from creating the malicious `<iframe>` in the first place. But for users with low tolerance to site breakage, blocking 3rd-party `<iframe>` by default (i.e. on all sites by default) is really the best solution.
+在上例中屏蔽第三方脚本的话效果会更好，这样恶意代码一开始就无法创建恶意的 `<iframe>`。但考虑到部分用户难以容忍网页受损，默认屏蔽（所有网站）第三方 `<iframe>` 其实是最好的解决办法了。
 
-Ultimately, if a site breaks because it really does need legitimate 3rd-party `<iframe>`, then un-blocking `<iframe>` for a specific site is only one click away:
+最后，如果一个网站因为正常的第三方 `<iframe>` 被屏蔽而无法工作，你也只要一键点击就可以单独解除屏蔽：
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites,<br><b>except</b> for the current site (this was for github.com).</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>所有站点默认屏蔽第三方 &lt;iframe&gt; 标签，<br><b>除了</b>当前站点（这里是指 github.com）。</sup></p>
 
 ### 跟踪保护
 
-URL: <http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block>
+URL：<http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block>
 
-Remember the article [ProPublica's _"Meet the Online Tracking Device That is Virtually Impossible to Block"_](http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block)?
+还记得 ProPublica 网站的 [_"Meet the Online Tracking Device That is Virtually Impossible to Block"_](http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block) 这篇文章吗？
 
-The title is obviously an exaggeration (the tracking _can_ be blocked).
+标题显然是夸张的说法，跟踪行为是可以屏蔽的。
 
-The particular `addthis.com` javascript code which attempts to fingerprint your browser executes from within a 3rd-party `iframe`.
+`addthis.com` 这段特殊的 javascript 代码是通过藏在第三方 `iframe` 里执行来试图随时跟踪 (fingerprint) 你的浏览器。
 
 Contrary to what Adblock Plus has been claiming on [its blog](https://adblockplus.org/blog/adblock-plus-and-the-canvas-fingerprinting-threat) and the [media](http://news.yahoo.com/adblock-plus-stop-canvas-fingerprinting-unstoppable-browser-tracking-191541979.html), using _EasyPrivacy_ does **not** prevent AddThis from fingerprinting your browser. This is something I verified and re-verified back then, and I just re-verified again (2014-10-09):
 
