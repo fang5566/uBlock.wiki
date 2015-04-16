@@ -1,26 +1,25 @@
-[sorry, the screenshots are obsolete]
+[抱歉，下面的截图是旧的]
 
 ***
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-7.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-7.png" /><br><sup>所有网站默认屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
 
-### Malware protection
+### 恶意域名保护
 
-URL: <http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privileged-enterprise-it-accounts-risk>
+URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privileged-enterprise-it-accounts-risk>
 
-`iframe` are very often used by malware code on compromised web sites. The most recent example of this is [jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/).
+被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 作为恶意代码，最近的例子是 [jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/) 。
 
-The web site was compromised, and users of the site were served tainted web pages, which could cause a user's browser to download exploit kit from some remote servers. This was done first through a malicious 3rd-party `<script>`, which purpose was to dynamically create and embed a 3rd-party-sourced `<iframe>` on the page.
+这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器下载从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入第三方来源的 `<iframe>`。
 
-Using 3rd-party-sourced `<iframe>` to inject exploit on a user's computer is quite a common technique: 
-
+使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 - [_"Democracy in Hong Kong Under Attack"_](http://www.volexity.com/blog/?p=33)
 - [_"Hackers compromise official PHP website, infect visitors with malware"_](http://arstechnica.com/security/2013/10/hackers-compromise-official-php-website-infect-visitors-with-malware/).
 - [_"Feds Are Suspects in New Malware That Attacks Tor Anonymity"_](http://www.wired.com/2013/08/freedom-hosting/)
 - [_"willysy.com Mass Injection ongoing, over 8 million infected pages, targets osCommerce sites"_](http://blog.armorize.com/2011/07/willysycom-mass-injection-ongoing.html)
-- And so on.
+- 诸如此类问题。
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub><a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a>, volexity.com.</sub><br><sup>µBlock shown just as a reminder on how to block 3rd-party &lt;iframe&gt; tags.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub>volexity.com 的 <a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a> 博文。</sub><br><sup>uBlock 会显示一个提醒帮助用户屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
 
 Simply blocking 3rd-party `<iframe>` by default foils such exploit.
 
