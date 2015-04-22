@@ -10,7 +10,7 @@ URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privil
 
 被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 作为恶意代码，最近的例子是 [jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/) 。
 
-这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入第三方来源的 `<iframe>`。
+这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入来自第三方的 `<iframe>`。
 
 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 - [_"Democracy in Hong Kong Under Attack"_](http://www.volexity.com/blog/?p=33)
