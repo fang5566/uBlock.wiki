@@ -39,7 +39,7 @@ URL：<http://www.propublica.org/article/meet-the-online-tracking-device-that-is
 
 `addthis.com` 这段特殊的 javascript 代码是通过藏在第三方 `iframe` 里执行来试图随时跟踪 (fingerprint) 你的浏览器。
 
-不同于 Adblock Plus 在其[博客](https://adblockplus.org/blog/adblock-plus-and-the-canvas-fingerprinting-threat)以及 [media](http://news.yahoo.com/adblock-plus-stop-canvas-fingerprinting-unstoppable-browser-tracking-191541979.html) 宣称的那样，事实上使用 _EasyPrivacy_ **无法**避免 AddThis 跟踪你的浏览器，关于这点我已多次验证，而且在 2014 年 10 月 9 日又验证了一次：
+不同于 Adblock Plus 在其[博客](https://adblockplus.org/blog/adblock-plus-and-the-canvas-fingerprinting-threat)以及一些[媒体](http://news.yahoo.com/adblock-plus-stop-canvas-fingerprinting-unstoppable-browser-tracking-191541979.html)宣称的那样，事实上使用 _EasyPrivacy_ **无法**避免 AddThis 跟踪你的浏览器，关于这点我已多次验证，而且在 2014 年 10 月 9 日又验证了一次：
 
 在你访问 <http://www.ibtimes.com/> 时，以下 `<iframe>` 会被动态创建：
 
