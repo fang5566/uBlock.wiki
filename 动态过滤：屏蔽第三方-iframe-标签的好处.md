@@ -58,4 +58,4 @@ URL：<http://www.propublica.org/article/meet-the-online-tracking-device-that-is
 
 一旦屏蔽了第三方 `<iframe>` 标签，你就不必为了选择退出某些功能而[征询它们](http://www.addthis.com/privacy/opt-out)，哪怕这些功能你一开始就没打算选择加入。（再说"选择退出"本来就是一个笑话，参见 [_"The web never forgets"_ (PDF)](https://securehomes.esat.kuleuven.be/~gacar/persistent/the_web_never_forgets.pdf) 里的 6.2 这段）
 
-In any case, keep in mind that your IP address is as good as fingerprinting if you are assigned a long-lasting one, so blocking 3rd-party `<iframe>` tags goes a long way in foiling trackers out there (and 3rd-party `<script>` tags even better though more site breakage to expect).
+在任何情况下，别忘了一个长期固定分配的 IP 地址也会变成跟踪的对象，所以屏蔽第三方 `<iframe>` 标签对阻止跟踪行为大有帮助（屏蔽第三方 `<script>` 标签更有效，但更可能导致页面受损）。
