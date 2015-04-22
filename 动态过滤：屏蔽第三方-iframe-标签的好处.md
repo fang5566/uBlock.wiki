@@ -54,7 +54,7 @@ URL：<http://www.propublica.org/article/meet-the-online-tracking-device-that-is
 
 上述结果是从开启了 _EasyList_ 和 _EasyPrivacy_ 的 Adblock Plus 那里测得的。请注意一旦你设置浏览器阻止第三方 cookie 和站点数据，连同跟踪信息在内的所有 cookies header 都会被自动阻挡，这说明你的隐私受到保护是因为你阻止了第三方 cookie，而不是开启了 ABP + _EasyPrivacy_。
 
-所以屏蔽第三方 `<iframe>` 标签可以保护你避免被 AddThis 及其他第三方网站跟踪以进行数据挖掘（同时屏蔽 3rd-party `<script>` 标签效果会更好）。
+所以屏蔽第三方 `<iframe>` 标签可以保护你避免被 AddThis 及其他第三方网站跟踪以进行数据挖掘（同时屏蔽第三方 `<script>` 标签效果会更好）。
 
 一旦屏蔽了第三方 `<iframe>` 标签，你就不必为了选择退出某些功能而[征询它们](http://www.addthis.com/privacy/opt-out)，哪怕这些功能你一开始就没打算选择加入。（再说"选择退出"本来就是一个笑话，参见 [_"The web never forgets"_ (PDF)](https://securehomes.esat.kuleuven.be/~gacar/persistent/the_web_never_forgets.pdf) 里的 6.2 这段）
 
