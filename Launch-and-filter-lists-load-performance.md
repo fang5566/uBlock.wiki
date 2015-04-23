@@ -37,17 +37,17 @@
 
 这些都是原子规则，无法再分解为更细的规则。
 
-编译过滤规则列表不只是将其_原子化_，还包括尽可能多地预先计算，使其更接近于内存中的过滤规则形式，这样可以减少编译列表翻译为内存数据所耗费的工作量。
+编译过滤规则列表不只是将其_原子化_，还包括尽可能多地预先计算，使其更接近于内存中的过滤规则形式，这样可以减少编译列表翻译为内存数据所花费的工作量。
 
 大概情况就是这样。
 
-There are nice virtuous side effects with using compiled filter lists. One of them is the very accurate counting of distinct filters, and the ability to _completely_ detect duplicates. Prior to 0.8.9.0, µBlock tried best to detect duplicate, but it wasn't perfect, as it was using the raw representation of a filter to decide whether the filter was already processed.
+使用经过编译的过滤规则列表还会带来其他好处，比如可以精确统计出不同规则的条数， _完整_ 检查重复的规则。在 0.8.9.0 之前的版本当中，uBlock 就开始尝试检查重复规则，但效果不完美， 因为它用的是规则的原始形式来判断该规则是否已被处理。
 
-So this meant that the following duplicated filters would not have been seen as duplicates by µBlock, even though they essentially accomplish the same thing:
+这表示 uBlock 无法判断出下面两条规则实际上是重复的，即使它们本质上干的活是一样的：
 
     /advertisers.$image,script
     /advertisers.$script,image
 
-In 0.8.9.0, since all filters are normalized into atomic filter representation, µBlock is now able to detect 100% of filters which are functional duplicates.
+在 0.8.9.0 里，由于所有规则都会被分解为原子规则形式，uBlock 就可以 100% 检查出哪些规则在功能上是重复的。
 
-And since µBlock's now report the number of atomic filters, expect the count to go up somewhat compared to previous versions. For instance, currently using default filter lists, 0.8.9.0 reports over 58,000 network filters, while previous versions reported around 55,000 network filters.
+考虑到 uBlock 统计的是原子规则的条数，所以后一个版本显示的规则条数会多于上一个版本。例如，使用默认规则列表时，0.8.9.0 会显示超过 58,000 条网络规则，而上一个版本只会显示大约 55,000 条。
