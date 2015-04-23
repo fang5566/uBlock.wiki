@@ -1,32 +1,32 @@
-Parsing raw filter lists is a CPU and memory intensive task. Adblock Plus-compatible filter syntax is complex, and thus parsing those filters requires a lot of CPU cycles. To add to the parsing complexity, µBlock also supports the parsing of hosts files. Though µBlock could parse filter lists at a satisfying speed, this doesn't mean trying to improve performance in that area should not be attempted.
+解析原始过滤规则列表是一项很占用 CPU 和内存资源的任务。兼容 Adblock Plus 的过滤规则语法较为复杂，因此解析时要耗费大量 CPU 资源 。uBlock 还支持解析 hosts 文件，这无疑又提高了解析复杂度。虽然 uBlock 解析速度令人满意，但不代表它就不必继续提高这方面的性能。
 
-So this is what has been done in 0.8.9.0. The idea is rather simple: create and cache a compiled version of a filter list, so that next time it needs to be loaded in memory, all the costly parts of the parsing operation have been done already:
+所以 0.8.9.0 版本就着重提高解析性能。方法很简单，创建并缓存一份经过编译的过滤规则列表，这样下次加载到内存的时候就不必重新执行解析操作：
 
-![Figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/setup-performance-internals.png)
+![图 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/setup-performance-internals.png)
 
-The compiled version of a filter list contains very deterministic content, such that no complicated parsing is required. This improves launch time performance (smaller is better):
+经过编译的过滤规则列表内容基本确定不变，所以解析起来并不复杂，从而提高了启动性能（启动时间越小越好）：
 
-![Figure 2](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/setup-performance-0.8.9.0.png)
+![图 2](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/setup-performance-0.8.9.0.png)
 
-And this also improve the performance when filter lists have to be reloaded:
+就算规则列表需要重新加载，其性能也有所提升：
 
-![Figure 3](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/filters-load-performance-0.8.9.0.png)
+![图 3](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/filters-load-performance-0.8.9.0.png)
 
-A compiled filter lists is made of a sequence of _atomic_ filters, i.e. filters which can't be decomposed into smaller functional filters. ABP-compatible filter syntax allows the creation of composite filters, i.e. filter declarations which really represents many filters. For example, a raw filter found in _EasyList_:
+编译后的过滤规则列表是由一系列_原子_ 规则组成，也就是功能不能再继续分解的规则。兼容 ABP 的过滤规则语法允许使用多重合并的规则， 一条规则可以代替多条规则。比如 _EasyList_ 里面的一条原始规则：
 
     /advertisers.$image,script,subdocument
 
-From µBlock's point of view, this is really three separate filters:
+在 uBlock 看来，这实际上是三条不同的规则：
 
     /advertisers.$image
     /advertisers.$script
     /advertisers.$subdocument
 
-It can quickly get more complicated (just added the domain filter option for demonstration purpose):
+它还很容易变得更复杂（以添加域名选项为例）：
 
     /advertisers.$image,script,subdocument,domain=example.com|whatever.org
 
-Translate internally into:
+它会在内部被翻译为：
 
     /advertisers.$image,domain=example.com
     /advertisers.$script,domain=example.com
@@ -35,11 +35,11 @@ Translate internally into:
     /advertisers.$script,domain=whatever.org
     /advertisers.$subdocument,domain=whatever.org
 
-These are atomic filters, they can't be decomposed into smaller filters.
+这些都是原子规则，无法再分解为更细的规则。
 
-Compiling filter lists involves more then just _atomizing_, it also involves pre-computing as much as possible so as to be as close as possible to the in-memory filter representations, in order to reduce the amount of work to do when a compiled filter list is translated into in-memory data.
+编译过滤规则列表不只是将其_原子化_，还包括尽可能多地预先计算，使其更接近于内存中的过滤规则形式，这样可以减少编译列表翻译为内存数据所耗费的工作量。
 
-So roughly this is it.
+大概情况就是这样。
 
 There are nice virtuous side effects with using compiled filter lists. One of them is the very accurate counting of distinct filters, and the ability to _completely_ detect duplicates. Prior to 0.8.9.0, µBlock tried best to detect duplicate, but it wasn't perfect, as it was using the raw representation of a filter to decide whether the filter was already processed.
 
