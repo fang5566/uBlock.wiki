@@ -18,7 +18,7 @@
 - [Tricks and tips](https://github.com/gorhill/uBlock/wiki/Tricks-and-tips)
 - [uBlock 和 ABP 在运行效率方面的对比](/fang5566/uBlock/wiki/uBlock-%E5%92%8C-ABP-%E5%9C%A8%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%E6%96%B9%E9%9D%A2%E7%9A%84%E5%AF%B9%E6%AF%94)
     - [不同时期测得的扩展本身内存占用值](https://github.com/fang5566/uBlock/wiki/%E4%B8%8D%E5%90%8C%E6%97%B6%E6%9C%9F%E6%B5%8B%E5%BE%97%E7%9A%84%E6%89%A9%E5%B1%95%E6%9C%AC%E8%BA%AB%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC)
-    - [Contributed memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
+    - [不同时期测得的因网页打开而增加的内存占用值](https://github.com/fang5566/uBlock/wiki/%E4%B8%8D%E5%90%8C%E6%97%B6%E6%9C%9F%E6%B5%8B%E5%BE%97%E7%9A%84%E5%9B%A0%E7%BD%91%E9%A1%B5%E6%89%93%E5%BC%80%E8%80%8C%E5%A2%9E%E5%8A%A0%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC)
 - 流言和不同观点
     - [不同观点：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
     - [流言：uBlock 消耗超过 80MB 的内存](https://github.com/fang5566/uBlock/wiki/%E6%B5%81%E8%A8%80%EF%BC%9AuBlock-%E6%B6%88%E8%80%97%E8%B6%85%E8%BF%87-80MB-%E7%9A%84%E5%86%85%E5%AD%98)
