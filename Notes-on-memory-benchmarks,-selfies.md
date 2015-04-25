@@ -1,8 +1,8 @@
-µBlock is quite memory efficient compared to most other blockers. However, users will often report that this is not the case, or not as impressive as "advertised" by the official documentation.
+相比大多数的过滤工具，uBlock 在内存使用上更高效，但在有些用户眼里却名不副实，或没有官方文档“标榜”那样令人印象深刻。
 
-I already wrote about this [here](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-consumes-over-80MB). I will add more details here, as there is more than just garbage collection to factor in. 
+对此我写过相应的[文章](https://github.com/fang5566/uBlock/wiki/%E6%B5%81%E8%A8%80%EF%BC%9AuBlock-%E6%B6%88%E8%80%97%E8%B6%85%E8%BF%87-80MB-%E7%9A%84%E5%86%85%E5%AD%98)，但实际上影响因素不仅仅是垃圾收集，所以接下来我会在这里详细说明。
 
-When I run my benchmarks, the methodology used is to reproduce what I believe is the most common scenario: a user launches his/her browser with µBlock already fully configured to his/her liking, without further changes to the selection of filter lists. The launch-and-forget scenario. I also benchmark this way for all other blockers.
+我在基准测试中所用到的方法主要是为了重现我认为最普遍的场景，即用户按照自身喜好完全设置好 uBlock 并打开浏览器，开启的过滤规则列表也不做任何修改，也就是打开后放任不管的场景。对于其他过滤工具我也是按这样的场景设定来进行测试。
 
 However there are specific operations which will cause µBlock to churn through lot of short-term memory (let's call this "memory-churning"), and although all that short-term memory is freed by µBlock once the specific operation is completed, not all that freed memory will be garbage-collected by the browser for whatever reasons. [Memory fragmentation](http://en.wikipedia.org/wiki/Fragmentation_(computing)#External_fragmentation) is possibly a factor.
 
