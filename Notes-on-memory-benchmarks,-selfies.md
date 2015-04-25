@@ -4,39 +4,39 @@
 
 我在基准测试中所用到的方法主要是为了重现我认为最普遍的场景，即用户按照自身喜好完全设置好 uBlock 并打开浏览器，开启的过滤规则列表也不做任何修改，也就是打开后放任不管的场景。对于其他过滤工具我也是按这样的场景设定来进行测试。
 
-However there are specific operations which will cause µBlock to churn through lot of short-term memory (let's call this "memory-churning"), and although all that short-term memory is freed by µBlock once the specific operation is completed, not all that freed memory will be garbage-collected by the browser for whatever reasons. [Memory fragmentation](http://en.wikipedia.org/wiki/Fragmentation_(computing)#External_fragmentation) is possibly a factor.
+但我发现有一些特定的操作会导致 uBlock 短期内存占用突增（我们称它为“内存波动”），虽然一旦操作完成 uBlock 就会释放这部分内存，但出于各种原因并非所有释放的内存都会被浏览器收集，其中一个因素可能是[内存碎片](http://en.wikipedia.org/wiki/Fragmentation_(computing)#External_fragmentation)。
 
-Memory-churning operations lead to a permanently higher memory baseline for µBlock, as can be seen in the browser's _Task Manager_.
+引起内存波动的操作使得 uBlock 基准内存占用值始终有所增加，从浏览器的_任务管理器_ 就可见一斑。
 
-So in essence you won't obtain the same memory figures which I used in my published benchmarks if you cause µBlock to go through memory-churning before looking at the memory figures, even after letting the browser's garbage collector do its job.
+所以基本上如果在你查看内存占用值之前就让 uBlock 发生内存波动，那你肯定不会测到和我相同的内存占用值，即使在内存波动之后你也进行了垃圾收集。
 
-Memory-churning of course applies to all extensions. The difference with other blockers might be what operations lead to memory-churning. Reloading all the filters is the most severe memory-churning operation in µBlock. Here are operations which causes all the filters to be reloaded:
+当然其他所有扩展也都会发生内存波动，不同之处在于是什么操作引起的。在 uBlock 里能引起最严重内存波动的操作是重新加载所有过滤规则。有以下几种操作会使得所有规则重新加载：
 
-- Launching or restarting µBlock (obviously).
-- Changing the selection of filter lists.
-- Adding removing custom filters.
-- Updating the filter lists (this may be done automatically if _Auto-update_ is enabled).
+- 打开或重新启动 uBlock（这是最明显的）。
+- 对过滤规则列表的选择发生了变化。
+- 添加和删除自定义规则。
+- 更新过滤规则列表（如果勾选了_自动更新_选项，那就会自动更新列表）。
 
-Additionally, with version 0.6+, µBlock is able to create a selfie to improve its load time next time the browser is launched, and creating a selfie is also a memory-churning operation. However for this one particular operation, once the selfie is created, the reward is that subsequent launch of µBlock will become very efficient CPU- and memory-wise -- as all the downloading/parsing of filters from raw text files will be completely bypassed, causing µBlock to be fully loaded and ready in a fraction of the time it takes when no good selfie is available.
+此外，从 0.6 版本开始，uBlock 支持建立快照来改善它在下次浏览器打开时的载入时间，而建立快照同样也会引起内存波动，但一旦这个操作完成，后续 uBlock 启动时就会非常节省 CPU 和内存资源 -- 从原始文本文件下载和解析规则步骤就可以完全跳过，使得没有新快照时 uBlock 能在很短的时间内完全载入并准备就绪。
 
-The time at which a selfie is created is at µBlock's discretion. Currently, this will happen some minutes after the filter lists have been loaded, so as to avoid launching memory-churning selfie creation operations before there is a good likelihood the user is done tampering with his selection of filters.
+至于快照建立时间完全是由 uBlock 来决定，目前是在规则列表加载几分钟以后建立，主要是避免在建立快照之前用户可能会更改对过滤规则的选择。
 
-Take note that all the benchmarks appearing on the main page are quite dated at this point, a lot of code has been added or changed in µBlock, and the filter lists themselves may have grown since then (I have to check). So for version 0.6 I ran the reference benchmark to find out where µBlock stands memory efficiency-wise -- along with ABP 1.8.3 for comparison.
+请注意首页里的基准测试距离现在已经有段时间，期间 uBlock 有大量代码被添加或修改，而列表本身的规则条数也有所增加（我得检查一下）。所以下面我将通过测试找出 uBlock 0.6 何时更节省内存，比较对象为 ABP 1.8.3。
 
-Without a selfie available (one was created during the benchmark):<br>
-![Without selfie](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-vs-abp-memory-201409-a.png)
+不包含有效的快照（快照是在测试过程中建立的）：<br>
+![无快照](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-vs-abp-memory-201409-a.png)
 
-With a selfie available:<br>
-![With selfie](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-vs-abp-memory-201409-b.png)
+包含有效的快照：<br>
+![有快照](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ublock-vs-abp-memory-201409-b.png)
 
-Benchmark details:
-- Google Chrome 37 64-bit on Linux Mint
-- Plug-ins set to _"Click to play"_
-- Third-party cookies disabled
-- µBlock: default filter lists
-- ABP: _EasyList_, _EasyPrivacy_, _Malware Domains_. _"Acceptable ads"_ disabled
-- Screenshots taken at least 15 minutes after [reference benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark) completed, and closing all web pages except the _Extensions_ page.
+基准测试细节：
+- Google Chrome 37 的 64 位版本，Linux Mint 系统
+- 插件设置为_"点击后运行"_
+- 禁用第三方 cookie
+- uBlock 使用默认过滤规则列表
+- ABP 开启_EasyList_、_EasyPrivacy_ 和 _Malware Domains_。关闭_"允许非侵入式广告"_
+- [参考基站测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)完成至少 15 分钟以后再截图，同时关闭_扩展_页以外的所有页面。 
 
-### Reminder
+### 提醒事项
 
-Remember, what is covered above is what I call the extension's _own_ memory. The worst though is the contributed memory footprint by Adblock Plus for web pages. The sum of all [contributed memory footprint by ABP to all opened web pages](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-vs.-ABP:-efficiency-compared#added-memory-footprint-to-web-pages) relative to µBlock's contributed memory footprint can easily **dwarf** the difference shown above, due to the fact that ABP will inject 14,000+ CSS rules in every web page, and every `iframe` of every web page, and this is when using _EasyList_ only.
+请记住上述测试的对象是扩展_自身_的内存占用，如果是打开网页以后的内存占用 Adblock Plus 会更大。The sum of all [contributed memory footprint by ABP to all opened web pages](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-vs.-ABP:-efficiency-compared#added-memory-footprint-to-web-pages) relative to µBlock's contributed memory footprint can easily **dwarf** the difference shown above, due to the fact that ABP will inject 14,000+ CSS rules in every web page, and every `iframe` of every web page, and this is when using _EasyList_ only.
