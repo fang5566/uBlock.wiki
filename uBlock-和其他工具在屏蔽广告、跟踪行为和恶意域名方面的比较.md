@@ -13,7 +13,7 @@
 
 说明："第三方"是指和当前页面的域名不一样的网域。其实有很多所谓的"第三方"网域与网页所在域名同属一个主体，例如 `yimg.com` 属于 `yahoo.com` 所有。但基准测试的代码无法知晓这些，除非用了存有谁拥有哪些域名的综合数据库，这我也做不到。在比较不同过滤工具及不使用过滤工具的差别时这项基准测试仍旧很有用。
 
-这里使用的是来自[参考基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)的 84 条 URL。
+这里使用的是来自[参考基准测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)的 84 条 URL。
 
 结果：数值分别是指"第三方数目/全部数目"，过滤工具按连接到的第三方网域数目从少到多排列，数值越小，隐私保护得越好。
 
@@ -62,9 +62,9 @@
 
 这里显示的是**未屏蔽**内容的差别，如果如果有些内容出现在 A 侧，但没有出现在 B 侧，说明 B 侧屏蔽了 A 侧未屏蔽的内容，反之亦然。
 
-- uBlock/ABP: https://www.diffchecker.com/czy6h5lq
-- uBlock/Ghostery: https://www.diffchecker.com/zapbh5b9
-- uBlock/Disconnect: https://www.diffchecker.com/386c367m
+- uBlock/ABP：https://www.diffchecker.com/czy6h5lq
+- uBlock/Ghostery：https://www.diffchecker.com/zapbh5b9
+- uBlock/Disconnect：https://www.diffchecker.com/386c367m
 
 这些差别可以帮助你决定是否要在其他过滤工具基础上加装 uBlock，但别忘了你也可以让 uBlock 屏蔽更多内容（动态过滤在这方面可能很有用）。
 
