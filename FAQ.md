@@ -6,7 +6,7 @@
 
 #### 无法屏蔽 Google 搜索的广告
 
-如果你开启了 EasyList，µBlock 就会屏蔽 Google 搜索结果中的广告。
+如果你开启了 EasyList，uBlock 就会屏蔽 Google 搜索结果中的广告。
 
 如果你在 uBlock 控制面板_"我的规则 "_ 板块中添加了无效的修饰规则，它会破坏了整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
 
@@ -48,7 +48,7 @@
 - 将“1”替换为“1,000,000”
 - 文本编辑器卡了吗？
 
-听起来很荒唐？但就是这样。声称图标上的数量很高会减慢 µBlock 是错误的。它就是一个已拦截网络请求的计数器，只是个数字。
+听起来很荒唐？但就是这样。声称图标上的数量很高会减慢 uBlock 是错误的。它就是一个已拦截网络请求的计数器，只是个数字。
 
 #### 我担心它不稳定，我要等 1.0 版本出来再用吗？
 
@@ -62,8 +62,8 @@
 
 在尽可能少的语句中解释，并尽可能少地披露私人事项：
 
-- 2013年秋季
+- 2013 年秋季
 - 我是一名 Firefox/NoScript 用户
 - 其他用户是 Chromium/ABP
 - 担心 Chromium 用户不能防止 `iframe` 随意加载（相对于 Firefox/NoScript）
-- 快速地查看了 Chrome API [并自制了](https://news.ycombinator.com/item?id=6871331) 一个粗制的 `iframe` 拦截器
+- 快速地查看了 Chrome 的 API [并自制了](https://news.ycombinator.com/item?id=6871331) 一个粗制的 `iframe` 拦截器
