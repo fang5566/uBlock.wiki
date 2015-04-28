@@ -6,7 +6,7 @@
 
 #### 有了 uBlock 以后还需要安装其他过滤工具吗?
 
-It all depends of the filter lists you use, and whether you use dynamic filtering in uBlock. I run benchmarks regarding blocking efficiency, this may help you decide whether you should keep another blocker to complement uBlock, or whether you should drop it and further configure uBlock to block more: [uBlock and others: Blocking ads, trackers, malwares](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares). The [resulting diffs](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares#data-diffs) are particularly useful in making a decision.
+这完全取决于你使用哪些过滤规则列表，以及是否使用 uBlock 的动态过滤功能。我有针对屏蔽效率进行过基准测试，它或许有助于你判断是否要安装其他过滤工具作为 uBlock 的补充，或卸载其他工具并继续设置 uBlock 以便屏蔽更多内容，具体请见：[uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83)。还有里面的[测试结果差异](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83#%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82)也对你做决定很有帮助。
 
 #### 无法屏蔽 Google 搜索的广告
 
