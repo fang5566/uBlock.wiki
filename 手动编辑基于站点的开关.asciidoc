@@ -1,18 +1,18 @@
-You can manually edit rules for per-site switches in the _"My rules"_ pane in the dashboard.
+你可以在 uBlock 控制面板的_"自定义规则 "_页面里手动编辑基于站点开关的规则。
 
-There are no temporary vs. permanent settings for the [per-site switches](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#the-site-based-switches), any change to one or more switches will be immediately reflected in the permanent settings.
+[基于站点的开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E5%9F%BA%E4%BA%8E%E7%AB%99%E7%82%B9%E7%9A%84%E5%BC%80%E5%85%B3)没有临时或永久设置之分，所有开关的设置发生变化都是永久改变。
 
-There are currently three per-site switches supported:
+目前 uBlock 支持三种基于站点的开关：
 
-- `no-popups`: To block **all** popups.
-- `no-strict-blocking`: To disable strict blocking.
-- `no-cosmetic-filtering`: To disable cosmetic filtering.
+- `no-popups`：屏蔽**所有**弹出窗口。
+- `no-strict-blocking`：禁止对网站进行严格屏蔽。
+- `no-cosmetic-filtering`：禁止修饰规则生效。
 
-When toggled through the popup UI, these switches will apply only to the current web site. However you can edit them manually using the _"My rules"_ pane in the dashboard.
+如果你是在弹出界面里点击这些开关，那它们只针对当前站点生效，你可以在 uBlock 控制面板的_"自定义规则 "_页面里手动编辑相应开关。
 
-The syntax is as follow:
+开关的规则如下：
 
-    switch-name: hostname state
+    开关名: 主机名 状态
 
 The switch name must be followed by a column `:`, a space, then the hostname on which the switch must apply. Use `*` as a hostname placeholder to indicate you want the switch to apply everywhere. Following is the state of the switch, which can be `on` or `off` (`true` or `false` are also valid).
 
