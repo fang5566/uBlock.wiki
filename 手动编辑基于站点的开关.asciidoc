@@ -1,7 +1,6 @@
 你可以在 uBlock 控制面板的_"自定义规则 "_页面里手动编辑基于站点开关的规则。
 
-[基于站点的开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E5%9F%BA%E4%BA%8E%E7%AB%99%E7%82%B9%E7%9A%84%E5%BC%80%E5%85%B3)
-没有临时或永久设置之分，所有开关的设置发生变化都是永久改变。[1](https://www.example.com)
+基于站点的开关没有临时或永久设置之分，所有开关的设置发生变化都是永久改变。
 
 目前 uBlock 支持三种基于站点的开关：
 
@@ -15,21 +14,21 @@
 
     开关名: 主机名 状态
 
-The switch name must be followed by a column `:`, a space, then the hostname on which the switch must apply. Use `*` as a hostname placeholder to indicate you want the switch to apply everywhere. Following is the state of the switch, which can be `on` or `off` (`true` or `false` are also valid).
+开关名之后必须跟着一个冒号 `:`，然后空一格，再加上许之生效的主机名（主机名使用 `*` 表示该开关对所有网站都生效），最后是开关的状态，可以是 `on` 或 `off`，也可以使用 `true` 或 `false`。
 
-When switches share a common hostname ancestor, the most specific wins. For example, if you have:
+如果两条开关规则的祖先主机名一致，则主机名更详细的那条规则生效。例如下面这两条规则：
 
     no-popups: example.com on
     no-popups: www.example.com off
 
-and you visit `www.example.com`, the "no popups" switch will be turned off (popup allowed unless blocked by a static filter).
+在你打开 `www.example.com` 时，"禁止弹出窗口"开关会失效，即允许显示弹出窗口，除非被对应的静态过滤规则屏蔽。
 
-All switches are `off` by default, meaning there is no point in creating an entry such as:
+所有开关的状态默认都是 `off`，所以创建下面这条规则是没有意义的：
 
     no-popups: www.example.com off
 
-Unless it is to override a related broader entry for which the switch is `on`.
+除非它是用来覆盖另一条主机名更宽泛的规则且状态是 `on`。
 
-### Caveats
+### 警告
 
-- Chromium-based browsers: If you block popups everywhere by default (`no-popups: * true`), this will break _"Open link in new tab"_ in the context menu. This is because of Chrome API limitations.
+- 基于 Chromium 的浏览器如果设置默认屏蔽所有站点的弹出窗口 (`no-popups: * true`) 会导致右键菜单的_"在新标签页中打开"_无法使用。这是 Chrome API 的限制所致。
