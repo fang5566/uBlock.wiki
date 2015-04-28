@@ -78,7 +78,7 @@
 - `twitter.com` (34)
 - `taboola.com` (11)
 
-所以如果你对此很关心（也应该关心），我觉得最好的保护办法是使用[动态过滤](https://github.com/fang5566/uBlock/wiki/Dynamic-filtering)。以下一些规则可以用来屏蔽上述所有第三方域名，除了作为第一方使用：
+所以如果你对此很关心（也应该关心），我觉得最好的保护办法是使用[动态过滤](https://github.com/fang5566/uBlock/wiki/动态过滤)。以下一些规则可以用来屏蔽上述所有第三方域名，除了作为第一方使用：
 
     * facebook.com * block
     * facebook.net * block
