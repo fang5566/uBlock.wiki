@@ -4,11 +4,15 @@
 
 因为 EasyList 目前有这样的规则，所以没错，我们能屏蔽 Youtube 的广告。
 
+#### 有了 uBlock 以后还需要安装其他过滤工具吗?
+
+It all depends of the filter lists you use, and whether you use dynamic filtering in uBlock. I run benchmarks regarding blocking efficiency, this may help you decide whether you should keep another blocker to complement uBlock, or whether you should drop it and further configure uBlock to block more: [uBlock and others: Blocking ads, trackers, malwares](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares). The [resulting diffs](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares#data-diffs) are particularly useful in making a decision.
+
 #### 无法屏蔽 Google 搜索的广告
 
 如果你开启了 EasyList，uBlock 就会屏蔽 Google 搜索结果中的广告。
 
-如果你在 uBlock 控制面板_"我的规则 "_ 板块中添加了无效的修饰规则，它会破坏了整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
+如果你在 uBlock 控制面板的_"自定义规则 "_ 页面中添加了无效的修饰规则，它会破坏了整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
 
 #### 有考虑推出 Firefox 的稳定版吗？
 
@@ -57,6 +61,12 @@
 #### 有类似 ABP 的 YouTube 规则列表（或是类似 ABP 中的 Facebook 规则列表）吗？
 
 这些规则列表没有标明符合“知识共享”许可协议，所以 uBlock 不会自带这些规则列表。不过你还是可以在“第三方规则列表”的“自定义”部分手动添加。你可以在该页面找到各种外部规则列表的 URL：[来自互联网各处的规则列表](https://github.com/fang5566/uBlock/wiki/%E6%9D%A5%E8%87%AA%E4%BA%92%E8%81%94%E7%BD%91%E5%90%84%E5%A4%84%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)。
+
+#### 你开发 uBlock 有让人付过钱吗？
+
+没有。
+
+我喜欢写代码，想要的回报只是看到我的成果对别人有用，有时这种方式会[让人意想不到](https://www.youtube.com/watch?v=90NsjKvz9Ns)。
 
 #### 为什么不是首先制作 Firefox 版而先制作了 Chromium 版？
 
