@@ -8,6 +8,12 @@
 
 这种说法是想通过歪曲事实引起人们对 uBlock 的担忧，这类不实消息也恰巧有利于现有的广告过滤工具，甚至有利于对现有广告过滤工具的用户有兴趣的一部分人。
 
+***
+
+任何声称 uBlock 无法按照预期屏蔽网络请求的人都应该新建一个 [issue](https://github.com/gorhill/uBlock/issues) 并附带**所有**细节描述 。如果该 issue 无法得到满意处理，这些人应该向 [PRISM Break project](https://github.com/nylira/prism-break/issues) 报告他们发现的问题及证据以保证 [uBlock](https://prism-break.org/en/projects/ublock/) 从该项目中移除。
+
+***
+
 uBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filters)，分别是网络规则和修饰规则，其中_修饰规则_ 可以认为是 Adblock Plus("ABP") 的_元素隐藏_ 规则。
 
 #### 网络规则
