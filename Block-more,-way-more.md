@@ -1,36 +1,36 @@
-µBlock can parse and enforce hosts files. For instance, out-of-the-box, µBlock supports [Peter Lowe’s Ad server](http://pgl.yoyo.org/) list which contains the hostnames of over 2,400 ad servers.
+uBlock 支持解析和执行 hosts 文件。例如，uBlock 默认会开启 [Peter Lowe’s Ad server](http://pgl.yoyo.org/) 列表，该列表包含 2,400 多条广告服务器的主机名。
 
-But there is an interesting hosts file available which is not enabled by default out-of-the-box: [hpHosts ad/tracking servers](http://hosts-file.net/) list. This list contains over 20,000 hostnames linked to ad servers, trackers, and other such nuisances.
+不过 uBlock 默认并没有开启一份有意思的 hosts 文件列表：[hpHosts ad/tracking servers](http://hosts-file.net/) 列表。这份列表包含 20,000 多条与广告服务器、跟踪服务器和其他烦人内容有关的主机名。
 
 ![hpHosts](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/wiki-hphosts.png)
 
-I have been using this list for days now, and I really do not see many issues, i.e. numerous unexpected web site "breakage".
+这份列表我已经用了几天了，很少发现有什么问题，比如很多网站意外"受损"情况。
 
-I cannot select this list by default for new installs, since I have no idea yet of its likelihood of "breaking" web pages. But you may want to give it a try, adding an extra 20,000 ad servers to the filtering engine surely is of help. See results of [this benchmark](/gorhill/uBlock/wiki/Reference-benchmark) below to compare using **hpHosts ad/tracking servers** vs out-of-the-box default lists (remember, figures are what was **not** blocked, thus the lower the numbers the better).
+我不肯刚安装就默认开启该列表是因为我还不清楚它是否会"破坏"网页，不过如果你想试试看，把这 20,000 多条广告服务器添加上去肯定对你有帮助。下面是我通过[基准测试](/fang5566/uBlock/wiki/参考基准测试)对开启 **hpHosts ad/tracking servers** 前后进行比较的结果（记住以下数值表示**未**屏蔽内容的数量，所以数值越低越好）。
 
-**With** hpHosts ad/tracking servers:
+开启 hpHosts ad/tracking servers **之前**：
 
-> - Domains: **219** / 220
-> - Hosts: 347 / 564
-> - Scripts: 558 / 832
-> - Outbound cookies: 36 / 158
-> - Net requests: 2,329 / 4,864
+> - 网域：**219** / 220
+> - 主机：347 / 564
+> - 脚本：558 / 832
+> - 出站 cookie：36 / 158
+> - 网络请求：2,329 / 4,864
 
-**Without** hpHosts ad/tracking servers (out-of-the-box settings):
+开启 hpHosts ad/tracking servers **之后**（初始设置）：
 
-> - Domains: **243** / 244
-> - Hosts: 393 / 612
-> - Scripts: 596 / 871
-> - Outbound cookies: 48 / 175
-> - Net requests: 2,513 / 5,099
+> - 网域：**243** / 244
+> - 主机：393 / 612
+> - 脚本：596 / 871
+> - 出站 cookie：48 / 175
+> - 网络请求：2,513 / 5,099
 
-For reference, Adblock Plus with _EasyList_, _EasyPrivacy_ and Malware protection enabled ("Acceptable ads" disabled):
+参考一下 Adblock Plus 开启 _EasyList_、_EasyPrivacy_ 和 Malware protection 后的结果（关闭"可接受广告"）：
 
-> - Domains: **250** / 251
-> - Hosts: 401 / 619
-> - Scripts: 613 / 894
-> - Outbound cookies: 45 / 183
-> - Net requests: 2,505 / 5,106
+> - 网域：**250** / 251
+> - 主机：401 / 619
+> - 脚本：613 / 894
+> - 出站 cookie：45 / 183
+> - 网络请求：2,505 / 5,106
 
 Eventually, if more users try the **hpHosts ad/tracking servers** list, and report any and all issues with it, we can create the appropriate exception filters to prevent web page breakages, and then it might become feasible to enable it out of the box.
 
