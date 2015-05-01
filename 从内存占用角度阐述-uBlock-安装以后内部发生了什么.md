@@ -37,5 +37,5 @@
 ***
 
 - 注意：上述情况是从基于 Chromium 的浏览器中测出的，但我在[早期的 Firefox 预览版本](https://github.com/gorhill/uBlock/issues/27#issuecomment-67308172)当中发现内存波动导致的内存占用峰值要更小。
-- 相关文章：["关于内存占用基准测试以及快照的注意事项"](https://github.com/fang5566/uBlock/wiki/Notes-on-memory-benchmarks,-selfies)
+- 相关文章：["关于内存占用测试和快照的说明"](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E6%B5%8B%E8%AF%95%E5%92%8C%E5%BF%AB%E7%85%A7%E7%9A%84%E8%AF%B4%E6%98%8E)
 - 提示：["扩展弹出界面会产生系统性的内存泄漏"](https://code.google.com/p/chromium/issues/detail?id=441500)
