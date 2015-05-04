@@ -28,4 +28,4 @@
 
 ![uBlock 0.4.0.0](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/profiling-cosmetic-filters-v0.4.png)
 
-While at it, I decided to make use of this caching mechanism to also take care of hiding HTML elements linked to blocked net requests, such that elements which are destined to have their net request blocked will be hidden even before their net request is fired in the browser.
+正是在测试时，我才决定也利用这一缓存机制隐藏那些连到已屏蔽请求的 HTML 元素，早在它们的请求被浏览器取消之前这些元素就已经被隐藏掉了。
