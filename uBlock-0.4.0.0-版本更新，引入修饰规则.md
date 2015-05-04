@@ -16,9 +16,9 @@
 
 0.4.0.0 版本为修饰规则引入了一个缓存机制，所有有关的通用规则在首次挑选以后就会被记住，在后续访问同一主机名下的网页时就可以提早插入。这更接近于 ABP 的做法，但 uBlock 仍保留了自己的高效的特点，即只在网页插入少量通用修饰规则。
 
-Benchmarking heavy sites (such as `si.com` which I use as a reference benchmark for development purpose to find performance hot spots in the cosmetic filtering code) ~~suggests~~经过我对一些繁忙站点的测试的确认，0.4.0.0 版本, web page will load even more efficiently than before ([changes in version 0.3.2.2](https://github.com/gorhill/uBlock/releases/tag/0.3.2.2) also probably contribute to this), despite the added overhead of caching. This caching mechanism will increase the memory footprint of µBlock, but only marginally from what I've seen.
+经过我对一些繁忙站点（比如 `si.com`， 我把它用在了参考基准测试里，为的是在修饰规则开发上找到代码的性能热点）进行测试后确认，尽管缓存带来额外的开销，0.4.0.0 版本的网页载入效率仍比以往更高（[0.3.2.2 版本的更新内容](https://github.com/gorhill/uBlock/releases/tag/0.3.2.2)也对提高效率有所助益）。虽然缓存机制增加了 uBlock 的内存占用值，但在我看来这种影响极其有限。
 
-This is the result of profiling `www.si.com` -- page loaded 10 times, hence timing values must be divided by ten to obtain per-page timings:
+下面是打开 `www.si.com`  10 次以后得到的结果，所以每个页面所花费时间要把总时间除以 10：
 
 ##### uBlock 0.3.0.0：
 
