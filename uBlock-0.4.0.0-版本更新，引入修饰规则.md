@@ -14,9 +14,9 @@
 
 还有就是基于实体的规则不适合应对大量的通用修饰规则（_EasyList_ 里可有 14,000 多条修饰规则啊）。
 
-Version 0.4.0.0 introduces a cache mechanism for cosmetic filters. All generic filters which are picked as relevant will be remembered the first time they are encountered, and injected early in subsequent visits of pages with the same hostname. This brings µBlock much closer to ABP by the way web page behaves, while preserving the highly efficient approach of injecting only a handful of generic cosmetic filters on a web page.
+0.4.0.0 版本为修饰规则引入了一个缓存机制，所有有关的通用规则在首次挑选以后就会被记住，在后续访问同一主机名下的网页时就可以提早插入。这更接近于 ABP 的做法，但 uBlock 仍保留了自己的高效的特点，即只在网页插入少量通用修饰规则。
 
-Benchmarking heavy sites (such as `si.com` which I use as a reference benchmark for development purpose to find performance hot spots in the cosmetic filtering code) ~~suggests~~ I confirm that with version 0.4.0.0, web page will load even more efficiently than before ([changes in version 0.3.2.2](https://github.com/gorhill/uBlock/releases/tag/0.3.2.2) also probably contribute to this), despite the added overhead of caching. This caching mechanism will increase the memory footprint of µBlock, but only marginally from what I've seen.
+Benchmarking heavy sites (such as `si.com` which I use as a reference benchmark for development purpose to find performance hot spots in the cosmetic filtering code) ~~suggests~~经过我对一些繁忙站点的测试的确认，0.4.0.0 版本, web page will load even more efficiently than before ([changes in version 0.3.2.2](https://github.com/gorhill/uBlock/releases/tag/0.3.2.2) also probably contribute to this), despite the added overhead of caching. This caching mechanism will increase the memory footprint of µBlock, but only marginally from what I've seen.
 
 This is the result of profiling `www.si.com` -- page loaded 10 times, hence timing values must be divided by ten to obtain per-page timings:
 
