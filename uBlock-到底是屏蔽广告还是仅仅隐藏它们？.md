@@ -24,7 +24,7 @@ uBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filte
 
 #### 修饰规则
 
-修饰规则的作用是移除网页上的 DOM 元素，在保护隐私方面它没什么价值。它基本上是用来移除无用的内容让网页更美观，而通常网络规则无法屏蔽这些元素。就像 ABP 一样，uBlock 会根据匹配的修饰规则隐藏网页上的 DOM 元素，但实现方式却[有所不同](https://github.com/gorhill/uBlock/wiki/Cosmetic-filtering-in-%C2%B5Block:-version-0.4.0.0-update)。
+修饰规则的作用是移除网页上的 DOM 元素，在保护隐私方面它没什么价值。它基本上是用来移除无用的内容让网页更美观，而通常网络规则无法屏蔽这些元素。就像 ABP 一样，uBlock 会根据匹配的修饰规则隐藏网页上的 DOM 元素，但实现方式却[有所不同](https://github.com/fang5566/uBlock/wiki/uBlock-0.4.0.0-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%EF%BC%8C%E5%BC%95%E5%85%A5%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99)。
 
 不同类型的修饰规则的实现方式也不同：
 
