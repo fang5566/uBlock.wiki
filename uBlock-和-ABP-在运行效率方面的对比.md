@@ -9,7 +9,7 @@
 
 ### 自身内存占用值
 
-下面截图显示的是通过一个相当[严苛的基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)之后 ABP 和 uBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对扩展内存进行垃圾回收 -- 这一步非常重要，因为不这么做的话得出的内存占用值就不太可信。
+下面截图显示的是通过一个相当[严苛的基准测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)之后 ABP 和 uBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对扩展内存进行垃圾回收 -- 这一步非常重要，因为不这么做的话得出的内存占用值就不太可信。
 
 ##### Adblock Plus
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-own-mem.png)
@@ -25,7 +25,7 @@
 
 ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 进行判断，以便最终告诉浏览器这些请求取消与否。由于浏览器在等待回应，所以这段时间至关重要，它决定了请求是否会第一时间得到允许。
 
-下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求所花费的平均时间（运行同一个[基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)）。
+下面列出了两个扩展使用各自的 `chrome.webRequest.onBeforeRequest` 处理一条网络请求所花费的平均时间（运行同一个[基准测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)）。
 
 ##### Adblock Plus 1.8.10
 
@@ -55,7 +55,7 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 
 ##### 测试说明
 
-请注意上述结果都是除了 `wait` 等待时间设为 15，`repeat` 重复次数设为 1 以外完整运行[参考基准测试](https://github.com/gorhill/uBlock/wiki/Reference-benchmark)后得出的。ABP 和 uBlock 都开启了 _EasyList_、_EasyPrivacy_、_"Peter Lowe’s Ad server list"_ 和 _"Malware domains"_ 规则列表。此外 ABP 关闭了_"可接受的广告"_功能，uBlock 使用的是默认设置。
+请注意上述结果都是除了 `wait` 等待时间设为 15，`repeat` 重复次数设为 1 以外完整运行[参考基准测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)后得出的。ABP 和 uBlock 都开启了 _EasyList_、_EasyPrivacy_、_"Peter Lowe’s Ad server list"_ 和 _"Malware domains"_ 规则列表。此外 ABP 关闭了_"可接受的广告"_功能，uBlock 使用的是默认设置。
 
 处理器对测试结果的影响很大，这里我用的是 3.4 GHz 主频的四核 i5-3xxxK CPU。
 
@@ -64,7 +64,7 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 扩展本身会占用内存，但在打开网页后还会额外占用内存。下面显示的是打开一个非常简单的网页 [Hacker News](https://news.ycombinator.com/) 时增加的内存占用值。第一幅图是不安装任何扩展时所占用的内存，所以可以将它视作该网页所占用内存的参考值。其余两幅图是两个扩展各自额外增加的内存占用。网页载入后浏览器保持空闲状态以便垃圾回收功能自动运行。
 
 **不安装扩展：**<br>
-![No extension](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-alone.png)
+![无扩展](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-alone.png)
 
 **Adblock Plus：**<br>
 ![ABP](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/hn-abp.png)
@@ -81,7 +81,7 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 
 ##### uBlock 和 Adblock 在参考基准测试中的内存占用值对比
 
-![uBlock vs. Adblock: memory usage differential during reference benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
+![uBlock 和 Adblock 在参考基准测试中的内存占用值对比](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/media/ublock-vs-abp-cpu-2.png)
 
 上图大致是用来描述 Adblock Plus 比 uBlock 多占用了多少内存，它显示出 ABP 比起 uBlock 所占用的**内存增量** -- 所以基本上 uBlock 就是上图的横轴。如果 ABP 和 uBlock 内存占用完全相同，则不显示任何图形。它也来自我们的[参考基准测试](/gorhill/uBlock/wiki/Reference-benchmark)，通过在前台同时打开 60 个高流量网页统计内存占用值。
 
@@ -95,7 +95,7 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 
 **上面一张图**：Adblock Plus 1.8.3  **下面一张图**：uBlock 0.5.1.0
 
-![CPU benchmark](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/bgpage-cpu-si.comx10.png)
+![CPU 基准测试](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/bgpage-cpu-si.comx10.png)
 
 我也同时测量了运行 content 脚本时的 CPU 占用（上面的测试是后台打开网页），但由于测试所用的页面比较臃肿，无法从大量干扰数据中得出有用的数值。不过实际上 ABP 需要插入 14,000 多条 CSS 规则，这导致 content 脚本的 CPU 占用会达到 uBlock 的 2 到 3 倍（再次重申，上面的测试是后台打开网页时的 CPU 占用）。
 
@@ -103,6 +103,6 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 
 ### 相关维基页面
 
-- [Counterarguments: Who care about efficiency, I have 8 GB](https://github.com/gorhill/uBlock/wiki/Counterarguments#who-care-about-efficiency-i-have-8-gb)
+- [不同观点：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
 - [Net request filtering efficiency: HTTP Switchboard vs. Adblock Plus](https://github.com/gorhill/httpswitchboard/wiki/Net-request-filtering-efficiency:-HTTP-Switchboard-vs.-Adblock-Plus)
 - [Adblock Plus memory consumption](https://github.com/gorhill/httpswitchboard/wiki/Adblock-Plus-memory-consumption)
