@@ -1,8 +1,8 @@
-I consider version 0.4.0.0 to be an important milestone for µBlock, hence the jump from 0.3.2.3 to 0.4.0.0.
+对我来说 0.4.0.0 版本是 uBlock 的一个重要里程碑，所以我将 0.3.2.3 版本号直接跳升到 0.4.0.0。
 
-Contrary to Adblock Plus, µBlock does **not** inject **all** the generic cosmetic filters into each page and each embedded frames on a page, and this is why pages load faster with µBlock, and this is why the memory footprint of the web pages themselves is significantly smaller with µBlock than with Adblock Plus.
+相比 Adblock Plus，uBlock **并没有**将**所有**通用修饰规则都插入到每个页面以及一个页面的每个内嵌框架，所以 uBlock 让页面加载速度更快，同时打开网页后的内存占用明显更少。
 
-To be able to inject only the cosmetic filters which are relevant to a web page (rather than all of them), µBlock waits for the primary DOM to be available, then survey and collect information on the page to find out which cosmetic filters need to be injected in the page.
+为了能够做到只插入和网页有关的修饰规则（而不是所有修饰规则），uBlock 会等待主 DOM 载入完成，然后调查并收集页面的信息以便找出该页面需要插入哪些修饰规则。
 
 The result is significant gain in memory and page load efficiency. This gain in memory and CPU efficiency translates directly in more freedom for the user to enable more filter lists without severely crippling the browser speed, and without causing less powerful devices to become unusable (example: ["Acer C720 running slow"](http://www.reddit.com/r/chromeos/comments/2d60ed/acer_c720_running_slow/cjmkbgy)).
 
