@@ -29,7 +29,7 @@
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [通过不同视频来并排比较复杂网页的载入速度](/fang5566/uBlock/wiki/%E9%80%9A%E8%BF%87%E4%B8%8D%E5%90%8C%E8%A7%86%E9%A2%91%E6%9D%A5%E5%B9%B6%E6%8E%92%E6%AF%94%E8%BE%83%E5%A4%8D%E6%9D%82%E7%BD%91%E9%A1%B5%E7%9A%84%E8%BD%BD%E5%85%A5%E9%80%9F%E5%BA%A6)
 - [uBlock 当前版本的能与不能](/fang5566/uBlock/wiki/uBlock-%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC%E7%9A%84%E8%83%BD%E4%B8%8E%E4%B8%8D%E8%83%BD)
-- [Forks and "forks" of uBlock](https://github.com/fang5566/uBlock/wiki/Forks-and-%22forks%22-of-uBlock)
+- [uBlock 的真假 fork 版本](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%9C%9F%E5%81%87-fork-%E7%89%88%E6%9C%AC)
 - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E4%B8%8D%E6%8E%A5%E5%8F%97%E6%8D%90%E5%8A%A9%EF%BC%9F)
 
 </br>
