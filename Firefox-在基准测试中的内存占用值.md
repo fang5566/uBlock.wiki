@@ -1,24 +1,24 @@
-[![Vim test](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)<br><sup>著名的 VIM 测试结果： ABP 1,900 MB vs. uBlock 392 MB，使用的是 64 位 Firefox 35。ABP 的每个页面以及一个页面的**每个帧框架**都会系统性多占用 3.5 MB 内存，而且还是在只开启了 _EasyList_ 的情况下。</sup>
+[![Vim test](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)<br><sup>“声名远扬”的 VIM test： ABP 1,900 MB vs. uBlock 392 MB，使用的是 64 位 Firefox 35。ABP 会对每个页面以及一个页面的**每个帧框架**都增加 3.5 MB 内存的占用，而且这还是只开启了 _EasyList_ 的情况下。</sup>
 
-#### 预设置
+#### 初始设置
 
 1. 确保只启用一个广告过滤扩展（避免测试结果被其他扩展污染）
-1. 确保开始测试之前启用了插件点击后运行或类似的功能
-1. 测试所用的过滤扩展开启下列过滤规则列表：
+1. 确保在开始测试之前插件点击后运行或类似的功能已经启用
+1. 在被测试的过滤扩展中选择下列过滤规则列表：
     - EasyList
     - Peter Lowe's Ad server list
     - EasyPrivacy
     - Fanboy's Social Blocking List
     - Malware domain lists
-    - ABP 需关闭_"允许非侵入式广告 "_
-    - uBlock 开启 uBlock's filters（增加 80 条规则）以及额外的 malware domains 列表（增加 1,459 条规则）
+    - ABP 应关闭_"允许非侵入式广告 "_
+    - uBlock 应开启 uBlock's filters（增加 80 条规则）以及额外的 malware domains 列表（增加 1,459 条规则）
 
 #### 测试步骤
 
-1. 启用测试所用到的过滤扩展并正确设置
-1. 只打开"新标签页"这个空白页面
-1. 关闭 Firefox
-1. 打开 Firefox
+1. 启用测试所要用到的过滤扩展并正确设置
+1. 只打开"新标签页"
+1. 退出 Firefox
+1. 启动 Firefox
 1. 在地址栏粘贴上 <http://news.yahoo.com/>，等待页面载入完毕
 1. 新建标签页并在地址栏粘贴上 <http://news.google.com/>，等待页面载入完毕
 1. 新建标签页并在地址栏粘贴上 <http://www.huffingtonpost.com/>，等待页面载入完毕
@@ -49,17 +49,17 @@
     - **Adblock Plus** 1.8.8：**1,509.05 MB**（比参考值**多**  339.7 MB）
     - **µBlock** 0.8.2.0：**1,042.94 MB**（比参考值**少** 126.41 MB，比 ABP **少** 466.11 MB）
 
-**重要说明：** 你不能直接比较两款浏览器的内存占用值，它们各自的运行机制不尽相同。本基准测试更多的是比较同一个浏览器里不同过滤扩展的内存占用值。
+**重要说明：** 你不能直接比较两款浏览器的内存占用值，它们各自的运行机制不尽相同。本基准测试更多的是比较同一个浏览器内不同过滤扩展的内存占用量。
 
 #### 注意事项
 
-本次测试是在 Linux Mint 系统的 64 位 Firefox 34 和 64 位 Chromium 39 浏览器中进行的，并且不启用其他任何扩展。
+本次测试是在 Linux Mint 系统的 64 位 Firefox 34 和 64 位 Chromium 39 浏览器中进行的，并且不存在其他任何扩展。
 
-对于 Firefox，我之所以采用 _"Explicit Allocations"_ 的值是因为它是内存使用方面"最值得关注的一个值"。
+对于 Firefox，我之所以采用 _"Explicit Allocations"_ 的值是因为它是内存使用方面"最值得关注的一个数值"。
 
-不详细说明的情况下本次测试配置为 i5 四核 CPU 外加 8 GB 物理内存。
+没有详细的细节说明，本次测试的硬件配置为 i5 四核 CPU 加 8 GB 物理内存。
 
-如果你有兴趣重复我的测试，不妨确认一下我测试结果的正确性。
+如果任何人有兴趣重复我的测试，那很好，能确认一下我测试结果的正确性。
 
 #### 原始数据
 
