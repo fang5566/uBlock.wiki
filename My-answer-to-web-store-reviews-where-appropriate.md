@@ -2,6 +2,49 @@ I can't answer to the review in web stores. It's unfortunate as sometimes I coul
 
 ***
 
+#### Kougeru ([AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock/reviews/696982/), 8 April 2015)
+
+> Personal tests show ublock using 1.7 MBs after over 24 hours of my browser running. Adblock Plus was using 15 MBs. That may seem like a big difference, however it is not
+
+This user's findings are flawed, for many reasons.
+
+First, there is no way uBlock consumes only 1.7 MB. I suspect this user used [_about:addons-memory_](https://addons.mozilla.org/en-us/firefox/addon/about-addons-memory/) extension to draw his conclusion.
+
+Problem with _about:addons-memory_ is that it doesn't show all the memory used by an extension. uBlock has two counterparts listed in the `about:memory` results. The smallest figure is listed under 
+`add-ons`. The bigger figure is listed under `window-objects > resource://gre-resources/hiddenWindow.html, id=1)`.
+
+Still, taking this into account, uBlock has a smaller memory footprint than ABP, even when using many more filter lists (something else to take into account).
+
+But the biggest problem with this user's conclusion is that he doesn't take into account the [contributed memory footprint to web pages](https://github.com/gorhill/uBlock/wiki/Firefox-version:-benchmarking-memory-footprint). That memory is not counted as being used by an extension, but rather as being used by web pages thenmselves.
+
+This contributed memory is where ABP [suffers the most](https://bugzilla.mozilla.org/show_bug.cgi?id=988266#c6). ABP will inject 14,000+ CSS rules into every page **and** into every `iframe` on a page. The count can easily reach  21,000+ CSS rules if using more than just EasyList (i.e. Fanboy's Social).
+
+On the other hand, uBlock will typically inject from none to a handful of CSS rules.
+
+***
+
+#### Earl Baugh (Chrome store, 25 February 2015)
+
+> Prevents web sites from working properly, i.e. Capitol One 360, you can't login with this enabled. [...] If I turn off ALL the filters I can get some things to work. **But adding in ANY filters kills things like logging into Capitol One.**
+
+Bolded statement is completely false.
+
+EasyPrivacy is the filter list which prevents logging in on Capital One 360. The normal course of action is to report the problem to [EasyPrivacy maintainers](https://forums.lanik.us/viewforum.php?f=64), and/or to disable that filter list. Once it is disabled, you can log in on Capitol One 360.
+
+Adblock Plus + EasyPrivacy also breaks logging into Capital One 360.
+
+I reported the problem with EasyPrivacy to the maintainers: <https://forums.lanik.us/viewtopic.php?f=64&t=21247>, so you will benefit the fix with Adblock Plus as well should you enable EasyPrivacy in it.
+
+***
+
+#### kreemoweet ([mozillazine.org](http://forums.mozillazine.org/viewtopic.php?p=14029145#p14029145), 17 February 2015)
+
+> [...] the µBlock developer has been caught making false statements about his app and other adblockers
+
+Vague claim, no specifics. No answer so far when asked to substantiate claim.
+
+***
+
 #### Connor W. (Chrome store, 27 January 2015)
 
 > It is very lighweight, but it blocked a ton of stuff that wasn't ads. For example, on Google Translate, it blocked all the alternate translations and said it was blocking 225 ads! [2-star rating]
