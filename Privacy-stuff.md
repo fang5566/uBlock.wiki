@@ -15,21 +15,21 @@
 
 ##### 命令行开关
 
-These command line switches might be of interest to privacy-minded users:
+在意意思的用户可能会对下列命令行开关感兴趣：
 
 - `--disable-component-extensions-with-background-pages`
-    - _"Disable default component extensions with background pages"_ ([ref](http://peter.sh/experiments/chromium-command-line-switches/#disable-component-extensions-with-background-pages))
-    - This seems to prevent Hangout Services to be launched by the browser as a background process. Even in Chromium there is [such a process](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/hangout_services/background.html) launched even if you do not use Google's _Hangout_.
-    - With other Chromium-based browsers, maybe more stuff would be disabled, you decide whether this is good or bad.
+    - _"禁用后台页面所使用的默认组件扩展 "_（[参考文章](http://peter.sh/experiments/chromium-command-line-switches/#disable-component-extensions-with-background-pages)）
+    - 似乎会阻止浏览器以后台进程形式启动 Hangout 服务。原本就算你不使用 Google Hangout，Chromium 也会启动[该进程](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/hangout_services/background.html)。
+    - 对于其他基于 Chromium 的浏览器，有可能有更多功能会被禁用，你得自己判断这么做是好是坏。
 - `--disable-background-networking`
-    - _"Disable several subsystems which run network requests in the background"_ ([ref](http://peter.sh/experiments/chromium-command-line-switches/#disable-background-networking))
-- [add more switch of interests whenever new ones are found]
+    - _"禁用数个后台运行网络请求的子系统 "_（[参考文章](http://peter.sh/experiments/chromium-command-line-switches/#disable-background-networking)）
+- [我会在发现有意思的新开关时添加到这里]
 
-Another powerful command line switch is:
+另一个功能强大的命令行参数是：
 
 - `--host-rules="MAP *.google-analytics.com 0.0.0.0","MAP *.googleadservices.com 0.0.0.0","MAP *.doubleclick.net 0.0.0.0","MAP *.googletagservices.com 0.0.0.0"`
-    - This switch maps those hostnames (or any other ones) to the IP address 0.0.0.0 ([ref](http://peter.sh/experiments/chromium-command-line-switches/#host-rules)) and hence blocks them effectively (even on the Chrome webstore where extensions like µBlock are disabled). 
-    - _However, note that blocking those hostnames with that switch might break some websites. That's why blocking them with HTTP Switchboard is preferable since you can whitelist them as exceptions for those websites which won't work without them. Alternatively, you could use the `important` filter option mentioned below._
+    - 此开关会将那些主机名（或其他任何主机名）定向到 0.0.0.0 这个 IP 地址（[参考文章](http://peter.sh/experiments/chromium-command-line-switches/#host-rules)），达到高效屏蔽的目的（甚至可以用在 uBlock 这类扩展被禁用的 Chrome 商店里）。
+    - _但请注意用此开关屏蔽主机名可能会破坏部分网站的功能，所以最好是使用 HTTP Switchboard，因为你可以将这些出现无法使用问题的网站加为白名单。或者，你也可以使用下面提到的 `important` 规则选项_。
 
 ##### 有关 EasyPrivacy
 
