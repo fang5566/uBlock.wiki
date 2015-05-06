@@ -33,21 +33,21 @@
 
 ##### 有关 EasyPrivacy
 
-In case you were not aware, using _EasyPrivacy_ doesn't protect completely against Google Analytics. So if you were using Adblock Plus with _EasyPrivacy_ (as [recommended by the EFF](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)), you might have thought you were protected against Google Analytics. This is not necessarily the case.
+除非你不在乎，否则使用 _EasyPrivacy_ 并不能保护你隐私免受 Google Analytics 侵犯。如果你一直都在用 Adblock Plus 并开启 _EasyPrivacy_ （[EFF 也建议这么做](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)），也许你会觉得你已经远离 Google Analytics，其实不然。
 
-If you are using µBlock, it protects you *more* against Google Analytics out of the box -- via _"Peter Lowe's Ad server"_ list. Yet, given that an exception filter may exist somewhere in one of the many lists, blocking Google Analytics (or similarly ubiquitous hostnames) is not possible with preset filter lists.
+如果你使用 uBlock，它一开始就会帮助你*更加*远离 Google Analytics -- 通过 _"Peter Lowe's Ad server"_ 列表。但如果在众多过滤规则列表里包含相应的例外规则，那 uBlock 预置的列表也无法屏蔽 Google Analytics（或此类到处存在的主机名）。
 
 ##### 覆盖例外规则
 
-However, in [µBlock 0.5.5.0](https://github.com/gorhill/uBlock/releases/tag/0.5.5.0) a new filter option `important` was introduced with the consequence that corresponding exception rules are ignored. Example: Adding
+对此，[uBlock 0.5.5.0](https://github.com/gorhill/uBlock/releases/tag/0.5.5.0) 引入了一个新的过滤规则选项：`important`，使它可以忽略相应的例外规则。例如，在_"自定义规则 "_ 版块添加
 
     ||google-analytics.com^$important
 
-to _"Your filters"_ blocks Google Analytics regardless of existing exception rules. You can restrict this rule to specific domains like
+这条规则就可以彻底屏蔽 Google Analytics，不管相应的例外规则是否存在。你可以将这条规则限制在特定的域名，比如
 
     ||google-analytics.com^$important,domain=example1.com|example2.com
 
-Or to all third-parties:
+或限制在所有第三方域名
 
     ||facebook.com^$important,third-party
     ||linkedin.com^$important,third-party
