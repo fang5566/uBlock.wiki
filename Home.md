@@ -11,7 +11,7 @@
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
 - 从 [Chrome 网上应用店](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
-- [Privacy stuff](https://github.com/gorhill/uBlock/wiki/Privacy-stuff)
+- [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E9%9A%90%E7%A7%81%E7%9A%84%E6%96%B9%E6%96%B9%E9%9D%A2%E9%9D%A2)
 - [扩充的过滤规则语法](https://github.com/fang5566/uBlock/wiki/%E6%89%A9%E5%85%85%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E8%AF%AD%E6%B3%95)
 - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4)
 - [实验阶段特性](https://github.com/fang5566/uBlock/wiki/%E5%AE%9E%E9%AA%8C%E9%98%B6%E6%AE%B5%E7%89%B9%E6%80%A7)
