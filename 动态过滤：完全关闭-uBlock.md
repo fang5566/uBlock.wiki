@@ -8,6 +8,6 @@
 
 但不管怎样，我还是增加了完全"禁用" uBlock 的功能，只不过它是通过创建一条针对所有网络请求的全局 `allow` 规则来实现的：
 
-![全局允许所有请求](https://cloud.githubusercontent.com/assets/585534/6097114/04368716-af7e-11e4-8ca8-49ffdaa49fa6.png)
+![全局允许所有请求](https://cloud.githubusercontent.com/assets/6733770/7446377/d03b1ab4-f1ac-11e4-9a86-455a34bfca95.png)
 
 虽然它更像是_"允许所有域名下的所有请求 "_，但作用和_"全局关闭 uBlock"_ 是完全一样的。你可以点击橡皮擦按钮回退此操作。
