@@ -8,7 +8,7 @@
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E6%A6%82%E8%A7%88)
 - [关于扩展需要获得的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%BE%97%E7%9A%84%E6%9D%83%E9%99%90)
 - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](https://github.com/fang5566/uBlock/wiki/从内存占用角度阐述-uBlock-安装以后内部发生了什么)
-- [About that CSS selector with "www.faceporn.net" in it...](https://github.com/gorhill/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
+- [关于包含 "www.faceporn.net" 的 CSS 选择符...](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E5%8C%85%E5%90%AB-%22www.faceporn.net%22-%E7%9A%84-CSS-%E9%80%89%E6%8B%A9%E7%AC%A6...)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
 - 从 [Chrome 网上应用店](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
