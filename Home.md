@@ -1,4 +1,4 @@
-- [更新日志](https://github.com/gorhill/uBlock/releases) （[旧版本的](https://github.com/fang5566/uBlock/wiki/Change-log)）
+- [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/fang5566/uBlock/wiki/Change-log)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - [网络请求记录台](https://github.com/fang5566/uBlock/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E8%AE%B0%E5%BD%95%E5%8F%B0)
