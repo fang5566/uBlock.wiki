@@ -1,1 +1,1 @@
-关于在部分网页插入包含 `[href^="http://www.faceporn.net/free?"]` 的 CSS 选择符，参见：Github non-issue #161, [_"Style injection?"_](https://github.com/gorhill/uBlock/issues/161).
+关于在部分网页插入包含 `[href^="http://www.faceporn.net/free?"]` 的 CSS 选择符，参见：Github non-issue #161, [_"Style injection?"_](https://github.com/gorhill/uBlock/issues/161)。
