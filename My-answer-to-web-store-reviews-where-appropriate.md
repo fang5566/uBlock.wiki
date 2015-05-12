@@ -6,24 +6,24 @@ I can't answer to the review in web stores. It's unfortunate as sometimes I coul
 
 > 个人测试显示浏览器运行超过 24 小时后 ublock 占用 1.7 MB 内存，而 Adblock Plus 占用 15MB。看起来差别很大，其实差不多。
 
-This user's findings are flawed, for many reasons.
+这位用户的发现存在缺陷，原因有很多。
 
-First, there is no way uBlock consumes only 1.7 MB. I suspect this user used [_about:addons-memory_](https://addons.mozilla.org/en-us/firefox/addon/about-addons-memory/) extension to draw his conclusion.
+首先，uBlock 不可能只占用 1.7 MB 内存，我猜这位用户是用 [_about:addons-memory_](https://addons.mozilla.org/en-us/firefox/addon/about-addons-memory/) 扩展得出结论的。
 
-Problem with _about:addons-memory_ is that it doesn't show all the memory used by an extension. uBlock has two counterparts listed in the `about:memory` results. The smallest figure is listed under 
-`add-ons`. The bigger figure is listed under `window-objects > resource://gre-resources/hiddenWindow.html, id=1)`.
+问题是 _about:addons-memory_ 无法显示一个扩展所用到的全部内存。uBlock 在 `about:memory` 结果列表里对应两部分，数值小的那部分列在 
+`add-ons` 底下，而数值大的则列在 `window-objects > resource://gre-resources/hiddenWindow.html, id=1)` 底下。
 
-Still, taking this into account, uBlock has a smaller memory footprint than ABP, even when using many more filter lists (something else to take into account).
+就算把这点也考虑进去，uBlock 的内存占用也比 ABP 小，哪怕开启更多过滤规则列表（这点也可以考虑进去）。
 
-But the biggest problem with this user's conclusion is that he doesn't take into account the [contributed memory footprint to web pages](https://github.com/gorhill/uBlock/wiki/Firefox-version:-benchmarking-memory-footprint). That memory is not counted as being used by an extension, but rather as being used by web pages thenmselves.
+这位用户结论的最大问题是他没有考虑到[网页打开以后增加的内存占用](https://github.com/gorhill/uBlock/wiki/Firefox-version:-benchmarking-memory-footprint)，这部分内存占用并不会被扩展计算在内，而是算成是网页自身的内存占用。
 
-This contributed memory is where ABP [suffers the most](https://bugzilla.mozilla.org/show_bug.cgi?id=988266#c6). ABP will inject 14,000+ CSS rules into every page **and** into every `iframe` on a page. The count can easily reach  21,000+ CSS rules if using more than just EasyList (i.e. Fanboy's Social).
+这部分额外内存占用正是 ABP [最悲剧的地方](https://bugzilla.mozilla.org/show_bug.cgi?id=988266#c6)。ABP 会把超过 14,000 条 CSS 规则插入每个页面**以及**页面每个 `iframe` 框架，在不只开启 EasyList（比如还开启了 Fanboy's Social）的情况下，插入的 CSS 规则可轻易超过 21,000 条。
 
-On the other hand, uBlock will typically inject from none to a handful of CSS rules.
+相对地，uBlock 通常不插入或只插入少量 CSS 规则。
 
 ***
 
-#### Earl Baugh (Chrome store, 25 February 2015)
+#### Earl Baugh（Chrome store，2015 年 2月 25 日）
 
 > Prevents web sites from working properly, i.e. Capitol One 360, you can't login with this enabled. [...] If I turn off ALL the filters I can get some things to work. **But adding in ANY filters kills things like logging into Capitol One.**
 
