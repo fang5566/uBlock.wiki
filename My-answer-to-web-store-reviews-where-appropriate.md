@@ -2,9 +2,9 @@ I can't answer to the review in web stores. It's unfortunate as sometimes I coul
 
 ***
 
-#### Kougeru ([AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock/reviews/696982/), 8 April 2015)
+#### Kougeru（[AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock/reviews/696982/)，2015 年 4 月 8 日）
 
-> Personal tests show ublock using 1.7 MBs after over 24 hours of my browser running. Adblock Plus was using 15 MBs. That may seem like a big difference, however it is not
+> 个人测试显示浏览器运行超过 24 小时后 ublock 占用 1.7 MB 内存，而 Adblock Plus 占用 15MB。看起来差别很大，其实差不多。
 
 This user's findings are flawed, for many reasons.
 
