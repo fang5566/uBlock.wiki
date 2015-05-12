@@ -15,45 +15,45 @@ I can't answer to the review in web stores. It's unfortunate as sometimes I coul
 
 就算把这点也考虑进去，uBlock 的内存占用也比 ABP 小，哪怕开启更多过滤规则列表（这点也可以考虑进去）。
 
-这位用户结论的最大问题是他没有考虑到[网页打开以后增加的内存占用](https://github.com/gorhill/uBlock/wiki/Firefox-version:-benchmarking-memory-footprint)，这部分内存占用并不会被扩展计算在内，而是算成是网页自身的内存占用。
+这位用户结论的最大问题是他没有考虑到[网页打开以后增加的内存占用](https://github.com/gorhill/uBlock/wiki/Firefox-version:-benchmarking-memory-footprint)，这部分内存占用并不会被扩展计算在内，而是算成网页自身的内存占用。
 
-这部分额外内存占用正是 ABP [最悲剧的地方](https://bugzilla.mozilla.org/show_bug.cgi?id=988266#c6)。ABP 会把超过 14,000 条 CSS 规则插入每个页面**以及**页面每个 `iframe` 框架，在不只开启 EasyList（比如还开启了 Fanboy's Social）的情况下，插入的 CSS 规则可轻易超过 21,000 条。
+这部分额外内存占用正是 ABP [最悲剧的地方](https://bugzilla.mozilla.org/show_bug.cgi?id=988266#c6)。ABP 会在每个页面**以及**页面每个 `iframe` 框架里插入超过 14,000 条 CSS 规则，在不只开启 EasyList（比如还开启了 Fanboy's Social）的情况下，插入的 CSS 规则可轻易超过 21,000 条。
 
 相对地，uBlock 通常不插入或只插入少量 CSS 规则。
 
 ***
 
-#### Earl Baugh（Chrome store，2015 年 2月 25 日）
+#### Earl Baugh（Chrome store，2015 年 2 月 25 日）
 
-> Prevents web sites from working properly, i.e. Capitol One 360, you can't login with this enabled. [...] If I turn off ALL the filters I can get some things to work. **But adding in ANY filters kills things like logging into Capitol One.**
+> 它让网站无法正常工作，比如启用后无法登录 Capitol One 360。[...] 关了所有过滤规则以后就可以用了。**一旦添加任意规则，Capitol One 就登录不了了。**
 
-Bolded statement is completely false.
+加粗的这部分说法完全是错的。
 
-EasyPrivacy is the filter list which prevents logging in on Capital One 360. The normal course of action is to report the problem to [EasyPrivacy maintainers](https://forums.lanik.us/viewforum.php?f=64), and/or to disable that filter list. Once it is disabled, you can log in on Capitol One 360.
+EasyPrivacy 列表才是无法登录 Capital One 360 的原因。正常来说你应该将问题汇报给 [EasyPrivacy 的维护人员](https://forums.lanik.us/viewforum.php?f=64)，同时（或者）关闭该列表。关闭以后你就可以登录 Capitol One 360 了。
 
-Adblock Plus + EasyPrivacy also breaks logging into Capital One 360.
+用了 Adblock Plus + EasyPrivacy 一样也登录不了 Capital One 360。
 
-I reported the problem with EasyPrivacy to the maintainers: <https://forums.lanik.us/viewtopic.php?f=64&t=21247>, so you will benefit the fix with Adblock Plus as well should you enable EasyPrivacy in it.
-
-***
-
-#### kreemoweet ([mozillazine.org](http://forums.mozillazine.org/viewtopic.php?p=14029145#p14029145), 17 February 2015)
-
-> [...] the µBlock developer has been caught making false statements about his app and other adblockers
-
-Vague claim, no specifics. No answer so far when asked to substantiate claim.
+我把问题汇报给了 EasyPrivacy 的维护人员：<https://forums.lanik.us/viewtopic.php?f=64&t=21247>，今后你再使用 Adblock Plus 并开启 EasyPrivacy 就可以体会到修复以后的效果了。
 
 ***
 
-#### Connor W. (Chrome store, 27 January 2015)
+#### kreemoweet（[mozillazine.org](http://forums.mozillazine.org/viewtopic.php?p=14029145#p14029145)，2013 年 2 月 17 日）
 
-> It is very lighweight, but it blocked a ton of stuff that wasn't ads. For example, on Google Translate, it blocked all the alternate translations and said it was blocking 225 ads! [2-star rating]
+> [...] μBlock 的开发者被人发现对他的应用和其他过滤工具做了虚假描述。
 
-I just tested Google Translate with µBlock + default filter lists, and I could select alternate translations without any problem.
+说的很模糊，没有提供任何细节。要他出示证明也一直没回应。
 
-Trying to reproduce the reported issue, I selected _"Fanboy’s Annoyance List‎"_ and _"Fanboy’s Enhanced Tracking List‎"_: **still no issue**.
+***
 
-Regarding the high count ("225 ads!"): again, µBlock is not an **"ad blocker**, it's a **blocker**, so it will also block according to the filters in _EasyPrivacy_, and in the current case a lot of network requests to `translate.google.*` are blocked because of the filter `||google.*/gen204?` in _EasyPrivacy_.
+#### Connor W.（Chrome store，2015 年 1 月 27 日）
+
+> 很轻量，但屏蔽了一大堆不是广告的内容，比如说屏蔽了 Google Translate 里替代的翻译，却说自己屏蔽了 225 条广告！[2 星评价]
+
+我在 Google Translate 里测试了使用 µBlock 并开启默认过滤规则列表时的情况，可以选择替代的翻译，没任何问题。
+
+为了重现他反映的问题，我试着开启 _"Fanboy’s Annoyance List‎"_ 以及 _"Fanboy’s Enhanced Tracking List‎"_：**还是没发现问题**。
+
+关于数字显示高达 "225 条广告"，我在重申一次，uBlock 不是**广告过滤工具**，而是**过滤工具**，它也会根据 _EasyPrivacy_ 里的过滤规则进行屏蔽，对应这里就是有很多连到 `translate.google.*` 的网络请求被 _EasyPrivacy_ 里的 `||google.*/gen204?` 这条规则给屏蔽了。
 
 ***
 
