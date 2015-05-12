@@ -41,7 +41,7 @@ EasyPrivacy 列表才是无法登录 Capital One 360 的原因。正常来说你
 
 > [...] μBlock 的开发者被人发现对他的应用和其他过滤工具做了虚假描述。
 
-说的很模糊，没有提供任何细节。要他出示证明也一直没回应。
+说得很模糊，没有提供任何细节。要他出示证明也一直没回应。
 
 ***
 
@@ -53,27 +53,27 @@ EasyPrivacy 列表才是无法登录 Capital One 360 的原因。正常来说你
 
 为了重现他反映的问题，我试着开启 _"Fanboy’s Annoyance List‎"_ 以及 _"Fanboy’s Enhanced Tracking List‎"_：**还是没发现问题**。
 
-关于数字显示高达 "225 条广告"，我在重申一次，uBlock 不是**广告过滤工具**，而是**过滤工具**，它也会根据 _EasyPrivacy_ 里的过滤规则进行屏蔽，对应这里就是有很多连到 `translate.google.*` 的网络请求被 _EasyPrivacy_ 里的 `||google.*/gen204?` 这条规则给屏蔽了。
+关于数字显示高达 "225 条广告"，我再重申一次，uBlock 不是**广告过滤工具**，而是**过滤工具**，它也会根据 _EasyPrivacy_ 里的过滤规则进行屏蔽，对应这里就是有很多连到 `translate.google.*` 的网络请求被 _EasyPrivacy_ 里的 `||google.*/gen204?` 这条规则给屏蔽了。
 
 ***
 
-#### [David H. Mason](https://plus.google.com/118169340317846488874/posts) (Chrome store, 10 January 2015)
+#### [David H. Mason](https://plus.google.com/118169340317846488874/posts)（Chrome store，2015 年 1 月 10 日）
 
-> The author says it should operate identically to adblock. However, there are many, many sites which do not work with µBlock that work fine with adblock. For an example (among many),try the map view at https://nomadlist.io/. For me at leas,t it does not work with µBlock, but it's fine without or with adblock. [1-star rating]
+> 作者说它用起来的效果和 adblock 是一样的，但实际上有很多 adblock 可以正常使用的网站 µBlock 打开后却用不了。例如（众多网站里的一个）：试试打开 https://nomadlist.io/ 的 map 视图，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。 [1 星评价]
 
-The map view also breaks without any blocker, or with Adblock Plus, and I get it working with µBlock. It looks like it's random, but whatever it is, it's not because of any blocker, since it happened also without any blocker.
+map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无法使用，我开启 μBlock 以后反而可以正常使用。貌似是随机出现的，但不管怎样，肯定不是过滤工具引起的，因为没装过滤工具的情况下问题也会出现。
 
-No thanks for quickly jumping to baseless conclusions.
+这位用户不值得我感谢，因为他轻易就下了一个毫无根据的结论。
 
-**Update:** Reviewer modified his review on January 11 2015:
+**更新：** 这位用户在 2015 年 1 月 11 日修改了他的回复：
 
-> [...] For an example (among many),try http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html. For me at least, it does not work with µBlock, but it's fine without or with adblock.
+> [...] 例如（众多网站里的一个）：试试打开 http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。
 
-That site is completely broken, and µBlock has nothing to do with this:
+这个网站完全无法打开， µBlock 也无能为力：
 
-![figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/chrome-store-david-h-mason.png)
+![图 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/chrome-store-david-h-mason.png)
 
-That's the same URL, but using Adblock Plus. I get the same result without any blocker. Same result on Firefox. Etc.
+上图是我使用 Adblock Plus 打开同一个 URL 后看到的结果，不装任何过滤工具的时候也一样。换上 Firefox 等其他浏览器看到的结果也是一样的。
 
 ***
 
