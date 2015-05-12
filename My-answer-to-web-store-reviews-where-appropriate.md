@@ -69,7 +69,7 @@ map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无�
 
 > [...] 例如（众多网站里的一个）：试试打开 http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。
 
-这个网站完全无法打开， µBlock 也无能为力：
+这个网站完全无法打开， uBlock 也无能为力：
 
 ![图 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/chrome-store-david-h-mason.png)
 
@@ -77,7 +77,7 @@ map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无�
 
 ***
 
-#### Michael Chadwick (Chrome store, 31 December 2014)
+#### Michael Chadwick（Chrome store，2014 年 12 月 31 日）
 
 > I had spend hours upon hours trying to get rid of several adware infections (Obrona, Offers4u, SASA). I tried malware/adware/spyware removers, antivirus scans, uninstall utilities, system resets. This is the only thing that got rid of them for me. A tip: go into the extension options and check off all the filters - there were still a few ad panels that appeared before I did that. [5-star rating]
 
