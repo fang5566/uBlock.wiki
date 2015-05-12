@@ -59,7 +59,7 @@ EasyPrivacy 列表才是无法登录 Capital One 360 的原因。正常来说你
 
 #### [David H. Mason](https://plus.google.com/118169340317846488874/posts)（Chrome store，2015 年 1 月 10 日）
 
-> 作者说它用起来的效果和 adblock 是一样的，但实际上有很多 adblock 可以正常使用的网站 µBlock 打开后却用不了。例如（众多网站里的一个）：试试打开 https://nomadlist.io/ 的 map 视图，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。 [1 星评价]
+> 作者说它用起来的效果和 adblock 是一样的，但实际上有很多 adblock 打开后可以正常使用的网站 µBlock 打开后却用不了。例如（众多网站里的一个）：试试打开 https://nomadlist.io/ 的 map 视图，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。 [1 星评价]
 
 map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无法使用，我开启 μBlock 以后反而可以正常使用。貌似是随机出现的，但不管怎样，肯定不是过滤工具引起的，因为没装过滤工具的情况下问题也会出现。
 
