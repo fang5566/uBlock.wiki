@@ -141,7 +141,7 @@ uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。回复时应该提
 #### Etienne Levesque Guitard（Chrome 商店，2014 年 10 月 20 日）
 
 > 它很快，但屏蔽过头了。不仅屏蔽广告，还屏蔽了其他东西，像是 Google Analytics，基于 Google 和 Facebook 的网站登录等等。
-> 我只想要一个广告过滤工具。[2 星评价]
+> 我只想要一个广告过滤工具而已。[2 星评价]
 
 在控制面板的_"第三方规则列表 "_ 那里取消勾选 _EasyList_ 以外的所有列表，这样它就是一个更简洁快速的广告过滤工具了。
 
@@ -149,29 +149,29 @@ uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。回复时应该提
 
 #### Bryan Smith（Chrome 商店，2014 年 10 月 15 日）
 
-> It filters out too much, so I am constantly having to whitelist things (like instapaper.com?). Great performance, but too twiddly for me. [2-star rating]
+> 它屏蔽得太多了，我只能不断添加到白名单（比如 instapaper.com?）。性能很优秀，但对我来说太繁琐了。[2 星评价]
 
-µBlock will block according to whatever filter lists are selected. If it blocks too much, remove the filter lists you do not want. If it doesn't block enough, add the filter lists you want. Most filter lists are maintained by 3rd parties, so if one filter list blocks something which you believe should not be blocked, bring the issue to the maintainer(s).
+uBlock 会根据所选择的过滤规则列表进行屏蔽，如果屏蔽得太多，你可以删除不想要的列表，如果屏蔽得不够，可以添加想要的列表。绝大多数列表都由第三方来维护，所以如果某个列表屏蔽了你认为不应屏蔽的内容，请将该问题反馈给维护者。
 
-I did try specifically [instapaper.com](https://instapaper.com), and it appears it was working just fine. Whatever _specific_ is not working should be brought as an issue.
+我专门试了一下 [instapaper.com](https://instapaper.com)，看起来可以正常使用，任何无法使用的_具体_ 内容你都应该把它当作问题反馈给维护者。
 
-I personally use [more than the default filter lists](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill), and I barely have to whitelist any site, so I am rather skeptical at the claims of _"constantly having to whitelist"_.
+我个人[不仅仅使用默认的规则列表](https://github.com/fang5566/uBlock/wiki/gorhill-%E7%94%A8%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)，但很少遇到要添加白名单的情况，所以我对_"只能不断添加到白名单"_ 的说法表示怀疑。
 
 ***
 
-#### Павел Базута (Chrome store, 2 October 2014)
+#### Павел Базута（Chrome 商店，2014 年 10 月 2 日）
 
 > Программа врет ! Даже проверил! Она всегда будет показывать на 2-3 единицы больше заблокированных реклам чем к примеру Adblock Потому что в ней специально так сделано , мол смотрите она лучше проверьте даже сами! в главном меню гугл хрома! Продолжаю дальше пользоваться Adblock - он не заменим!!!!
 
-I have no idea what the topic is (the translation by Google Translate is of no help), but the first sentence, _"Программа врет !"_, translates into _"The program is lying!"_ (as per Google Translate).
+我不知道这段话说的是什么意思（Google 翻译也无济于事），但第一句话 _"Программа врет !"_ 翻译过来是 _"这个程序在撒谎"_（根据 Google 翻译的结果）。
 
-My answer: No, I am not lying. If I could understand the issue, I am sure I could provide a better answer to counter the unsubstantiated accusation.
+我的回答是：不，我没有撒谎。如果我能理解他说的问题，相信我可以更好地进行回答来反驳这个毫无根据的指责。
 
-[Translation from Russian by a contributor (thanks):]
+[来自一位懂俄语的贡献者的翻译（谢谢）：]
 
-> "The program is lying! I even checked it. It will always show 2-3 extra blocked ads compared to Adblock because it is how it's built, as if saying 'look, it is better, see for yourself!' In the main menu of Google Chrome! I will continue to use Adblock - it cannot be replaced!!!!"
+> "这个程序在撒谎！我检查过了，比起 Adblock 它总是会显示多屏蔽了 2-3 个广告，因为它自带的就这样，这就好像在 Google Chrome 的主菜单说'看，它更棒，你自己看！'。我会继续使用 Adblock，它无可替代！"
 
-With the same filter lists, µBlock and ABP will block the same amount of network requests. However µBlock comes with more filter lists selected out of the box, so as a result it will block more than ABP with default settings. µBlock has definitely more useful blocking potential than ABP: µBlock support hosts files, dynamic filtering, and also local mirroring helps prevent remote connections to various CDNs.
+在使用相同规则列表的情况下，uBlock 和 ABP 屏蔽的网络请求数量是相同的。但 uBlock 一开始就开启更多规则列表，所以它比 ABP 默认屏蔽得更多。在屏蔽能力方面 uBlock 绝对比 ABP 更有潜力：uBlock 支持 hosts 文件、动态过滤，而且还有本地镜像特性可以防止远程连接到各类 CDN。
 
 ***
 
