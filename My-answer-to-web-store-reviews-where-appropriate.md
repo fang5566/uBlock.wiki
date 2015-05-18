@@ -103,7 +103,7 @@ uBlock 是根据所选择的过滤规则列表用于屏蔽出站网络请求和�
 
 #### [Philip Jordan](https://plus.google.com/110005867636099468435) （Chrome 商店，2014 年 12 月 9 日）
 
-> 这个扩展误杀得太厉害了，看起来弊大于利。它大大超过了它的职责范围，对我的浏览体验来说弊大于利，所以我只得把它删了。要么用回 ABP 要么两个都删了。[2 星评价]
+> 这个扩展误杀得太厉害了，看起来弊大于利。它大大超出了它的职责范围，对我的浏览体验来说弊大于利，所以我只得把它删了。要么用回 ABP 要么两个都删了。[2 星评价]
 
 uBlock 会解析和套用与 Adblock Plus 一样的过滤规则语法，所以你只要取消勾选不想要的规则列表就可以了。你可以只保留 _EasyList_（Adblock Plus 默认开启的列表），这样 uBlock 更节省 CPU 和内存资源。
 
@@ -137,16 +137,16 @@ uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。回复时应该提
 
 ***
 
-#### Etienne Levesque Guitard (Chrome store, 20 October 2014)
+#### Etienne Levesque Guitard（Chrome 商店，2014 年 10 月 20 日）
 
-> Fast but overly zealous blocker. Blocks much more than ads, like Google Analytics, Google and Facebook-based single sign-ons, etc.
-> I just want an ad blocker. [2-star rating]
+> 它很快，但屏蔽过头了。不仅屏蔽广告，还屏蔽了其他东西，像是 Google Analytics，基于 Google 和 Facebook 的网站登录等等。
+> 我只想要一个广告过滤工具。[2 星评价]
 
-Then just un-select all lists except _EasyList_ from the _"3rd-party filters"_ in the dashboard. This way you will end up with an ad blocker which is even leaner and faster.
+在控制面板的_"第三方规则列表 "_ 那里取消勾选 _EasyList_ 以外的所有列表，这样它就是一个更简洁快速的广告过滤工具了。
 
 ***
 
-#### Bryan Smith (Chrome store, 15 October 2014)
+#### Bryan Smith（Chrome 商店，2014 年 10 月 15 日）
 
 > It filters out too much, so I am constantly having to whitelist things (like instapaper.com?). Great performance, but too twiddly for me. [2-star rating]
 
