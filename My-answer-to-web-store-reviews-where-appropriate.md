@@ -23,7 +23,7 @@ I can't answer to the review in web stores. It's unfortunate as sometimes I coul
 
 ***
 
-#### Earl Baugh（Chrome store，2015 年 2 月 25 日）
+#### Earl Baugh（Chrome 商店，2015 年 2 月 25 日）
 
 > 它让网站无法正常工作，比如启用后无法登录 Capitol One 360。[...] 关了所有过滤规则以后就可以用了。**一旦添加任意规则，Capitol One 就登录不了了。**
 
@@ -45,7 +45,7 @@ EasyPrivacy 列表才是无法登录 Capital One 360 的原因。正常来说你
 
 ***
 
-#### Connor W.（Chrome store，2015 年 1 月 27 日）
+#### Connor W.（Chrome 商店，2015 年 1 月 27 日）
 
 > 很轻量，但屏蔽了一大堆不是广告的内容，比如说屏蔽了 Google Translate 里替代的翻译，却说自己屏蔽了 225 条广告！[2 星评价]
 
@@ -77,63 +77,63 @@ map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无�
 
 ***
 
-#### Michael Chadwick（Chrome store，2014 年 12 月 31 日）
+#### Michael Chadwick（Chrome 商店，2014 年 12 月 31 日）
 
-> I had spend hours upon hours trying to get rid of several adware infections (Obrona, Offers4u, SASA). I tried malware/adware/spyware removers, antivirus scans, uninstall utilities, system resets. This is the only thing that got rid of them for me. A tip: go into the extension options and check off all the filters - there were still a few ad panels that appeared before I did that. [5-star rating]
+> 我花了几个小时试着清除广告软件对我的影响（Obrona、Offers4u、SASA），包括使用恶意软件/广告软件/间谍软件移除程序、病毒扫描程序、卸载工具以及重置系统，但只有这个扩展能够清除广告软件。提示：打开扩展的选项并勾上所有过滤规则，这样之前还残留的少量广告就都消失不见了。[5 星评价]
 
-µBlock's purpose is **not** to remove existing malware/adware/spyware: It can not do this.
+uBlock 的目的**不是**为了移除已有的恶意软件、广告软件和间谍软件，它做不到。
 
-µBlock's purpose is to block outgoing network requests, and collapse [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) elements according to the selected filter lists.
+uBlock 是根据所选择的过滤规则列表用于屏蔽出站网络请求和折叠 [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) 元素。
 
-It appears you are merely curing the symptoms, not the disease. I wouldn't want users to get false expectations concerning µBlock.
-
-***
-
-#### [Brian Flores](https://plus.google.com/+BrianFloresGoesTo11) (Chrome store, 15 December 2014)
-
-> Not as lightweight as claimed. Absolutely jams on certain sites, the block counter spiralling and the browser window virtually locked up. Needlessly blocks icons. [2-star rating]
-
-Yes it is as lightweight as claimed. I run detailed benchmarks. You counter with no data + methodology.
-
-Making such claim as "absolutely jams on certain sites" without caring one bit about substantiating this claim by providing a specific URL with which the issue you report could be investigated is highly dubious.
-
-Given the hundreds of hour of work put into this [libre software](http://en.wikipedia.org/wiki/Free_software) by me and contributors, certainly you could have taken the _few seconds_ necessary to post an actual test case (i.e. a URL) to substantiate your issue, which appears rather specific to you (nothing like this was ever reported before).
-
-And regarding "needlessly blocks icons": µBlock blocks according to the selected third-party filter lists. If you think it blocks too much, disable whatever filter lists you want.
-
-#### [Philip Jordan](https://plus.google.com/110005867636099468435) (Chrome store, 9 December 2014)
-
-> This extension is overkill, it seems to do more harm than good. It is over zealous for what is should do. Had to remove it as it was causing more harm than good to my surfing experience. Going back to ABP or just may remove them all together. [2-star rating]
-
-µBlock parses and enforces the same filter syntax as Adblock Plus. So just un-select whatever filter lists which you think is not needed. You can keep only _EasyList_ if you wish (i.e. Adblock Plus' default), this way µBlock will use even less CPU and memory resource.
-
-Some users prefer blocking more than µBlock's default selection of filter lists, some users prefer blocking less than µBlock's default selection of filter lists. _The only thing left to do for these users is to select/un-select whatever filter lists they want._
+似乎你只是治标，但没治本，我可不希望用户对 uBlock 抱有错误的期待。
 
 ***
 
-#### Robert Utner (Chrome store, 4 December 2014)
+#### [Brian Flores](https://plus.google.com/+BrianFloresGoesTo11)（Chrome 商店，2014 年 12 月 15 日）
 
-> Seiten laden schneller als mit ABP, aber unzuverlässiger und Chrome frisst mehr CPU im leerlauf. [2-star rating]
+> 它不如声称的那么轻量，绝对有在某些站点造成网页阻塞。屏蔽数量直线上升，使得浏览器窗口几乎被锁住。根本没必要屏蔽图标。[2 星评价]
 
-Google Translate:
+它确实如声称的那么轻量，我有做过详细的基准测试。至于屏蔽数量，你没提供数据和重现的方法。
 
-> Pages load faster than with ABP, but unreliable and Chrome eats more CPU idle in.
+你声称"绝对有在某些站点造成网页阻塞"，但又不提供你所描述问题的 URL 来支持你的说法，只能说你的说法太含糊不清了。
 
-"Unreliable" in what sense? No details. µBlock enforces the filters used by ABP.
+既然有我和其他贡献者花费大量时间来开发这款[自由软件](http://en.wikipedia.org/wiki/Free_software)，你完全可以花上_几秒钟_ 提出实际的例子（比如一个 URL）来支撑你所说的问题，而且似乎这个问题只有你遇到（之前没人提到类似问题）。
 
-µBlock doesn't consume more CPU cycle than ABP on idle. The reviewer should post **real** benchmark data along with methodology, as rigorous as the ones I have been constantly running to develop µBlock. The reviewer's unsubstantiated comment goes counter to the benchmark I've been running.
+至于"根本没必要屏蔽图标"，uBlock 是根据所选择的第三方过滤列表进行屏蔽的， 如果你认为屏蔽得太多，那就禁用你开启的过滤规则列表吧。
+
+#### [Philip Jordan](https://plus.google.com/110005867636099468435) （Chrome 商店，2014 年 12 月 9 日）
+
+> 这个扩展误杀得太厉害了，看起来弊大于利。它大大超过了它的职责范围，对我的浏览体验来说弊大于利，所以我只得把它删了。要么用回 ABP 要么两个都删了。[2 星评价]
+
+uBlock 会解析和套用与 Adblock Plus 一样的过滤规则语法，所以你只要取消勾选不想要的规则列表就可以了。你可以只保留 _EasyList_（Adblock Plus 默认开启的列表），这样 uBlock 更节省 CPU 和内存资源。
+
+有些用户希望比 uBlock 默认开启的规则列表屏蔽得更多点，有些用户又希望少点，_最后还是要根据这些用户的意愿勾选或取消勾选他们的规则列表。_
 
 ***
 
-#### Joshua Nicholson (Chrome store, 2 November 2014)
+#### Robert Utner（Chrome 商店，2014 年 12 月 4 日）
 
-> Please remove the default setting of blocking social media, not every techie is anti-social. [4-star rating]
+> Seiten laden schneller als mit ABP, aber unzuverlässiger und Chrome frisst mehr CPU im leerlauf. [2 星评价]
 
-I see this from a different angle.
+Google 翻译：
 
-_"Fanboy's Social Block List"_ is included in order to reduce privacy-exposure. Using that one filter list has nothing to do with being "anti-social", its useful purpose from µBlock's perspective is of being a privacy-enhancing filter list.
+> 页面加载速度比 ABP 快，但不可靠，空闲时 Chrome 会消耗更多 CPU。
 
-In any case, it's easy to un-select it.
+"不可靠"是什么意思？没有详细说明。uBlock 会套用 ABP 所使用的过滤规则。
+
+uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。回复时应该提供**真实的**测试数据和测试方法，测试也要像我一直以来所进行的那样严格。这位用户回复的观点缺乏证据支持，而且和我一直以来进行的测试结果正好相反。
+
+***
+
+#### Joshua Nicholson（Chrome 商店，2014 年 11 月 2 日）
+
+> 请取消默认屏蔽社交媒体的设置，不是所有技术高手都抗拒社交媒体。[4 星评价]
+
+我是从另一个角度来看待这个问题的。
+
+默认开启 _"Fanboy's Social Block List"_ 是为了减少隐私暴露，使用这个列表与变得"抗拒社交媒体"无关，在 uBlock 看来它是一份对保护隐私很有帮助的过滤列表。
+
+在任何情况下，你都可以轻易取消勾选它。
 
 ***
 
