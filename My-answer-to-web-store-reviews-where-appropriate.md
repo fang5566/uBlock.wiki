@@ -67,7 +67,8 @@ map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无�
 
 **更新：** 这位用户在 2015 年 1 月 11 日修改了他的回复：
 
-> [...] 例如（众多网站里的一个）：试试打开 http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html，至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。
+> [...] 例如（众多网站里的一个）：试试打开 http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html
+至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。
 
 这个网站完全无法打开， uBlock 也无能为力：
 
