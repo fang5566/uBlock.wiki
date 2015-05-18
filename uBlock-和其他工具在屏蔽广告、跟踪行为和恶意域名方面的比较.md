@@ -8,6 +8,8 @@
 
 在我看来，直接测量所连接到的单独第三方网域数目是一种更好更切实的方法用来比较隐私保护的有效性。
 
+uBlock 和 Disconnect 无需额外配置，其他过滤工具则需要额外配置，基准测试中配置步骤最多的是 Adblock Plus。
+
 ![Privacy benchmark graph](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/privex-201502-16.png)
 注：连接到第三方服务器的网络请求数量，柱状图越低表示越少连接到第三方服务器
 
