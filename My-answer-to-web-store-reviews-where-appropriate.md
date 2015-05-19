@@ -175,25 +175,25 @@ uBlock 会根据所选择的过滤规则列表进行屏蔽，如果屏蔽得太�
 
 ***
 
-#### David A (Chrome store, 14 September 2014)
+#### David A（Chrome store，2014 年 9 月 14 日）
 
-> Now I know why the cpu and memory is so low. This crap doesnt even save ad filters permanently. Even the ones you subscribed to. little ads come back when you refresh the page. Refresh a page again and they are gone? Its like its playing hide and go seek. [2-star rating]
+> 现在我知道为什么 cpu 和内存占用这么低了，这垃圾根本就没有永久保存广告规则，哪怕是你订阅的规则。刷新页面以后小广告又冒出来了，再刷新一次又没了？就像是和我捉迷藏。[2 星评价]
 
-The reason the memory and CPU is low (thanks for noticing) is the code was written from scratch with performance in mind, using benchmarks to drive development. It supports almost 100% of Adblock Plus filter syntax. The behavior your are seeing is not normal. If you could give me a URL where the problem occurs (see it as your contribution to the project), I could investigate.
-
-***
-
-#### Chris Whitaker (Chrome store, 2 September 2014)
-
-> Going to have to agree with another reviewer - this blocker is great on memory usage, but blocks many other fields (i.e. my insurance company's login fields, the Target.com search box).  [...] [4-star rating]
-
-Just to highlight how important it is to be specific when something doesn't work... Here I am given something **specific**: _"blocks [...] the Target.com search box"_. So **now** I can investigate. Well, the problem exists also with Adblock Plus, as the issue is caused by a filter in _EasyPrivacy_. Thus to workaround that filter which break target.com, [I created an exception filter](https://github.com/gorhill/uBlock/commit/6cc70d5c284f14e0c5fb2aa6c0fe184d6347b843) to cancel the one causing problem in _EasyPrivacy_.
-
-µBlock has no control over _EasyList_, _EasyPrivacy_, these are hosted on Adblock Plus server.
+内存和 CPU 占用低（感谢你注意到这点）是因为代码是从零开始写起的，一开始就注重它的性能， 并且利用基准测试来驱动开发进程。它几乎支持 100% 的 Adblock Plus 过滤规则语法。你看到的现象不太正常，如果你能给我问题发生的 URL（把它看成是对项目的贡献），我可以研究一下。
 
 ***
 
-#### Paul Kelly (Chrome store, 2 September 2014)
+#### Chris Whitaker（Chrome store，2014 年 9 月 2 日）
+
+> 我不得不同意另一个人的评论 - 这个过滤工具在内存占用方面表现优秀，但屏蔽了不少其他文本框（比如我保险公司的登陆框、Target.com 的搜索框）。[...] [4 星评价]
+
+遇到无法使用的问题只要强调一下具体它有多重要... 这里我就看到他说的**具体**问题：_"屏蔽了 [...] Target.com 的搜索框"_。这样我就可以**开始**研究了。好吧，使用 Adblock Plus 也会遇到这个问题，是 _EasyPrivacy_ 里的一条过滤规则引起的。 作为临时解决方案，[我创建了一条例外规则](https://github.com/gorhill/uBlock/commit/6cc70d5c284f14e0c5fb2aa6c0fe184d6347b843)来取消 _EasyPrivacy_ 里这条破坏 target.com 功能的规则。
+
+uBlock 控制不了 _EasyList_、_EasyPrivacy_，它们都托管在 Adblock Plus 的服务器。
+
+***
+
+#### Paul Kelly（Chrome store，2014 年 9 月 2 日）
 
 > This is a very good blocker that needs refinement. It blocks too many non-ad fields, such as blanks to enter passwords and usernames. This app could be the best with tweaks, but AdBlock Plus remains the reference standard. [4-star rating]
 
