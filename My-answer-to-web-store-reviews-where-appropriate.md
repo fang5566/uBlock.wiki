@@ -230,9 +230,9 @@ Note that Adblock Plus also injects `a[href^="http://www.faceporn.net/free?"]` i
 > 经常性的导致网页net::ERR_BLOCKED_BY_CLIENT
 > 换回ADB [3 星评价]
 
-它正是网络请求被屏蔽时开发控制台里会出现的日志记录。实际上出现这条信息是**对的**，证明扩展正像它所说的那样 -- 在屏蔽。
+它正是网络请求被屏蔽时开发控制台里要出现的日志记录。实际上出现这条信息是**对的**，证明扩展正像它所说的那样 -- 在屏蔽。
 
-网络请求被屏蔽时 Adblock Plus 也会导致控制台产生 `net::ERR_BLOCKED_BY_CLIENT` 的记录，没什么两样。
+网络请求被屏蔽时 Adblock Plus 也会导致控制台产生 `net::ERR_BLOCKED_BY_CLIENT` 记录，没什么两样。
 
 ***
 
@@ -248,11 +248,11 @@ Note that Adblock Plus also injects `a[href^="http://www.faceporn.net/free?"]` i
 
 > 它不错，但还有其他更好的选择。[1 星评价]
 
-Ok. I am willing to work to improve it though. But I do realize that regardless how I try to make it better, there will always be people ready to rate as low as possible. I mean some people disliked [this](https://www.youtube.com/watch?v=IIJzCeYsy2c), or [this](https://www.youtube.com/watch?v=DlJ0ATDkxko), so an uninspiring computer tool which will be remembered by nobody in some near future is orders of magnitude more likely to be completely thumbed down.
+好吧，虽然我很希望能改进 uBlock，但我也知道不管我怎么做，总会有人想要给它很低的评价。我指的是一些人不喜欢[这个](https://www.youtube.com/watch?v=IIJzCeYsy2c)，或[这个](https://www.youtube.com/watch?v=DlJ0ATDkxko)。所以如果一个平淡无奇的电脑工具不久之后就将被遗忘，那它更有可能现在就被完全否定。
 
 ***
 
-#### Barfin Bob (Chrome store, 24 June 2014)
+#### Barfin Bob（Chrome 商店，2014 年 6 月 24 日）
 
 > Scrambles several websites I visit: Star-Telegram comment section in particular, slows down page loading, and the developer is an unknown. Uninstalled. [1-star rating]
 
