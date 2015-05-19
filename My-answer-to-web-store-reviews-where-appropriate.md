@@ -65,7 +65,7 @@ map 视图在没装过滤工具或开启 Adblock Plus 的情况下也一样无�
 
 这位用户不值得我感谢，因为他轻易就下了一个毫无根据的结论。
 
-**更新：** 这位用户在 2015 年 1 月 11 日修改了他的回复：
+**更新：** 这位用户在 2015 年 1 月 11 日修改了他的评论：
 
 > [...] 例如（众多网站里的一个）：试试打开 http://forum.notebookreview.com/lenovo/613094-x220-max-ram-8gb-16gb.html
 至少对我来说没法在 µBlock 启用时正常使用，但无论开没开 adblock 都可以正常使用。
@@ -122,7 +122,7 @@ Google 翻译：
 
 "不可靠"是什么意思？没有详细说明。uBlock 会套用 ABP 所使用的过滤规则。
 
-uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。回复时应该提供**真实的**测试数据和测试方法，测试也要像我一直以来所进行的那样严格。这位用户回复的观点缺乏证据支持，而且和我一直以来进行的测试结果正好相反。
+uBlock 在空闲时不会消耗比 ABP 更多的 CPU 资源。评论时应该提供**真实的**测试数据和测试方法，测试也要像我一直以来所进行的那样严格。这位用户的评论缺乏证据支持，而且和我一直以来进行的测试结果正好相反。
 
 ***
 
@@ -185,7 +185,7 @@ uBlock 会根据所选择的过滤规则列表进行屏蔽，如果屏蔽得太�
 
 #### Chris Whitaker（Chrome store，2014 年 9 月 2 日）
 
-> 我不得不同意另一个人的评论 - 这个过滤工具在内存占用方面表现优秀，但屏蔽了不少其他文本框（比如我保险公司的登陆框、Target.com 的搜索框）。[...] [4 星评价]
+> 我不得不同意另一个人的评论 - 这个过滤工具在内存占用方面表现优秀，但屏蔽了不少其他文本域（比如我保险公司的登陆框、Target.com 的搜索框）。[...] [4 星评价]
 
 遇到无法使用的问题只要强调一下具体它有多重要... 这里我就看到他说的**具体**问题：_"屏蔽了 [...] Target.com 的搜索框"_。这样我就可以**开始**研究了。好吧，使用 Adblock Plus 也会遇到这个问题，是 _EasyPrivacy_ 里的一条过滤规则引起的。 作为临时解决方案，[我创建了一条例外规则](https://github.com/gorhill/uBlock/commit/6cc70d5c284f14e0c5fb2aa6c0fe184d6347b843)来取消 _EasyPrivacy_ 里这条破坏 target.com 功能的规则。
 
@@ -193,29 +193,29 @@ uBlock 控制不了 _EasyList_、_EasyPrivacy_，它们都托管在 Adblock Plus
 
 ***
 
-#### Paul Kelly（Chrome store，2014 年 9 月 2 日）
+#### Paul Kelly（Chrome 商店，2014 年 9 月 2 日）
 
-> This is a very good blocker that needs refinement. It blocks too many non-ad fields, such as blanks to enter passwords and usernames. This app could be the best with tweaks, but AdBlock Plus remains the reference standard. [4-star rating]
+> 这个过滤工具很棒，但还需要改进。它屏蔽了太多非广告的文本域，例如输入用户名和密码的地方变成了空白。经过改进以后它会成为最好的工具，但现阶段 AdBlock Plus 依然还是大家的参照标准。[4 星评价]
 
-µBlock enforces Adblock Plus's _EasyList_ and _EasyPrivacy_, so if µBlock blocks more stuff than Adblock Plus with the **same filter lists** (_EasyList_ + _EasyPrivacy_, as per [EFF's advice](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)), then this is a bug and it should be reported with appropriate details so that I can reproduce it, investigate it and fix it. I can't fix things which I am not aware are broken.
+uBlock 会启用 Adblock Plus 的 _EasyList_ 和 _EasyPrivacy_，如果在使用**相同的规则列表**（_EasyList_ + _EasyPrivacy_，按照 [EFF 的建议](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)）的情况下 uBlock 屏蔽得比 Adblock Plus 多，那就是一个 bug，请附带适当的详细信息汇报给我以便我复现、研究和修复这个问题。我没办法修复任何发现不到的问题。
 
 ***
 
-#### _Review removed_ (Chrome store, 1 September 2014)
+#### _评论已删除_（Chrome 商店，2014 年 9 月 1日）
 
 > При запуске в коде страницы появляется вставка на какой то сайт hxxp://www.faceporn.net/free `<style id="ublock-preload-1ae7a5f130fc79b4fdb8a4272d9426b5">[href^="http://www.faceporn.net/free?"]
-{display:none !important;}</style>` [1-star rating]
+{display:none !important;}</style>` [1 星评价]
 
-Google translate:
+Google 翻译：
 
-> When you run the code page appears insert on what that's hxxp://www.faceporn.net/free `<style id="ublock-preload-1ae7a5f130fc79b4fdb8a4272d9426b5">[href^="http://www.faceporn.net/free?"]
-{display:none! important;}</style>`
+> 运行你的代码时我似乎发现页面会插入 hxxp://www.faceporn.net/free `<style id="ublock-preload-1ae7a5f130fc79b4fdb8a4272d9426b5">[href^="http://www.faceporn.net/free?"]
+{display:none! important;}</style>` 这样的东西。
 
-See [issue #161](https://github.com/gorhill/uBlock/issues/161). The following filter is in [_EasyList_](https://easylist-downloads.adblockplus.org/):
+参见 [issue #161](https://github.com/gorhill/uBlock/issues/161)，下面这条规则出现在 [_EasyList_](https://easylist-downloads.adblockplus.org/) 里面：
 
     ##a[href^="http://www.faceporn.net/free?"]
 
-The purpose of this filter is to **remove** links to `www.faceporn.net` from a web page.
+这条规则用来**移除**网页里所有 `www.faceporn.net` 链接。
 
 High generic filters are the most challenging to implement performance-wise. µBlock internally classifies high generic filters into three sub-categories, _high-low_, _high-medium_ and _high-high_ generic. The filter above is classified internally by µBlock as a _high-medium_ generic filter.
 
@@ -225,33 +225,28 @@ Note that Adblock Plus also injects `a[href^="http://www.faceporn.net/free?"]` i
 
 ***
 
-#### Feng Wang (Chrome store, 26 August 2014)
+#### Feng Wang（Chrome 商店，2014 年 8 月 26 日）
 
 > 经常性的导致网页net::ERR_BLOCKED_BY_CLIENT
-> 换回ADB [3-star rating]
+> 换回ADB [3 星评价]
 
-Google translate:
+它正是网络请求被屏蔽时开发控制台里会出现的日志记录。实际上出现这条信息是**对的**，证明扩展正像它所说的那样 -- 在屏蔽。
 
-> Frequent causes web `net::ERR_BLOCKED_BY_CLIENT`
-> Exchange ADB
-
-It's what is logged in the dev console when net requests are blocked. This is actually a **good** thing, this proves the extension does what it says it does -- blocking.
-
-Adblock Plus will also causes `net::ERR_BLOCKED_BY_CLIENT` to be logged for each net request it blocks, it's no different.
+网络请求被屏蔽时 Adblock Plus 也会导致控制台产生 `net::ERR_BLOCKED_BY_CLIENT` 的记录，没什么两样。
 
 ***
 
-#### Robert Lillywhite2 (Chrome store, 24 August 2014)
+#### Robert Lillywhite2（Chrome 商店，2014 年 8 月 24 日）
 
-> At the start, this did what I wanted it to. I unfortunately have some adware on my laptop, which I can't get rid of and is annoying. This blocker stopped the adware doing anything on Chrome, but the other day it just stopped working. I uninstalled and reinstalled it and installed several other blockers, however none do what I want. This is just a slightly lighter version of other adblockers. [1-star rating]
+> 起初这个过滤工具满足我的要求。因为我的笔记本电脑有一些烦人的广告软件无法删除，这个过滤工具阻止了广告软件在 Chrome 进行任何操作，但几天前它就不工作了。于是我卸载以后又重装，还安装了其他几个过滤工具，但没一个满足我的要求。比起其他广告过滤工具，这个工具相对还更轻巧一点。[1 星评价]
 
-Sorry about your adware/malware. µBlock is a blocker, it's purpose is not to scan and clean your PC. It makes no sense to expect µBlock to do so. You will have to fix your adware/malware problem with a proper tool, blaming µBlock won't fix your real problem.
+很遗憾你遇到了广告软件或恶意软件。uBlock 是一个过滤工具，而不是用来扫描和清理你的 PC。要求 uBlock 这么做没有任何意义。你需要用合适的工具清除你的广告软件或恶意软件， 归咎于 uBlock 也解决不了你的实际问题。
 
 ***
 
-#### Davis Graham (Chrome store, 18 August 2014)
+#### Davis Graham（Chrome 商店，2014 年 8 月 18 日）
 
-> It's ok but there better ones out there. [1-star rating]
+> 它不错，但还有其他更好的选择。[1 星评价]
 
 Ok. I am willing to work to improve it though. But I do realize that regardless how I try to make it better, there will always be people ready to rate as low as possible. I mean some people disliked [this](https://www.youtube.com/watch?v=IIJzCeYsy2c), or [this](https://www.youtube.com/watch?v=DlJ0ATDkxko), so an uninspiring computer tool which will be remembered by nobody in some near future is orders of magnitude more likely to be completely thumbed down.
 
