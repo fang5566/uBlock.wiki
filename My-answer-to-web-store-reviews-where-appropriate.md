@@ -1,4 +1,4 @@
-I can't answer to the review in web stores. It's unfortunate as sometimes I could help fix the problem(s), or correct inaccuracies, but the review area is not a forum, so I understand the limitations. Still, I will answer here to those reviews for which I have something meaningful to say.
+我无法在网上商店里面评论进行回答。虽然我能帮忙修复问题或纠正错误，但很遗憾评论区并不是论坛，我明白它有限制。所以对于一些我想回答的评论，我会在这里回答。
 
 ***
 
