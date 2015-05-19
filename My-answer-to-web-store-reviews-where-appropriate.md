@@ -254,8 +254,8 @@ Note that Adblock Plus also injects `a[href^="http://www.faceporn.net/free?"]` i
 
 #### Barfin Bob（Chrome 商店，2014 年 6 月 24 日）
 
-> Scrambles several websites I visit: Star-Telegram comment section in particular, slows down page loading, and the developer is an unknown. Uninstalled. [1-star rating]
+> 我访问的一些网站被弄得一团糟：尤其是 Star-Telegram 评论区无法使用，网页打开速度变慢了，开发者也都不知道。卸载了。[1 星评价]
 
-The problem with the comment section at [Star-Telegram](http://www.star-telegram.com/) is due to the use of _EasyPrivacy_ list. I found the problem also occurs with _Adblock Plus_ if _EasyPrivacy_ is checked. ([test page](http://www.star-telegram.com/2014/06/24/5922649/us-plans-child-migrant-processing.html) where I spotted the problem.)
+[Star-Telegram](http://www.star-telegram.com/) 评论区无法使用的问题是_EasyPrivacy_ 列表引起的。我发现使用 _Adblock Plus_ 并开启 _EasyPrivacy_ 也是一样的。（我发现问题时所在的[测试页面](http://www.star-telegram.com/2014/06/24/5922649/us-plans-child-migrant-processing.html)）。
 
-June 28: Found that problem is that `http://media.star-telegram.com/mistats/sites/dfw/startelegram.js` is being filtered by `/mistats/*` in _EasyPrivacy_. `@@||media.star-telegram.com/mistats/sites/dfw/startelegram.js^$domain=star-telegram.com` has been added to the project's own filters to fix the problem.
+六月 28 日更新：问题原因找到了，是 `http://media.star-telegram.com/mistats/sites/dfw/startelegram.js` 被 _EasyPrivacy_ 里的 `/mistats/*` 规则给过滤了。我已经把 `@@||media.star-telegram.com/mistats/sites/dfw/startelegram.js^$domain=star-telegram.com` 这条规则加到我的自定义规则来修复这个问题。
