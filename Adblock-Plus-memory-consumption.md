@@ -1,14 +1,14 @@
-**Summary:** Where _Adblock Plus_ ("ABP") indiscriminately injects over 13,000 generic CSS rules into every page and frames, _HTTP Switchboard_ ("HTTPSB") injects only a handful generic CSS rules at most. HTTPSB's approach is to perform a quick web page survey in order to dramatically narrow down the generic CSS selectors which need to be injected in web pages and frames. Examples: on [wired.com](http://www.wired.com/) ABP injects over 13,000 generic CSS selectors while **HTTPSB injects only 8 generic CSS selectors**; and on a page with no ads, ABP still injects over 13,000 generic CSS selectors while **HTTPSB injects none**.
+**摘要：**相比 _Adblock Plus_ ("ABP") 不加区分地将超过 13,000 条通用 CSS 规则插入到每个页面和框架，_HTTP Switchboard_ ("HTTPSB") 最多只插入少量的通用 CSS 规则。HTTPSB 的做法是对网页进行一次快速调查，动态减少需要插入页面和框架的通用 CSS 选择符的数量。举例来说：对于 [wired.com](http://www.wired.com/)，ABP 会插入超过 13,000 个通用 CSS 选择符，而 **HTTPSB 仅插入 8 个**；对于无广告存在的网页，ABP 依然会插入超过 13,000 个 CSS 选择符，**HTTPSB 则一条也没插入**。
 
 ***
 
-Many people have asked me to support ABP element hiding filters (I prefer to refer to these as "cosmetic filters") in the past. I've always resisted because I see _HTTP Switchboard_ as a tool to inform/manage where your browser connects. But...
+过去有许多人要求我支持 ABP 的元素隐藏规则（我喜欢称之为"修饰规则")，我总是很抗拒，因为我认为 _HTTP Switchboard_ 是一个告知和管理你的浏览器所连接对象的工具，但是...
 
-Regarding [ABP memory consumption](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/), I'm with Firefox on this.
+对于 [ABP 的内存消耗](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/)这篇文章，我使用 Firefox 时也遇到了里面说的问题。
 
-When the way to implement ABP element hiding filters is to inject a [gigantic style sheet](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173) in every page (and frame), it bothers me to see the blame shifted onto Firefox.
+文中提到 ABP 元素隐藏规则的实现方式是在每个页面和框架里插入一个[巨大的样式表](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)，而大家却都归咎于 Firefox 的问题，这困扰到了我。
 
-Injecting such a large number of CSS rules indiscriminately is nonsense, and this is the **first** thing which I thought should be addressed before asking Firefox to fix itself.
+不加区分地插入数量如此巨大的 CSS 规则没有任何意义，and this is the **first** thing which I thought should be addressed before asking Firefox to fix itself.
 
 This is what motivated me to actually support ABP cosmetic filters: it's easier to demonstrate that the code can be improved by actually writing it. So here it is, with [version 0.9.4.0](/gorhill/httpswitchboard/wiki/Change-log#0940), ABP cosmetic filters are supported.
 
