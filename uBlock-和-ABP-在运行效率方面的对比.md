@@ -105,4 +105,4 @@ ABP 和 uBlock 需要根据各自的过滤规则库对每个网络请求的 URL 
 
 - [不同观点：谁关心运行效率，我有 8 GB 内存，四核 CPU](https://github.com/fang5566/uBlock/wiki/%E8%B0%81%E5%85%B3%E5%BF%83%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%EF%BC%8C%E6%88%91%E6%9C%89-8-GB-%E5%86%85%E5%AD%98%EF%BC%8C%E5%9B%9B%E6%A0%B8-CPU)
 - [Net request filtering efficiency: HTTP Switchboard vs. Adblock Plus](https://github.com/gorhill/httpswitchboard/wiki/Net-request-filtering-efficiency:-HTTP-Switchboard-vs.-Adblock-Plus)
-- [Adblock Plus memory consumption](https://github.com/gorhill/httpswitchboard/wiki/Adblock-Plus-memory-consumption)
+- [Adblock Plus 的内存消耗](https://github.com/fang5566/uBlock/wiki/Adblock-Plus-%E7%9A%84%E5%86%85%E5%AD%98%E6%B6%88%E8%80%97)
