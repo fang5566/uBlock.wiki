@@ -14,7 +14,7 @@
 
 它与 ABP 实现方式最大的不同在于只有和页面有关的 CSS 规则才会被插入，意味着在一个典型的广告类网页最多也只有少量规则被插入，普通网页甚至不会有规则被插入，这与 ABP 在每个页面都插入 20,000 条 CSS 规则（[按照 ABP 开发者所说](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)）完全相反。例如，在关闭矩阵过滤功能的情况下打开 [www.wired.com](http://www.wired.com/)，HTTPSB 只插入**一条 CSS 规则**。
 
-[**Edit:** after filter coverage has been extended to 99% (from 87%), the number of CSS rules injected into Wired's front page is now eight: `#header + #content > #left > #rlblock_left`, `.displayAd`, `.widget_widget_widgetwiredadtile`, `.WiredWidgetsMarketing`, `#post_nav`, `#magazine_rightRail_A`, `#leaderboard`, `#featured`]
+[**编辑：**在过滤规则覆盖范围从 87% 扩展到 99% 以后，the number of CSS rules injected into Wired's front page is now eight: `#header + #content > #left > #rlblock_left`, `.displayAd`, `.widget_widget_widgetwiredadtile`, `.WiredWidgetsMarketing`, `#post_nav`, `#magazine_rightRail_A`, `#leaderboard`, `#featured`]
 
 Consider this feature early beta, and as of writing, the support is somewhere around 87% of all cosmetic filters (there is no performance issue or otherwise in supporting the missing filters, it's just a time thing). Note that I didn't spent that much time trying to optimize further than the primary proof-of-concept to show it is possible to improve memory consumption, and improve how fast web pages come to live (not injecting 20,000 CSS rules has a noticeable effect on how fast pages are parsed by the browser).
 
