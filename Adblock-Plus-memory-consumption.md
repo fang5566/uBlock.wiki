@@ -1,4 +1,4 @@
-**摘要：**相比 _Adblock Plus_ ("ABP") 不加区分地将超过 13,000 条通用 CSS 规则插入到每个页面和框架，_HTTP Switchboard_ ("HTTPSB") 最多只插入少量的通用 CSS 规则。HTTPSB 的做法是对网页进行一次快速调查，动态减少需要插入页面和框架的通用 CSS 选择符的数量。举例来说：对于 [wired.com](http://www.wired.com/)，ABP 会插入超过 13,000 个通用 CSS 选择符，而 **HTTPSB 仅插入 8 个**；对于无广告存在的网页，ABP 依然会插入超过 13,000 个 CSS 选择符，**HTTPSB 则一条也没插入**。
+**摘要：**相比 _Adblock Plus_ ("ABP") 不加区分地将超过 13,000 条通用 CSS 规则插入到每个页面和框架，_HTTP Switchboard_ ("HTTPSB") 最多只插入少量的通用 CSS 规则。HTTPSB 的做法是对网页进行一次快速调查，动态减少需要插入页面和框架的通用 CSS 选择符数量。举例来说：对于 [wired.com](http://www.wired.com/)，ABP 会插入超过 13,000 个通用 CSS 选择符，而 **HTTPSB 仅插入 8 个**；对于无广告存在的网页，ABP 依然会插入超过 13,000 个 CSS 选择符，**HTTPSB 则一个也没插入**。
 
 ***
 
@@ -8,11 +8,11 @@
 
 文中提到 ABP 元素隐藏规则的实现方式是在每个页面和框架里插入一个[巨大的样式表](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)，而大家却都归咎于 Firefox 的问题，这困扰到了我。
 
-不加区分地插入数量如此巨大的 CSS 规则没有任何意义，and this is the **first** thing which I thought should be addressed before asking Firefox to fix itself.
+不加区分地插入数量如此巨大的 CSS 规则没有任何意义，而这也是我认为要**首先**解决的问题，而不是让 Firefox 自己来解决。
 
-This is what motivated me to actually support ABP cosmetic filters: it's easier to demonstrate that the code can be improved by actually writing it. So here it is, with [version 0.9.4.0](/gorhill/httpswitchboard/wiki/Change-log#0940), ABP cosmetic filters are supported.
+这促使我添加对 ABP 修饰规则的实际支持：很容易看出在经过实际编写以后，代码是可以有所改进的。因此在 [0.9.4.0 版本](/gorhill/httpswitchboard/wiki/Change-log#0940)里，我开始支持 ABP 的修饰规则。
 
-The major difference with ABP implementation is that only the CSS rules which are relevant to a page are injected, which means a handful of them at most for a typical ad-driven web page, and often none at all -- as opposed to ABP which injects 20,000 CSS rules into every single web page ([as per ABP developer](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)). For example, visiting [www.wired.com](http://www.wired.com/) with matrix filtering turned off, only **one single CSS rule** is injected into the page by HTTPSB.
+它与 ABP 实现方式最大的不同在于只有和页面有关的 CSS 规则才会被插入，意味着在一个典型的广告类网页最多也只有少量规则被插入，普通网页甚至不会有规则被插入，这与 ABP 在每个页面都插入 20,000 条 CSS 规则（[按照 ABP 开发者所说](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)）完全相反。例如，在关闭矩阵过滤功能的情况下打开 [www.wired.com](http://www.wired.com/)，HTTPSB 只插入**一条 CSS 规则**。
 
 [**Edit:** after filter coverage has been extended to 99% (from 87%), the number of CSS rules injected into Wired's front page is now eight: `#header + #content > #left > #rlblock_left`, `.displayAd`, `.widget_widget_widgetwiredadtile`, `.WiredWidgetsMarketing`, `#post_nav`, `#magazine_rightRail_A`, `#leaderboard`, `#featured`]
 
