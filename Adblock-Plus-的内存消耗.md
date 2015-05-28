@@ -27,4 +27,4 @@
 
 上述测试使用的是 64 位 Linux 平台的 Chromium 34 浏览器。
 
-([abp-hide-filters.js](/gorhill/httpswitchboard/blob/master/js/abp-hide-filters.js) 和 [contentscript-elemhide.js](/gorhill/httpswitchboard/blob/master/js/contentscript-elemhide.js)) 是使用模块化的方式实现的，所以它不依赖于 HTTPSB 的其他任何部分，除了需要有从 URL 提取域名的工具，不过这个工具也足以被替代。
+[abp-hide-filters.js](/gorhill/httpswitchboard/blob/master/js/abp-hide-filters.js) 和 [contentscript-elemhide.js](/gorhill/httpswitchboard/blob/master/js/contentscript-elemhide.js) 是使用模块化的方式实现的，所以它不依赖于 HTTPSB 的其他任何组件，除了需要从 URL 提取域名的工具，不过这个工具也足以被替代。
