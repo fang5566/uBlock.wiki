@@ -1,10 +1,10 @@
-[under construction]
+[文章完善中]
 
-Dynamic URL filtering became available in uBlock Origin version 0.9.8.0.
+动态 URL 过滤功能是从 uBlock Origin 0.9.8.0 版本开始引入的。
 
-The primary purpose of dynamic URL filtering ("URL filtering") is as a diagnosis/mitigation tool to fix web page breakage caused by dynamic filtering or static filtering. Secondary purpose of URL filtering is to offer higher granularity than what dynamic filtering can support.
+动态 URL 过滤（"URL filtering"）的首要目的是作为一种诊断或减损工具使用，用来修复被动态过滤或静态过滤破坏的网页。它的次要目的是提供比动态过滤更高的颗粒度。
 
-URL filtering has precedence over dynamic filtering and static filtering. See ["Overview of uBlock's network filtering engine"](https://github.com/gorhill/uBlock/wiki/Overview-of-uBlock's-network-filtering-engine) to see where URL filtering fits and to better understand its purpose.
+URL 过滤的优先级比动态过滤和静态过滤更高，["uBlock 的网络过滤引擎概要"](https://github.com/gorhill/uBlock/wiki/Overview-of-uBlock's-network-filtering-engine)显示了 URL 过滤的应用范围，并有助于更好了解其使用目的。
 
 URL filtering is accessible from the logger, i.e. you will create and manage dynamic URL rules through the logger UI, by clicking on the 4th cell in the row specific to the resource for which a rule needs to be created:
 
