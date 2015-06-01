@@ -6,26 +6,26 @@
 
 URL 过滤的优先级比动态过滤和静态过滤更高，["uBlock 的网络过滤引擎概要"](https://github.com/gorhill/uBlock/wiki/Overview-of-uBlock's-network-filtering-engine)显示了 URL 过滤的应用范围，并有助于更好了解其使用目的。
 
-URL filtering is accessible from the logger, i.e. you will create and manage dynamic URL rules through the logger UI, by clicking on the 4th cell in the row specific to the resource for which a rule needs to be created:
+你可以从日志记录台访问 URL 过滤功能，例如你可以通过记录台界面创建和管理动态 URL 的规则，找到要创建规则的资源并点击该行的第四个单元格：
 
 ![a](https://cloud.githubusercontent.com/assets/585534/7814025/5bf1df88-038d-11e5-9956-ecd3f56efeb0.png)
 
-URL filtering uses _rules_, which resemble dynamic filtering rules, except that the destination hostname is replaced by a URL:
+URL 过滤也使用_规则_，类似于动态过滤规则，但区别是目标主机名是用一条 URL 来代替：
 
-    [source hostname] [destination URL] type action
+    [源主机名] [目标主机名] 类型 操作
 
-`source hostname` is the _context_ from which a request is fired, and just like with dynamic filtering rules, the hostname of the URL in the address bar is used to determine the context. The global context (`*`) can be used to create a URL filtering rule which applies everywhere.
+`源主机名`是一条请求被取消时来自的_上下文_，就像动态过滤规则，地址栏中 URL 的主机名就是这个上下文。使用 (`*`) 这个全局的上下文可以创建一条应用于任何网页的 URL 过滤规则。 
 
-`destination URL` is URL to match: the URL of a resource must **start exactly** with the `destination URL` of a rule for a match to occur.
+`目标 URL` 是用来匹配的 URL：一个资源的 URL 必须**完全**以`目标 URL` **打头**才能满足匹配要求。
 
-`type` is the type of a resource.  The special type `*` can be used to create a URL filtering rule which applies to any type of resource.
+`类型`是该资源的类型，使用 `*` 这个特殊类型可以创建一条应用于任何类型的 URL 过滤规则。
 
-`action` tells the URL filtering engine what to do when there is a match. Same as with dynamic filtering rules: `allow`, `noop` or `block`.
+`操作`是要告诉 URL 过滤引擎有匹配的资源以后要做什么，包含的操作和动态过滤规则一样：`allow`、`noop` 或 `block`。
 
-It is very important to understand that URL filtering rules override dynamic filtering rules and static filtering rules. So you could create an `allow` URL filtering rule which override a `block` plain dynamic filtering rule.
+重要的是要了解到 URL 过滤规则会覆盖动态过滤规则和静态过滤规则。所以你可以创建一条 `allow` 的 URL 过滤规则来覆盖一条 `block` 的普通动态过滤规则。
 
-#### Examples of URL filtering usefulness.
+#### 关于 URL filtering 好处的例子
 
-Un-break a web site: a real case was reported in [issue #240](https://github.com/gorhill/uBlock/issues/240). The web site required the resource `http://s7.addthis.com/js/300/addthis_widget.js` for the comment section to render properly. However, `addthis.com` is blocked by uBlock's _Privacy_ filter list with the `important` filter option, meaning the filter cannot be overridden by an exception filter. [URL filtering to the rescue](https://github.com/gorhill/uBlock/issues/240#issuecomment-105019619), since URL filtering override everything other kind of filtering rules.
+恢复受损的网站：[issue #240](https://github.com/gorhill/uBlock/issues/240) 里面有提到一个真实的例子，该网站需要获取 `http://s7.addthis.com/js/300/addthis_widget.js` 这个资源才可能正常显示评论区。但是 `addthis.com` 被 uBlock 的 _Privacy_ 规则列表给屏蔽了，还添加了 `important` 规则选项，表示这条规则无法被例外规则所覆盖。[使用 URL 过滤就可以解决这个问题](https://github.com/gorhill/uBlock/issues/240#issuecomment-105019619)，因为 URL 过滤规则会覆盖其他所有类型的过滤规则。
 
-Finer-grained dynamic filtering: [need a better concrete example] block all 3rd resources by default using dynamic filtering rule `* * 3p block`, but allow one very specific 3rd-party resource `example.org https://foo.com/widget.js script allow`, something which would not be possible before URL filtering was available, the only solution was to allow everything from `foo.com`
+实现更细颗粒度的动态过滤：[还在想一个更具体的例子] block all 3rd resources by default using dynamic filtering rule使用 `* * 3p block` 这条动态过滤规则会默认屏蔽所有第三方资源，但允许but allow one very specific 3rd-party resource用 `example.org https://foo.com/widget.js script allow` 规则来允许特定的第三方资源，这在 URL 过滤功能引入之前是实现不了的，唯一的解决办法是允许整个 `foo.com`。
