@@ -2,9 +2,9 @@
 
 动态 URL 过滤功能是从 uBlock Origin 0.9.8.0 版本开始引入的。
 
-动态 URL 过滤（"URL filtering"）的首要目的是作为一种诊断或减损工具使用，用来修复被动态过滤或静态过滤破坏的网页。它的次要目的是提供比动态过滤更高的颗粒度。
+动态 URL 过滤（"URL 过滤"）的首要目的是作为一种诊断或减损工具使用，用来修复被动态过滤或静态过滤破坏的网页。它的次要目的是提供比动态过滤更高的颗粒度。
 
-URL 过滤的优先级比动态过滤和静态过滤更高，["uBlock 的网络过滤引擎概要"](https://github.com/gorhill/uBlock/wiki/Overview-of-uBlock's-network-filtering-engine)显示了 URL 过滤的应用范围，并有助于更好了解其使用目的。
+URL 过滤的优先级比动态过滤和静态过滤更高，["uBlock 的网络过滤引擎概览"](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E6%A6%82%E8%A7%88)显示了 URL 过滤的应用范围，并有助于更好了解其使用目的。
 
 你可以从日志记录台访问 URL 过滤功能，例如你可以通过记录台界面创建和管理动态 URL 的规则，找到要创建规则的资源并点击该行的第四个单元格：
 
