@@ -12,7 +12,7 @@ uBlock 默认也启用 _EasyList_、_EasyPrivacy_、_Malware domains_、和 _Pet
 
 uBlock 走自己的路，并不想成为 Adblock Plus 们。
 
-我们不支持 `$document` 规则选项，参见 [issue #405](https://github.com/gorhill/uBlock/issues/405)。在我写作本文时，我看到 _EasyList_ 里有 10 条这样的规则。
+我们不支持 `$document` 规则选项，参见 [issue #405](https://github.com/chrisaljoudi/uBlock/issues/405)。在我写作本文时，我看到 _EasyList_ 里有 10 条这样的规则。
 
 **请仔细阅读：** 不支持 `$document` 规则选项和 uBlock 比 ABP 更高效的事实之间**没有**一点儿关系。两者有本质上的不同：`$document` 规则选项的目的是在特定站点完全禁用扩展，而我可不想把何时完全禁用扩展的权限交给第三方的规则列表。
 
