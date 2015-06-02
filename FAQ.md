@@ -68,7 +68,7 @@
 
 我喜欢写代码，想要的回报只是看到我的成果对别人有用，有时这种方式会[让人意想不到](https://www.youtube.com/watch?v=90NsjKvz9Ns)。
 
-#### 为什么你会在制作 Firefox 版之前先制作了 Chromium 版？
+#### 为什么你在制作 Firefox 版之前先制作了 Chromium 版？
 
 在尽可能少的语句中解释，并尽可能少地披露私人事项：
 
