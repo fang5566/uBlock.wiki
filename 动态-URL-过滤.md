@@ -20,11 +20,11 @@ URL 过滤也使用_规则_，类似于动态过滤规则，但区别是目标�
 
 `类型`是该资源的类型，使用 `*` 这个特殊类型可以创建一条应用于任何类型的 URL 过滤规则。
 
-`操作`是要告诉 URL 过滤引擎有匹配的资源以后要做什么，操作类型和动态过滤规则一样，包括：`allow`、`noop` 或 `block`。
+`操作`是要告诉 URL 过滤引擎有匹配的资源以后要做什么，操作类型和动态过滤规则一样，包括：`allow`、`noop` 和 `block`。
 
 重要的是要了解到 URL 过滤规则会覆盖动态过滤规则和静态过滤规则。所以你可以创建一条 `allow` 的 URL 过滤规则来覆盖一条 `block` 的普通动态过滤规则。
 
-#### 关于 URL filtering 好处的例子
+#### 关于 URL 过滤好处的例子
 
 恢复受损的网站：[issue #240](https://github.com/gorhill/uBlock/issues/240) 里面有提到一个真实的例子，该网站需要获取 `http://s7.addthis.com/js/300/addthis_widget.js` 这个资源才可能正常显示评论区。但是 `addthis.com` 被 uBlock 的 _Privacy_ 规则列表给屏蔽了，还添加了 `important` 规则选项，表示这条规则无法被例外规则所覆盖。[使用 URL 过滤就可以解决这个问题](https://github.com/gorhill/uBlock/issues/240#issuecomment-105019619)，因为 URL 过滤规则会覆盖其他所有类型的过滤规则。
 
