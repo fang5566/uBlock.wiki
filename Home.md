@@ -1,4 +1,5 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/fang5566/uBlock/wiki/Change-log)
+- [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%8F%96%E7%9A%84%E6%9D%83%E9%99%90)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - [网络请求记录台](https://github.com/fang5566/uBlock/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E8%AE%B0%E5%BD%95%E5%8F%B0)
@@ -7,7 +8,6 @@
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E6%A6%82%E8%A7%88)
-- [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%8F%96%E7%9A%84%E6%9D%83%E9%99%90)
 - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](https://github.com/fang5566/uBlock/wiki/从内存占用角度阐述-uBlock-安装以后内部发生了什么)
 - [关于包含 "www.faceporn.net" 的 CSS 选择符...](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E5%8C%85%E5%90%AB-%22www.faceporn.net%22-%E7%9A%84-CSS-%E9%80%89%E6%8B%A9%E7%AC%A6...)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
