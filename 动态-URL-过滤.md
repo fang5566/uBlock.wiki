@@ -26,6 +26,6 @@ URL 过滤也使用_规则_，类似于动态过滤规则，但区别是目标�
 
 #### 关于 URL 过滤好处的例子
 
-恢复受损的网站：[issue #240](https://github.com/gorhill/uBlock/issues/240) 里面有提到一个真实的例子，该网站需要获取 `http://s7.addthis.com/js/300/addthis_widget.js` 这个资源才可能正常显示评论区。但是 `addthis.com` 被 uBlock 的 _Privacy_ 规则列表给屏蔽了，还添加了 `important` 规则选项，表示这条规则无法被例外规则所覆盖。[使用 URL 过滤就可以解决这个问题](https://github.com/gorhill/uBlock/issues/240#issuecomment-105019619)，因为 URL 过滤规则会覆盖其他所有类型的过滤规则。
+恢复受损的网站：[issue #240](https://github.com/gorhill/uBlock/issues/240) 里面有提到一个真实的例子，该网站需要获取 `http://s7.addthis.com/js/300/addthis_widget.js` 这个资源才可能正常显示评论区。但是 `addthis.com` 被 uBlock 的 _Privacy_ 规则列表给屏蔽了，还添加了 `important` 规则选项，表示这条规则无法被例外规则所覆盖。[使用 URL 过滤就可以解决这个问题](https://github.com/gorhill/uBlock/issues/240#issuecomment-105019619)，因为 URL 过滤规则会覆盖动态过滤规则和静态过滤规则。
 
 实现更细颗粒度的动态过滤：[还在想一个更具体的例子] 使用 `* * 3p block` 这条动态过滤规则会默认屏蔽所有第三方资源，但用 `example.org https://foo.com/widget.js script allow` 规则来允许特定的第三方资源，这在 URL 过滤功能引入之前是实现不了的，唯一的解决办法是允许 `foo.com` 下的所有资源。
