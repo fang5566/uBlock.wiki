@@ -1,6 +1,6 @@
 uBlock Origin 附带了一个记录台，用户可以在此查看 uBlock 对网络请求和 DOM 元素所进行的操作、它们是否被屏蔽或允许，以及与之相匹配的过滤规则。这个记录台是_统一_ 的，意味着它会显示 uBlock 里所发生的_一切_。
 
-你可以选择使用记录台来查看、理解、诊断和修复 uBlock 的各项功能。
+你可以选择使用记录台来查看、了解、诊断和修复 uBlock 的各项功能。
 
 点击 uBlock Origin 弹出界面中的_列表_ 图标即可进入网络请求记录台：
 
@@ -30,27 +30,27 @@ uBlock Origin 附带了一个记录台，用户可以在此查看 uBlock 对网�
 
 ![图 4](https://cloud.githubusercontent.com/assets/585534/8035141/f5e4cc80-0dbb-11e5-9bb4-03a33c647c2f.png)
 
-The big reload button aside the page selector is to force a reload of the content of the selected page. This button is enabled only for when a specific page is selected.
+页面选择菜单旁的重新载入按钮是用来强制重新载入所选择的页面，只有特定的某个页面被选中的情况下这个按钮才可以使用。
 
 #### 展开
 
 ![图 5](https://cloud.githubusercontent.com/assets/585534/8035192/663e6932-0dbc-11e5-9df6-dd3143495bf8.png)
 
-By default log entries in the logger are collapsed so as to take no more than one line. Some log entries however might be truncated as a result. This button is to force all those entries with truncated extraneous information to be fully visible.
+记录台的日志记录条目默认是折叠起来的，每条记录最多显示为一行，但有可能部分条目的信息因此而被截断。点击这个按钮可以将被截断的信息全部显示出来。
 
-#### 去除记录条目
+#### 作废的记录条目
 
 ![图 6](https://cloud.githubusercontent.com/assets/585534/8035264/fc8f467c-0dbc-11e5-8832-a2baf889af23.png)
 
-The logger is _unified_, i.e. it display all network requests from all tabs at once. If you close a tab for which there are entries in the logger, these entries will be marked as _void_, i.e. a bold `X` will appear in the second column of these entries, to indicate the tab for these entries does not exist anymore.
+记录台是_统一_ 的，它会一次性显示所有标签页里的网络请求。如果你关闭了日志记录条目对应的标签页，那么这些条目会被标记为_作废_，在其第二列会显示一个加粗的 `X`，表示这些条目对应的标签页已不存在。
 
-The `X` button in the toolbar allows you to remove those void entries from the logger.
+点击工具栏上的 `X` 按钮可以从记录台删除这些作废的条目。
 
 #### 清除
 
 ![图 7](https://cloud.githubusercontent.com/assets/585534/8035480/1735ce04-0dbf-11e5-91f4-d20be43af4a9.png)
 
-点击图标后将清空记录台并删除所有条目。
+点击按钮后将清空记录台并删除所有条目。
 
 #### 过滤
 
