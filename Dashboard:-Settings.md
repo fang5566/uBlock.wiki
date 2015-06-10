@@ -20,23 +20,23 @@
 
 #### 禁止预读取
 
-Checking this will disable prefetching in your browser. When prefetching is enable, the browser _can_ still establish connections to remote servers even if the resource from these remote servers are meant to be blocked by uBlock.
+勾选此项允许你禁止浏览器的预读取功能。当预读取功能被开启时，即使 uBlock 打算屏蔽远端服务器的资源，浏览器依然能够与它们建立连接。
 
-This prevent the browser from bypassing uBlock's filtering engine before establishing connections to remote servers.
+你可以使用此项阻止浏览器跳过 uBlock 的过滤引起与远端服务器建立连接。
 
-Mozilla's [_"Link prefetching FAQ"_](https://developer.mozilla.org/docs/Web/HTTP/Link_prefetching_FAQ):
+Mozilla 关于[_"预读取链接功能的常见问题解答 "_](https://developer.mozilla.org/docs/Web/HTTP/Link_prefetching_FAQ)：
 
-> **Privacy implications** Along with the referral and URL-following implications already mentioned above, prefetching will generally cause the cookies of the prefetched site to be accessed.
+> **隐私影响：**除了上面提到的 referer 和 URL 对隐私的影响，预读取功能通常还会导致被预读取的站点的 cookies 被人访问。
 
-Google's [_"Make webpages load faster"_](https://support.google.com/chrome/answer/1385029):
+Google 的[_"使网页更快载入 "_](https://support.google.com/chrome/answer/1385029)的回答：
 
-> If you turn this setting on in Chrome, websites (and any of their embedded resources) that are prerendered or prefetched may set and read their own cookies as if you had visited them before -- even if you don’t visit the prerendered or prefetched pages after all.
+> 如果你在 Chrome 里打开该选项，所有被预渲染或预读取的网站（以及任何内嵌的资源）都可能会设置和读取它们自身的 cookies 就好像你之前访问过这些网页 -- 即使你根本没有访问过它们。
 
 #### 禁止 hyperlink auditing/beacon
 
-Checking this will prevent hyperlink auditing/beacon<sup>[1]</sup>. _Hyperlink auditing_ and _Send beacon_ are best summarized as "phone home" features (or even "phone anywhere"). The details are well explained [here](http://www.wilderssecurity.com/threads/hyperlink-auditing-aka-a-ping-and-beacon-aka-navigator-sendbeacon.364904/).
+勾选此项可以禁止 hyperlink auditing/beacon<sup>[1]</sup> 功能。_Hyperlink auditing_ 和 _Send beacon_ 完全可以概括为一项"回拨"功能（甚至可以是"外拨到任何地方"），关于它的详细解释请看[这里](http://www.wilderssecurity.com/threads/hyperlink-auditing-aka-a-ping-and-beacon-aka-navigator-sendbeacon.364904/)。
 
-<sub>**[1] Important note:** _"Send beacon"_ can not be disabled in Chromium. Advanced users can filter behind-the-scene network requests, where the beacon-related network requests show up.</sub>
+<sub>**[1]重要提示：**Chromium 无法禁用 _"Send beacon"_ 特性，不过高级用户可以屏蔽后台网络请求，包括与 beacon 有关的网络请求。</sub>
 
 #### 备份和恢复
 
