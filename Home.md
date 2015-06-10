@@ -3,7 +3,7 @@
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - [Dashboard: Settings](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings)
-    - [The Logger](https://github.com/gorhill/uBlock/wiki/The-logger)
+    - [记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
     - [URL 过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81-URL-%E8%BF%87%E6%BB%A4)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
