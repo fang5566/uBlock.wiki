@@ -50,43 +50,43 @@ The `X` button in the toolbar allows you to remove those void entries from the l
 
 ![图 7](https://cloud.githubusercontent.com/assets/585534/8035480/1735ce04-0dbf-11e5-91f4-d20be43af4a9.png)
 
-This is to clear the logger, to remove all entries.
+点击图标后将清空记录台并删除所有条目。
 
 #### 过滤
 
 ![图 8](https://cloud.githubusercontent.com/assets/585534/8035538/66077c8a-0dbf-11e5-9a1a-f2c6204ebbf7.png)
 
-You can visually filter entries in the logger using filter expressions. Log entries which do not match _all_ filter expressions will be hidden from view. Syntax for a filter expression:
+你可以在记录台使用表达式过滤显示日志记录条目。所有不匹配过滤表达式的日志条目都会被隐藏起来不显示。下面介绍一下过滤表达式所用的语法：
 
-- Enter `foo` to only show entries which have a string `foo`.
-- Enter `|foo` to only show entries which have a field starting with `foo`.
-    - Tip: use `|--` to show only entries which were blocked (`--` may work for the most part, but there could be false positives).
-- Enter `foo|` to only show entries which have a field ending with `foo`.
-- Enter `|foo|` to only show entries which have exactly a field with `foo`.
-- Prefix any expression with `!` to reverse the meaning of the expression.
-    - `!foo` means display only entries which do not have the string `foo` in it.
-    - `!|--` means display only entries which were **not** blocked.
-- When more than one filter expression appear, a logical _and_ between the expressions is implied.
-- You can _or_ multiple expressions together:
-    - `css || image` means display entries which match either `css` or `image`.
-    - `xhr || other |http:` means display entries which match either `xhr` or `other` and have a field which starts with `http:`.
-    - `!css || image` means display entries which do not match either `css` or `images` (equivalent to `!css !image` really).
-    - Warning: With _or_'ed expressions, the _not_ (`!`) operator can only apply to the resulting _or_'ed expression.
-- A special keyword can be used to filter behind-the-scene requests: `bts`, or `|bts` for a stricter filtering.
+- 输入 `foo` 只显示包含 `foo` 字符串的条目。
+- 输入 `|foo` 只显示包含以 `foo` 打头的字符串的条目。
+    - 提示：使用 `|--` 则只显示被屏蔽的条目（`--` 大多数情况下都可以正常使用，有时会出现错误的匹配条目）。
+- 输入 `foo|` 只显示包含以 `foo` 结尾的字符串的条目。
+- 输入 `|foo|` 只显示精确匹配 `foo` 字符串的条目。
+- 在任意表达式前面加上 `!` 表示与该表达式相反的意思。
+    - `!foo` 表示只显示不包含 `foo` 字符串的条目。
+    - `!|--` 表示只显示**没**被屏蔽的条目。
+- 如果有一条以上过滤表达式出现，则默认表达式之间在逻辑上是_并且_ 的意思。
+- 你也可以在多条表达式之间表示_或者_ 的意思：
+    - `css || image` 表示显示精确匹配 `css` 或 `image` 的条目。
+    - `xhr || other |http:` 表示显示精确匹配 `xhr` 或者 `other`，并且还要以 `http:` 打头的条目。
+    - `!css || image` 表示显示不精确匹配 `css` 或 `images` 的条目（实际上等同于 `!css !image`）。
+    - 警告：对于表示_或者_ 的表达式，(`!`) 这个操作符只表示与整个 _或者_ 表达式最后结果相反的意思。
+- 如要显示后台请求，可以使用 `bts` 这个特殊的关键字，更严格的还可以使用 `|bts`。
 
-Examples:
+请看下面一些例子：
 
-- `!|-- facebook`: show only non-blocked entries with the string `facebook` in it.
-- `|xhr google`: show only entries of type `XMLHttpRequest` with the work `google` in it.
-- `!|image !|css`: show only entries which are not of type `image`, neither `css`.
+- `!|-- facebook`：只显示包含 `facebook` 字符串的非屏蔽条目。
+- `|xhr google`：只显示包含 `google` 字符串的 `XMLHttpRequest` 类型条目。
+- `!|image !|css`：只显示既不是 `image` 类型，也不是 `css` 类型的条目。
 
 #### 最大条目数
 
 ![图 9](https://cloud.githubusercontent.com/assets/585534/8035568/aecf93d0-0dbf-11e5-8435-75960644c0c9.png)
 
-This is the maximum number of entries allowed in the logger. When the maximum is reached, the oldest entries at the bottom will be removed to make place to newest entries at the top.
+上面的数字是网络请求记录台所允许记录的最大条目数。一旦超过最大值，底部最早生成的记录会被清除，把空间腾给最上方新增的记录。
 
-This is useful to be sure the logger does not unduly consume a huge amount of memory if left open for long period of time. Usually, the most recent entries are the ones of interest. When this value is not set, there is a built-in limit of 5,000 entries.
+这么做有助于避免记录台打开时间过长而占用大量内存。通常最近的记录是最受关注的。如果未设置该值，则最多支持显示 5,000 条记录。
 
 #### 打开特定页面的弹出界面
 
