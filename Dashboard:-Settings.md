@@ -1,16 +1,16 @@
-![Figure 1](https://cloud.githubusercontent.com/assets/585534/8024482/4c6f01b0-0d03-11e5-942c-64fe9e2a3686.png)
+![图 1](https://cloud.githubusercontent.com/assets/585534/8024482/4c6f01b0-0d03-11e5-942c-64fe9e2a3686.png)
 
-### Below more details for the non-self-explanatory items
+### 一些没有额外解释的选项的说明
 
-#### Make use of context menu where appropriate
+#### 加入右键菜单
 
 If checked, this gives permission for uBlock to add items in the context menu which are meant to improve convenience. Currently, only one item is added to the context menu, _"Block element"_, which purpose is to launch the element picker in order to filter out a specific element on a page.
 
-#### Color-blind friendly
+#### 适合色盲人士
 
 Currently mostly useful for users who checked _"I am an advanced user"_ (see below).
 
-#### I am an advanced user
+#### 我是高级用户
 
 If you check this, this will enable [uBlock's dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), and the dynamic filtering pane will become available from uBlock's popup UI.
 
@@ -38,7 +38,7 @@ Checking this will prevent hyperlink auditing/beacon<sup>[1]</sup>. _Hyperlink a
 
 <sub>**[1] Important note:** _"Send beacon"_ can not be disabled in Chromium. Advanced users can filter behind-the-scene network requests, where the beacon-related network requests show up.</sub>
 
-#### Backup/restore section
+#### 备份和恢复
 
 The bottom-most section is for you to easily backup/restore/reset all settings in uBlock.
 
