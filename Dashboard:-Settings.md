@@ -4,7 +4,7 @@
 
 #### 加入右键菜单
 
-如果勾选此项，uBlock 就可以在右键菜单中添加菜单项来改善它的易用性。目前 uBlock 只添加了一个右键菜单项 -- _"屏蔽元素 "_，它的作用是打开元素选择器来隐藏页面上的特定元素。
+如果勾选此项，uBlock 就可以在右键菜单中添加菜单项来改善它的易用性。目前 uBlock 只添加了一个右键菜单项 -- _"屏蔽元素 "_，目的是打开元素选择器隐藏页面上的特定元素。
 
 #### 适合色盲人士
 
@@ -12,11 +12,11 @@
 
 #### 我是高级用户
 
-If you check this, this will enable [uBlock's dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), and the dynamic filtering pane will become available from uBlock's popup UI.
+如果勾选此项，你就可以使用 [uBlock 的动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4)，同时 uBlock 的弹出菜单会显示动态过滤的面板。
 
-Unchecking this disable dynamic filtering, and the dynamic filtering pane in the popup UI will no longer be available.
+取消勾选此项则会禁用动态过滤功能，uBlock 的弹出菜单也不再显示动态过滤面板。
 
-_Advanced user_ mode also enables the ability to filter [behind-the-scene network requests](https://github.com/gorhill/uBlock/wiki/Behind-the-scene-network-requests).
+在_高级用户_ 模式下，你还可以屏蔽[后台网络请求](https://github.com/fang5566/uBlock/wiki/%E5%90%8E%E5%8F%B0%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)。
 
 #### 禁止预读取
 
