@@ -2,7 +2,7 @@
 - [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%8F%96%E7%9A%84%E6%9D%83%E9%99%90)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
-    - [Dashboard: Settings](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings)
+    - [控制面板的"设置"版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
     - [记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
     - [URL 过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81-URL-%E8%BF%87%E6%BB%A4)
@@ -38,4 +38,4 @@
 
 </br>
 </br>
-<sup>保持和原 Wiki 同步于 20150604</sup>
+<sup>保持和原 Wiki 同步于 20150609</sup>
