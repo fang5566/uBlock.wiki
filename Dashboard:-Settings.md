@@ -4,11 +4,11 @@
 
 #### 加入右键菜单
 
-If checked, this gives permission for uBlock to add items in the context menu which are meant to improve convenience. Currently, only one item is added to the context menu, _"Block element"_, which purpose is to launch the element picker in order to filter out a specific element on a page.
+如果勾选此项，uBlock 就可以在右键菜单中添加菜单项来改善它的易用性。目前 uBlock 只添加了一个右键菜单项 -- _"屏蔽元素 "_，它的作用是打开元素选择器来隐藏页面上的特定元素。
 
 #### 适合色盲人士
 
-Currently mostly useful for users who checked _"I am an advanced user"_ (see below).
+目前适合开启了 _"我是高级用户"_（参见下方）选项的用户使用。
 
 #### 我是高级用户
 
@@ -18,7 +18,7 @@ Unchecking this disable dynamic filtering, and the dynamic filtering pane in the
 
 _Advanced user_ mode also enables the ability to filter [behind-the-scene network requests](https://github.com/gorhill/uBlock/wiki/Behind-the-scene-network-requests).
 
-#### Disable pre-fetching
+#### 禁止预读取
 
 Checking this will disable prefetching in your browser. When prefetching is enable, the browser _can_ still establish connections to remote servers even if the resource from these remote servers are meant to be blocked by uBlock.
 
@@ -32,7 +32,7 @@ Google's [_"Make webpages load faster"_](https://support.google.com/chrome/answe
 
 > If you turn this setting on in Chrome, websites (and any of their embedded resources) that are prerendered or prefetched may set and read their own cookies as if you had visited them before -- even if you don’t visit the prerendered or prefetched pages after all.
 
-#### Disable hyperlink auditing/beacon
+#### 禁止 hyperlink auditing/beacon
 
 Checking this will prevent hyperlink auditing/beacon<sup>[1]</sup>. _Hyperlink auditing_ and _Send beacon_ are best summarized as "phone home" features (or even "phone anywhere"). The details are well explained [here](http://www.wilderssecurity.com/threads/hyperlink-auditing-aka-a-ping-and-beacon-aka-navigator-sendbeacon.364904/).
 
@@ -40,6 +40,6 @@ Checking this will prevent hyperlink auditing/beacon<sup>[1]</sup>. _Hyperlink a
 
 #### 备份和恢复
 
-The bottom-most section is for you to easily backup/restore/reset all settings in uBlock.
+最下面这部分是方便你备份、恢复和重置所有 uBlock 的设置。
 
-It is suggested you backup all your settings regularly.
+建议你定期备份所有 uBlock 的设置。
