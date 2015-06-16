@@ -1,6 +1,10 @@
 收集一些我被问过的问题，有一些是我回答过的答案，还有一些是我想提供的答案。
 
-#### 能屏蔽 Youtube 的广告吗？
+#### 有什么样式能改善用户界面，提高它的使用性？
+
+Yes, it is called [uBlock Deluxe](https://github.com/Gitoffthelawn/uBlock-Deluxe).  It is a pure UI overlay which does not impact the uBlock Origin filtering engine, so there is no harm in trying it.  To use it, install uBlock Origin, and then follow the instructions on the [uBlock Deluxe github repository](https://github.com/Gitoffthelawn/uBlock-Deluxe) to add the UI enhancement overlay.
+
+#### uBlock Origin 能屏蔽 Youtube 的广告吗？
 
 因为 EasyList 目前有这样的规则，所以没错，我们能屏蔽 Youtube 的广告。
 
@@ -24,7 +28,7 @@
 
 #### uBlock 的规则列表多久更新一次？
 
-目前来说，一份规则列表在四天后就认为是“过时了”。
+这取决于过滤规则列表。目前来说，一份规则列表在四到六天后就认为是“过时了”。
 
 #### 怎么才能显示 Google 的文字广告？
 
@@ -34,7 +38,7 @@
 
 如果是你，只要将 `google.ca` 替换为你要的 Google 搜索域名。
 
-在 uBlock 控制面板的_白名单_ 标签页下就是白名单，它可以用来完全禁用 uBlock。
+在 uBlock 控制面板的_白名单_ 标签页下就是白名单，它可以用来在这些主机上完全禁用 uBlock。
 
 #### 貌似网页只剩下文字了
 
