@@ -16,7 +16,7 @@
 
 如果你开启了 EasyList，uBlock 就会屏蔽 Google 搜索结果中的广告。
 
-如果你在 uBlock 控制面板的_"自定义规则 "_ 页面中添加了无效的修饰规则，它会破坏了整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
+如果你在 uBlock 控制面板的_"自定义规则 "_ 页面中添加了无效的修饰规则，它会破坏整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
 
 #### 有考虑推出 Firefox 的稳定版吗？
 
@@ -28,7 +28,7 @@
 
 #### uBlock 的规则列表多久更新一次？
 
-这取决于过滤规则列表。目前来说，一份规则列表在四到六天后就认为是“过时了”。
+这取决于过滤规则列表。目前来说，一份规则列表在四到六天后就认为是“过时”了。
 
 #### 怎么才能显示 Google 的文字广告？
 
@@ -80,4 +80,4 @@
 - 我是一名 Firefox/NoScript 用户
 - 其他用户是 Chromium/ABP
 - 担心 Chromium 用户不能防止 `iframe` 随意加载（相对于 Firefox/NoScript）
-- 快速地查看了 Chrome 的 API [并自制了](https://news.ycombinator.com/item?id=6871331) 一个粗制的 `iframe` 拦截器
+- 快速地查看了 Chrome 的 API [并自制了](https://news.ycombinator.com/item?id=6871331) 一个简陋的 `iframe` 拦截器
