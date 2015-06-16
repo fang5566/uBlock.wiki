@@ -6,6 +6,7 @@
     - [记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
     - [URL 过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81-URL-%E8%BF%87%E6%BB%A4)
+- [疑难解答](https://github.com/fang5566/uBlock/wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E6%A6%82%E8%A7%88)
     - [uBlock 网络过滤引擎详细说明](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E)
@@ -38,4 +39,4 @@
 
 </br>
 </br>
-<sup>保持和原 Wiki 同步于 20150609</sup>
+<sup>保持和原 Wiki 同步于 20150616</sup>
