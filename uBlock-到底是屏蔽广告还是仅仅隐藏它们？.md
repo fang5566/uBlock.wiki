@@ -28,13 +28,13 @@ uBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filte
 
 uBlock 也支持解析和应用 hosts 文件，而这点 ABP 是做不到的。所有 hosts 文件中的条目都会被解析为网络规则，这就意味着网页不会从 hosts 文件中的远端服务器获取任何资源，甚至不会尝试建立连接。
 
-![uBlock blocks reliably](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/ublock-blocks.gif)<br><sup>已屏蔽的网络请求被被扼杀在萌芽状态。</sup>
+![uBlock blocks reliably](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/ublock-blocks.gif)<br><sup>已屏蔽的网络请求被扼杀在萌芽状态。</sup>
 
 #### 修饰规则
 
 **简答：** 用来隐藏资源，根据修饰规则的类型不同，实现方式也有所不同。
 
-修饰规则的作用是移除网页上的 DOM 元素。在保护隐私方面它没什么价值，它基本上是用来移除无用的内容来让网页更美观，而这些内容通常无法用网络规则来屏蔽。就像 ABP 一样，uBlock 会根据匹配的修饰规则隐藏网页上的 DOM 元素。不过，uBlock 使用一种与其他“大牌”过滤扩展[有所不同](https://github.com/fang5566/uBlock/wiki/uBlock-0.4.0.0-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%EF%BC%8C%E5%BC%95%E5%85%A5%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99)的方式隐藏 DOM 元素。
+修饰规则的作用是移除网页上的 DOM 元素。在保护隐私方面它没什么价值，它基本上是用来移除无用的内容使网页更美观，而这些内容通常无法用网络规则来屏蔽。就像 ABP 一样，uBlock 会根据匹配的修饰规则隐藏网页上的 DOM 元素。不过，uBlock 使用一种与其他“大牌”过滤扩展[有所不同](https://github.com/fang5566/uBlock/wiki/uBlock-0.4.0.0-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%EF%BC%8C%E5%BC%95%E5%85%A5%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99)的方式隐藏 DOM 元素。
 
 不同类型的修饰规则实现方式也有所不同：
 
