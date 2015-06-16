@@ -14,6 +14,7 @@ uBlock 的真/假 fork 版本被发现只是一个时间问题。截至目前我
     - 于 2015 年 4 月 20 日将名字从 "AdBlock Plus Free" 改为 "adBlock Extension by Goldbar"。
     - 译注：似乎已从商店移除。
 - [Madblock Ad Blocker](https://chrome.google.com/webstore/detail/madblock-ad-blocker/lhbfhcbgmodeoikiccebpomdmkcccaem) (Chrome 商店)
+    
     -“山寨”的（我确信是从 0.9.8.6 版本“山寨”来的）。
     - 有提到："基于开源项目 uBlock"。
     - 所链接到的 `http://madblock.org` 这个域名似乎已经失效了。
