@@ -1,8 +1,8 @@
 收集一些我被问过的问题，有一些是我回答过的答案，还有一些是我想提供的答案。
 
-#### 有什么样式能改善用户界面，提高它的使用性？
+#### 有什么样式能改善用户界面提高它的使用性吗？
 
-Yes, it is called [uBlock Deluxe](https://github.com/Gitoffthelawn/uBlock-Deluxe).  It is a pure UI overlay which does not impact the uBlock Origin filtering engine, so there is no harm in trying it.  To use it, install uBlock Origin, and then follow the instructions on the [uBlock Deluxe github repository](https://github.com/Gitoffthelawn/uBlock-Deluxe) to add the UI enhancement overlay.
+有的，它叫 [uBlock Deluxe](https://github.com/Gitoffthelawn/uBlock-Deluxe)。它纯粹只是一个叠加在用户界面上的样式，对 uBlock Origin 的过滤引擎没任何影响，所以尝试一下没什么坏处。使用时先安装好 uBlock Origin，然后按照 [uBlock Deluxe 的 github 库](https://github.com/Gitoffthelawn/uBlock-Deluxe)里提供的步骤添加这个增强用户界面的样式。
 
 #### uBlock Origin 能屏蔽 Youtube 的广告吗？
 
