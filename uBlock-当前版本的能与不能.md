@@ -5,7 +5,7 @@
 #### "高内存占用实际上不是 ABP 的错，ABP 得解析 _EasyList_ 所有 40,000 多行规则。"
 
 uBlock 默认也开启了 _EasyList_、_EasyPrivacy_、_Malware domains_、和 _Peter Lowes's Ad server_ 规则列表，但消耗的内存仅有 
- [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，而 ABP 本就比 
+ [Adblock Plus](https://adblockplus.org/) ("ABP") 的一半，而 ABP 又比 
 [AdBlock](https://getadblock.com/) 要高效许多，至少我在基于 Chromium 的浏览器里测出来是这样的。
 
 #### "uBlock 拥有 ABP 的所有特性！"
