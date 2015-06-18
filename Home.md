@@ -32,7 +32,7 @@
 - [uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](/fang5566/uBlock/wiki/uBlock-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83)
 - [gorhill 用的过滤规则列表](https://github.com/fang5566/uBlock/wiki/gorhill-%E7%94%A8%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)
 - [关于"那个扩展显示的屏蔽内容更多！"的说法](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%22%E9%82%A3%E4%B8%AA%E6%89%A9%E5%B1%95%E6%98%BE%E7%A4%BA%E7%9A%84%E5%B1%8F%E8%94%BD%E5%86%85%E5%AE%B9%E6%9B%B4%E5%A4%9A%EF%BC%81%22%E7%9A%84%E8%AF%B4%E6%B3%95)
-- [通过不同视频来并排比较复杂网页的载入速度](/fang5566/uBlock/wiki/%E9%80%9A%E8%BF%87%E4%B8%8D%E5%90%8C%E8%A7%86%E9%A2%91%E6%9D%A5%E5%B9%B6%E6%8E%92%E6%AF%94%E8%BE%83%E5%A4%8D%E6%9D%82%E7%BD%91%E9%A1%B5%E7%9A%84%E8%BD%BD%E5%85%A5%E9%80%9F%E5%BA%A6)
+- [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/%E9%80%9A%E8%BF%87%E4%B8%8D%E5%90%8C%E8%A7%86%E9%A2%91%E5%B9%B6%E6%8E%92%E6%AF%94%E8%BE%83%E5%A4%8D%E6%9D%82%E7%BD%91%E9%A1%B5%E7%9A%84%E8%BD%BD%E5%85%A5%E9%80%9F%E5%BA%A6)
 - [uBlock 当前版本的能与不能](/fang5566/uBlock/wiki/uBlock-%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC%E7%9A%84%E8%83%BD%E4%B8%8E%E4%B8%8D%E8%83%BD)
 - [uBlock 的真假 fork 版本](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%9C%9F%E5%81%87-fork-%E7%89%88%E6%9C%AC)
 - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E4%B8%8D%E6%8E%A5%E5%8F%97%E6%8D%90%E5%8A%A9%EF%BC%9F)
