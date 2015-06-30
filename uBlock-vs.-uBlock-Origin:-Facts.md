@@ -1,10 +1,10 @@
-[Under construction]
+[文章完善中]
 
-#### Chris Aljoudi is "the creator of uBlock"
+#### Chris Aljoudi 是 "uBlock 的原作者"
 
-Instances: [here](https://twitter.com/thenickde/status/614503721590898688).
+例证：[这里](https://twitter.com/thenickde/status/614503721590898688)。
 
-Completely false.
+完全不对。
 
 [Chris Aljoudi](https://github.com/chrisaljoudi) was [one of the lesser contributors](https://github.com/gorhill/uBlock/graphs/contributors) when he was handed over **maintainership** on April 1st:
 
@@ -16,21 +16,21 @@ Since being handed over the project, his _own_ uBlock work has _mostly_ consiste
 
 So to call him the "creator of uBlock" is a quite low blow to those who actually did all the real hard work to make uBlock what it is today.
 
-#### "Raymond Hill [left] the project only to come back about a week later"
+#### "Raymond Hill 离开了项目，大约一周后就又跑回来了"
 
-Instances: [here](http://ubuntuforums.org/showthread.php?t=2284427).
+例证：[这里](http://ubuntuforums.org/showthread.php?t=2284427)。
 
-Completely false.
+完全不对。
 
 I handed over **maintainership**, upon which I _immediately_ created a fork of my own project so that I could continue to work in a more quiet environment -- as my own time had become dedicated to answer spurious issues on GitHub.
 
 See my [commit history](https://github.com/gorhill/uBlock/commits/master): at no point did I stop working on uBlock. And as far as I am concerned, this worked, as I finally could immediately find the time to do actual code and work to finally resolve [long](https://github.com/gorhill/uBlock/issues/58) [standing](https://github.com/chrisaljoudi/uBlock/issues/68) [issues](https://github.com/chrisaljoudi/uBlock/issues/308), while bringing in new features. See [release history](https://github.com/gorhill/uBlock/releases) for details (the fork occurred right before 0.9.3.0).
 
-#### uBlock is the main branch, uBlock Origin is just bug fixes
+#### uBlock 才是主分支，uBlock Origin 只是修复了些 bug
 
-Instances: [so many...]
+例证：[太多了...]
 
-Completely false.
+完全不对。
 
 Compare release history of both projects:
 - [uBlock](https://github.com/chrisaljoudi/uBlock/releases)
@@ -38,11 +38,11 @@ Compare release history of both projects:
 
 [TODO: lists the major differences as of now]
 
-#### uBlock Origin "is more chrome focused"
+#### uBlock Origin "更专注 chrome 版本的开发"
 
-Instances: [here](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/722444/) [I've seen more, will add them]
+例证：[这里](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/722444/) [还有更多，我稍后添加]
 
-Completely false.
+完全不对。
 
 I don't shy away at [working on the Firefox code base](https://github.com/gorhill/uBlock/commits/master/platform/firefox) (including refactoring where needed):
 - [987a8d2b644ea445a0d64e78d7c2ab9c4d5da989](https://github.com/gorhill/uBlock/commit/987a8d2b644ea445a0d64e78d7c2ab9c4d5da989)
