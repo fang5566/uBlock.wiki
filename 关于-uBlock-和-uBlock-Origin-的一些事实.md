@@ -70,9 +70,9 @@ uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。�
 
 完全不对。
 
-I handed over **maintainership**, upon which I _immediately_ created a fork of my own project so that I could continue to work in a more quiet environment -- as my own time had become dedicated to answer spurious issues on GitHub.
+在我转移了**所有权**之后我_马上_ 又重新 fork 了项目，为的是能够在一个更安静的环境里继续工作，不必把全部时间花在回答 Github 里大量非我所意的 issue。
 
-See my [commit history](https://github.com/gorhill/uBlock/commits/master): at no point did I stop working on uBlock. And as far as I am concerned, this worked, as I finally could immediately find the time to do actual code and work to finally resolve [long](https://github.com/gorhill/uBlock/issues/58) [standing](https://github.com/chrisaljoudi/uBlock/issues/68) [issues](https://github.com/chrisaljoudi/uBlock/issues/308), while bringing in new features. See [release history](https://github.com/gorhill/uBlock/releases) for details (the fork occurred right before 0.9.3.0).
+看看我 [commit 的历史](https://github.com/gorhill/uBlock/commits/master)就知道我从没停止 uBlock 的开发。而且就我个人而言，我最后也能够马上找出时间进行实际的代码开发解决[长期](https://github.com/gorhill/uBlock/issues/58)[遗留](https://github.com/chrisaljoudi/uBlock/issues/68)的 [issues](https://github.com/chrisaljoudi/uBlock/issues/308)，并带来新特性。具体参见[我的发布历史](https://github.com/gorhill/uBlock/releases)（0.9.3.0 以后的 fork 版本）。
 
 #### uBlock Origin "更专注 chrome 版本的开发"
 
