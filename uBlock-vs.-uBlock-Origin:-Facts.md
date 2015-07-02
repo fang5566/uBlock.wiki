@@ -1,8 +1,56 @@
 [文章完善中]
 
+#### uBlock 才是主分支，uBlock Origin 只是修复了些 bug
+
+证据：[太多了...]
+
+完全不对。
+
+两个项目各自的发布历史：
+- [uBlock](https://github.com/chrisaljoudi/uBlock/releases)
+- [uBlock Origin](https://github.com/gorhill/uBlock/releases)
+
+Summary ([as per Wikipedia](https://en.wikipedia.org/wiki/UBlock)):
+
+| uBlock | uBlock Origin |
+|--------|---------------|
+| | manual editing of per-site switches |
+| | [per-site cosmetic filtering switch](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-cosmetic-filtering) |
+| [cosmetic filtering thru Inspector (FF)](https://github.com/chrisaljoudi/uBlock/issues/1211#issuecomment-91652206) | |
+| [UI changes](https://github.com/chrisaljoudi/uBlock/releases/tag/0.9.3.5) | |
+| [elimination of font based icons](https://github.com/chrisaljoudi/uBlock/issues/1181) | |
+| [~~per-site switches~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
+| [~~strict blocking~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
+| | [color-blind mode](https://github.com/chrisaljoudi/uBlock/issues/467#issuecomment-95177219) |
+| | [unified logger](https://github.com/gorhill/uBlock/wiki/The-logger) |
+| | cosmetic filters in request logger |
+| [toolbar support for legacy Firefox](https://github.com/chrisaljoudi/uBlock/pull/1321) | |
+| [inline-script blocking for Safari](https://github.com/chrisaljoudi/uBlock/commit/82118cb075732549289d3accb8cf3ea6d9f9d9fc) | |
+| cosmetic filters in request logger | |
+| | [dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering) |
+| [network filtering thru Inspector (FF)](https://github.com/chrisaljoudi/uBlock/pull/1324) |
+| | [privacy: block browser pre-fetching](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#disable-pre-fetching) |
+| | [privacy: block hyperlink auditing/beacon](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#disable-hyperlink-auditingbeacon) |
+| | [create static filters thru logger](https://github.com/gorhill/uBlock/wiki/The-logger#static-network-filters) |
+| | [per-site switch to disable remote fonts](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-remote-fonts) |
+| | [filter list identification for static filters](https://github.com/gorhill/uBlock/wiki/The-logger#finding-from-which-lists-a-static-filter-originates) |
+| | [toolbar support for legacy Firefox](https://github.com/gorhill/uBlock/issues/264)  |
+
+#### "uBlock Origin is more efficient than uBlock" or "uBlock is more efficient than uBlock Origin"
+
+证据：[I see this once in a while]
+
+Nonsense.
+
+What makes uBlock efficient is the core filtering engine, which is composed of many parts. The filtering engine was mature at the time of the fork, and aside [some refactoring in uBlock Origin](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441) to fix [issue #58](https://github.com/gorhill/uBlock/issues/58) and [issue #59](https://github.com/gorhill/uBlock/issues/59), the core filtering engine is essentially the same in both branches, i.e. virtually same performance.
+
+- [uBlock: `static-net-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/static-net-filtering.js) vs [uBlock Origin `static-net-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/static-net-filtering.js)
+- [uBlock: `cosmetic-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/cosmetic-filtering.js) vs [uBlock Origin `cosmetic-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/cosmetic-filtering.js)
+- [uBlock: `contentscript-end.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/contentscript-end.js) vs [uBlock Origin `contentscript-end.js`](https://github.com/gorhill/uBlock/commits/master/src/js/contentscript-end.js)
+
 #### Chris Aljoudi 是 "uBlock 的原作者"
 
-例证：[这里](https://twitter.com/thenickde/status/614503721590898688)。
+证据：[这里](https://twitter.com/thenickde/status/614503721590898688)。
 
 完全不对。
 
@@ -18,7 +66,7 @@ So to call him the "creator of uBlock" is a quite low blow to those who actually
 
 #### "Raymond Hill 离开了项目，大约一周后就又跑回来了"
 
-例证：[这里](http://ubuntuforums.org/showthread.php?t=2284427)。
+证据：[这里](http://ubuntuforums.org/showthread.php?t=2284427)。
 
 完全不对。
 
@@ -26,21 +74,9 @@ I handed over **maintainership**, upon which I _immediately_ created a fork of m
 
 See my [commit history](https://github.com/gorhill/uBlock/commits/master): at no point did I stop working on uBlock. And as far as I am concerned, this worked, as I finally could immediately find the time to do actual code and work to finally resolve [long](https://github.com/gorhill/uBlock/issues/58) [standing](https://github.com/chrisaljoudi/uBlock/issues/68) [issues](https://github.com/chrisaljoudi/uBlock/issues/308), while bringing in new features. See [release history](https://github.com/gorhill/uBlock/releases) for details (the fork occurred right before 0.9.3.0).
 
-#### uBlock 才是主分支，uBlock Origin 只是修复了些 bug
-
-例证：[太多了...]
-
-完全不对。
-
-Compare release history of both projects:
-- [uBlock](https://github.com/chrisaljoudi/uBlock/releases)
-- [uBlock Origin](https://github.com/gorhill/uBlock/releases)
-
-[TODO: lists the major differences as of now]
-
 #### uBlock Origin "更专注 chrome 版本的开发"
 
-例证：[这里](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/722444/) [还有更多，我稍后添加]
+证据：[这里](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/722444/) [还有更多，我稍后添加]
 
 完全不对。
 
