@@ -36,7 +36,7 @@
 | | [查找静态规则所属的规则列表](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0#%E6%9F%A5%E6%89%BE%E9%9D%99%E6%80%81%E8%A7%84%E5%88%99%E6%89%80%E5%B1%9E%E7%9A%84%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8) |
 | | [对老版本 Firefox 添加工具栏支持](https://github.com/gorhill/uBlock/issues/264)  |
 
-#### "uBlock Origin 比 uBlock 更高效" or "uBlock 比 uBlock Origin 更高效"
+#### "uBlock Origin 比 uBlock 更高效"或 "uBlock 比 uBlock Origin 更高效"
 
 证据：[我以前见过此说法]
 
@@ -54,15 +54,15 @@ uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。�
 
 完全不对。
 
-[Chris Aljoudi](https://github.com/chrisaljoudi) was [one of the lesser contributors](https://github.com/gorhill/uBlock/graphs/contributors) when he was handed over **maintainership** on April 1st:
+在 [Chris Aljoudi](https://github.com/chrisaljoudi) 于 4 月 1 日**接手**时他还是一名[较次要的贡献者](https://github.com/gorhill/uBlock/graphs/contributors)：
 
 ![a](https://cloud.githubusercontent.com/assets/585534/8421391/cbd59f96-1e9b-11e5-886d-278a00a32792.png)
 
-Before being handed over **maintainership**, he was taking care to further develop the Safari port of uBlock, which was first [brought entirely](https://github.com/gorhill/uBlock/commits/master/platform/safari?page=3) to [life originally](https://github.com/gorhill/uBlock/commits/98464a56fe4fa2a28372018640d648a1f772ea36/meta/safariextz) by another developer, [Deathamns](https://github.com/Deathamns).
+在**接手**以前，他一直致力于进一步开发 Safari 版本的 uBlock，此版本[最初](https://github.com/gorhill/uBlock/commits/98464a56fe4fa2a28372018640d648a1f772ea36/meta/safariextz)是由另一名开发者 [Deathamns](https://github.com/Deathamns) [实现](https://github.com/gorhill/uBlock/commits/master/platform/safari?page=3)的。
 
-Since being handed over the project, his _own_ uBlock work has _mostly_ consisted of [re-skinning uBlock](https://github.com/chrisaljoudi/uBlock/releases).
+在接管项目以后，他_自己_ 所做的_绝大部分_ 工作只是[重新修改 uBlock 的外观](https://github.com/chrisaljoudi/uBlock/releases)而已。
 
-So to call him the "creator of uBlock" is a quite low blow to those who actually did all the real hard work to make uBlock what it is today.
+所以称他为" uBlock 的原作者" 对那些真抓实干让 uBlock 有今日成就的人来说是一个不小的打击。
 
 #### "Raymond Hill 离开了项目，大约一周后就又跑回来了"
 
