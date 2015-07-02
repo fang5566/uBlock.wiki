@@ -36,13 +36,13 @@
 | | [查找静态规则所属的规则列表](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0#%E6%9F%A5%E6%89%BE%E9%9D%99%E6%80%81%E8%A7%84%E5%88%99%E6%89%80%E5%B1%9E%E7%9A%84%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8) |
 | | [对老版本 Firefox 添加工具栏支持](https://github.com/gorhill/uBlock/issues/264)  |
 
-#### "uBlock Origin is more efficient than uBlock" or "uBlock is more efficient than uBlock Origin"
+#### "uBlock Origin 比 uBlock 更高效" or "uBlock 比 uBlock Origin 更高效"
 
-证据：[I see this once in a while]
+证据：[我以前见过此说法]
 
-Nonsense.
+毫无意义。
 
-What makes uBlock efficient is the core filtering engine, which is composed of many parts. The filtering engine was mature at the time of the fork, and aside [some refactoring in uBlock Origin](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441) to fix [issue #58](https://github.com/gorhill/uBlock/issues/58) and [issue #59](https://github.com/gorhill/uBlock/issues/59), the core filtering engine is essentially the same in both branches, i.e. virtually same performance.
+uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。它在 fork 的时候业已成熟，并且在修复 [issue #58](https://github.com/gorhill/uBlock/issues/58) 和 [issue #59](https://github.com/gorhill/uBlock/issues/59) 过程中[代码得到 uBlock Origin 的重构](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441)。所以这两个分支的核心过滤引擎基本上是一样的，即拥有几乎相同的性能。
 
 - [uBlock: `static-net-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/static-net-filtering.js) vs [uBlock Origin `static-net-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/static-net-filtering.js)
 - [uBlock: `cosmetic-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/cosmetic-filtering.js) vs [uBlock Origin `cosmetic-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/cosmetic-filtering.js)
@@ -80,7 +80,7 @@ See my [commit history](https://github.com/gorhill/uBlock/commits/master): at no
 
 完全不对。
 
-I don't shy away at [working on the Firefox code base](https://github.com/gorhill/uBlock/commits/master/platform/firefox) (including refactoring where needed):
+我并不回避[开发 Firefox 用的代码](https://github.com/gorhill/uBlock/commits/master/platform/firefox)（包括重构有需要的代码）：
 - [987a8d2b644ea445a0d64e78d7c2ab9c4d5da989](https://github.com/gorhill/uBlock/commit/987a8d2b644ea445a0d64e78d7c2ab9c4d5da989)
 - [b084d796b50a4c5f930e5fbf9217a49322687c9e](https://github.com/gorhill/uBlock/commit/b084d796b50a4c5f930e5fbf9217a49322687c9e), [6470216530548cd3dfecdce7d9aa94816d10d863](https://github.com/gorhill/uBlock/commit/6470216530548cd3dfecdce7d9aa94816d10d863)
 - [53fc1063f9281ebbe6d5c5c50ef6ba37bb22ffe9](https://github.com/gorhill/uBlock/commit/53fc1063f9281ebbe6d5c5c50ef6ba37bb22ffe9), [c285ace7d84115fdcac3e2b6009a481e4dc34b91](https://github.com/gorhill/uBlock/commit/c285ace7d84115fdcac3e2b6009a481e4dc34b91)
