@@ -10,31 +10,31 @@
 - [uBlock](https://github.com/chrisaljoudi/uBlock/releases)
 - [uBlock Origin](https://github.com/gorhill/uBlock/releases)
 
-Summary ([as per Wikipedia](https://en.wikipedia.org/wiki/UBlock)):
+摘要（[来自维基百科](https://en.wikipedia.org/wiki/UBlock)）：
 
 | uBlock | uBlock Origin |
 |--------|---------------|
-| | manual editing of per-site switches |
-| | [per-site cosmetic filtering switch](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-cosmetic-filtering) |
-| [cosmetic filtering thru Inspector (FF)](https://github.com/chrisaljoudi/uBlock/issues/1211#issuecomment-91652206) | |
-| [UI changes](https://github.com/chrisaljoudi/uBlock/releases/tag/0.9.3.5) | |
-| [elimination of font based icons](https://github.com/chrisaljoudi/uBlock/issues/1181) | |
-| [~~per-site switches~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
-| [~~strict blocking~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
-| | [color-blind mode](https://github.com/chrisaljoudi/uBlock/issues/467#issuecomment-95177219) |
-| | [unified logger](https://github.com/gorhill/uBlock/wiki/The-logger) |
-| | cosmetic filters in request logger |
-| [toolbar support for legacy Firefox](https://github.com/chrisaljoudi/uBlock/pull/1321) | |
-| [inline-script blocking for Safari](https://github.com/chrisaljoudi/uBlock/commit/82118cb075732549289d3accb8cf3ea6d9f9d9fc) | |
-| cosmetic filters in request logger | |
-| | [dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering) |
-| [network filtering thru Inspector (FF)](https://github.com/chrisaljoudi/uBlock/pull/1324) |
-| | [privacy: block browser pre-fetching](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#disable-pre-fetching) |
-| | [privacy: block hyperlink auditing/beacon](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#disable-hyperlink-auditingbeacon) |
-| | [create static filters thru logger](https://github.com/gorhill/uBlock/wiki/The-logger#static-network-filters) |
-| | [per-site switch to disable remote fonts](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-remote-fonts) |
-| | [filter list identification for static filters](https://github.com/gorhill/uBlock/wiki/The-logger#finding-from-which-lists-a-static-filter-originates) |
-| | [toolbar support for legacy Firefox](https://github.com/gorhill/uBlock/issues/264)  |
+| | 手动编辑基于站点的开关 |
+| | [基于站点的修饰规则开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E7%A6%81%E6%AD%A2%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99%E7%94%9F%E6%95%88) |
+| [通过 FF 的查看器添加修饰规则](https://github.com/chrisaljoudi/uBlock/issues/1211#issuecomment-91652206) | |
+| [修改用户界面](https://github.com/chrisaljoudi/uBlock/releases/tag/0.9.3.5) | |
+| [去除字体图标](https://github.com/chrisaljoudi/uBlock/issues/1181) | |
+| [~~基于站点的开关~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
+| [~~严格屏蔽~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
+| | [适合色盲用户的模式](https://github.com/chrisaljoudi/uBlock/issues/467#issuecomment-95177219) |
+| | [统一的记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0) |
+| | 在记录台显示修饰规则 |
+| [对老版本 Firefox 添加工具栏支持](https://github.com/chrisaljoudi/uBlock/pull/1321) | |
+| [支持在 Safari 里屏蔽内联脚本](https://github.com/chrisaljoudi/uBlock/commit/82118cb075732549289d3accb8cf3ea6d9f9d9fc) | |
+| 在记录台显示修饰规则 | |
+| | [动态 URL 过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81-URL-%E8%BF%87%E6%BB%A4) |
+| [通过 FF 的查看器添加网络规则](https://github.com/chrisaljoudi/uBlock/pull/1324) |
+| | [保护隐私，禁止浏览器预读取](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97#%E7%A6%81%E6%AD%A2%E9%A2%84%E8%AF%BB%E5%8F%96) |
+| | [保护隐私，禁止超链接回传](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97#%E7%A6%81%E6%AD%A2-hyperlink-auditingbeacon%E8%B6%85%E9%93%BE%E6%8E%A5%E5%9B%9E%E4%BC%A0) |
+| | [通过记录台创建静态规则](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0#%E9%9D%99%E6%80%81%E7%BD%91%E7%BB%9C%E8%A7%84%E5%88%99) |
+| | [基于站点的禁止远程字体开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E7%A6%81%E6%AD%A2%E8%BF%9C%E7%A8%8B%E5%AD%97%E4%BD%93) |
+| | [查找静态规则所属的规则列表](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0#%E6%9F%A5%E6%89%BE%E9%9D%99%E6%80%81%E8%A7%84%E5%88%99%E6%89%80%E5%B1%9E%E7%9A%84%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8) |
+| | [对老版本 Firefox 添加工具栏支持](https://github.com/gorhill/uBlock/issues/264)  |
 
 #### "uBlock Origin is more efficient than uBlock" or "uBlock is more efficient than uBlock Origin"
 
