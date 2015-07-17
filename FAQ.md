@@ -18,7 +18,7 @@
 
 #### 怎么才能在不禁用 uBlock 的情况下显示 Google 的搜索广告？
 
-只要在搜索结果页面[关闭修饰规则的开关](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-cosmetic-filtering)就可以了。这样 Google 搜索结果页面的修饰规则就全都被禁用了。
+只要在搜索结果页面[关闭修饰规则的开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E7%A6%81%E6%AD%A2%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99%E7%94%9F%E6%95%88)就可以了。这样 Google 搜索结果页面的修饰规则就全都被禁用了。
 
 #### 貌似网页只剩下文字了
 
