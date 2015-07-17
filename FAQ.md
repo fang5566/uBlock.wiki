@@ -1,9 +1,5 @@
 收集一些我被问过的问题，有一些是我回答过的答案，还有一些是我想提供的答案。
 
-#### 有什么样式能改善用户界面提高它的使用性吗？
-
-有的，它叫 [uBlock Deluxe](https://github.com/Gitoffthelawn/uBlock-Deluxe)。它纯粹只是一个叠加在用户界面上的样式，对 uBlock Origin 的过滤引擎没任何影响，所以尝试一下没什么坏处。使用时先安装好 uBlock Origin，然后根据 [uBlock Deluxe 的 github 库](https://github.com/Gitoffthelawn/uBlock-Deluxe)提供的步骤添加这个增强用户界面的样式。
-
 #### uBlock Origin 能屏蔽 Youtube 的广告吗？
 
 因为 EasyList 目前有这样的规则，所以没错，我们能屏蔽 Youtube 的广告。
@@ -12,33 +8,17 @@
 
 这完全取决于你使用哪些过滤规则列表，以及是否使用 uBlock 的动态过滤功能。我有针对屏蔽效率进行过基准测试，它或许有助于你判断是否要安装其他过滤工具作为 uBlock 的补充，或卸载其他工具并继续设置 uBlock 以便屏蔽更多内容，具体请见：[uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83)。还有里面的[测试结果差异](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%92%8C%E5%85%B6%E4%BB%96%E5%B7%A5%E5%85%B7%E5%9C%A8%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E3%80%81%E8%B7%9F%E8%B8%AA%E8%A1%8C%E4%B8%BA%E5%92%8C%E6%81%B6%E6%84%8F%E5%9F%9F%E5%90%8D%E6%96%B9%E9%9D%A2%E7%9A%84%E6%AF%94%E8%BE%83#%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82)也对你做决定很有帮助。
 
-#### 无法屏蔽 Google 搜索的广告
-
-如果你开启了 EasyList，uBlock 就会屏蔽 Google 搜索结果中的广告。
-
-如果你在 uBlock 控制面板的_"自定义规则 "_ 版块中添加了无效的修饰规则，它会破坏整个修饰规则的功能，具体表现为 Google 搜索结果中的广告无法屏蔽。
-
-#### 有考虑推出 Firefox 的稳定版吗？
+####  Firefox 的版本稳定吗？
 
 是的。
 
-#### uBlock 和 µTorrent 有关系吗？
-
-没有。
-
 #### uBlock 的规则列表多久更新一次？
 
-这取决于过滤规则列表。目前来说，一份规则列表在四到六天后就认为是“过时”了。
+目前来说，一份规则列表在四到五天后就认为是“过时”了。
 
-#### 怎么才能显示 Google 的文字广告？
+#### 怎么才能在不禁用 uBlock 的情况下显示 Google 的搜索广告？
 
-你可以*专门* 针对 Google 搜索页面建立一份白名单，我自己是这样子的：
-
-    www.google.ca/search*
-
-如果是你，只要将 `google.ca` 替换为你要的 Google 搜索域名。
-
-在 uBlock 控制面板的_白名单_ 标签页下就是白名单，它可以用来在这些主机上完全禁用 uBlock。
+只要在搜索结果页面[关闭修饰规则的开关](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface#no-cosmetic-filtering) 就可以了。这样 Google 搜索结果页面的修饰规则就全都被禁用了。
 
 #### 貌似网页只剩下文字了
 
