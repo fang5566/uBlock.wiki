@@ -1,6 +1,7 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/%E5%85%B3%E4%BA%8E%E6%89%A9%E5%B1%95%E9%9C%80%E8%A6%81%E8%8E%B7%E5%8F%96%E7%9A%84%E6%9D%83%E9%99%90)
     - [uBlock 还值得相信吗？](https://github.com/fang5566/uBlock/wiki/uBlock-%E8%BF%98%E5%80%BC%E5%BE%97%E7%9B%B8%E4%BF%A1%E5%90%97%EF%BC%9F)
+- [隐私政策](https://github.com/fang5566/uBlock/wiki/%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - [控制面板的"设置"版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
