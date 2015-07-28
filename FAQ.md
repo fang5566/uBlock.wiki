@@ -28,6 +28,12 @@
 
 肯定会引起上述问题。
 
+#### 为什么 uBlock 会插入一个包含 "www.faceporn.net" 的 CSS 选择符？
+
+关于在部分网页插入包含 `[href^="http://www.faceporn.net/free?"]` 的 CSS 选择符，参见：Github non-issue #161, [_"Style injection?"_](https://github.com/gorhill/uBlock/issues/161)。
+
+篇幅太长不想看下去的话就记住：它是一条来自 _EasyList_ 的元素隐藏规则。
+
 #### 图标上显示的数量非常高，这不会减慢 uBlock 吗？
 
 - 在纯文本编辑器中创建一个新文件
