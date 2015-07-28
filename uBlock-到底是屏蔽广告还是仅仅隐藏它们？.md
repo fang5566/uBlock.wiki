@@ -10,7 +10,7 @@
 
 ***
 
-任何声称 uBlock 无法按照预期屏蔽网络请求的人都应该新建一个 [issue](https://github.com/gorhill/uBlock/issues) 并附带**所有**细节描述 。如果该 issue 无法得到满意处理，这些人应该向 [PRISM Break project](https://github.com/nylira/prism-break/issues) 报告他们发现的问题及证据以保证 [uBlock](https://prism-break.org/en/projects/ublock/) 从该项目中移除。
+任何声称 uBlock 无法按照预期屏蔽网络请求的人都应该新建一个 [issue](https://github.com/gorhill/uBlock/issues) 并附带**所有**细节描述 。如果该 issue 无法得到满意处理，这些人应该向 [PRISM Break project](https://github.com/nylira/prism-break/issues) 报告他们发现的问题及证据以保证 [uBlock](https://prism-break.org/en/projects/ublock-origin/) 从该项目中移除。
 
 ***
 
