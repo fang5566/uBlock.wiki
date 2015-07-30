@@ -18,7 +18,7 @@ This mode is suitable for those who are concerned about reducing their privacy e
 ##### How to enable this mode
 
 _Settings_ pane:
-- I am an advanced user: unchecked.
+- _I am an advanced user_: unchecked.
 
 _3rd-party filters_ pane:
 - All of uBlock origin's custom filter lists: checked
