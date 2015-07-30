@@ -59,7 +59,7 @@ Browser was Chromium 64-bit, click-to-play enabled, 3rd-party cookies disallowed
 - [Sessbench parameters]()
 
 ##### No blocking
-
+```
 URLs visited:   83
 Domains (3rd party / all):  2111 / 2194
 Hosts (3rd party / all):    3233 / 3621
@@ -2285,9 +2285,10 @@ ziffstatic.com geek.com
 zlive-s3-assets.s3.amazonaws.com zyngagames.com
 zqtk.net wired.com
 zqtk.net wsj.com
+```
 
 ##### Very easy mode
-
+```
 URLs visited:   83
 Domains (3rd party / all):  1152 / 1235
 Hosts (3rd party / all):    1639 / 1980
@@ -3459,9 +3460,10 @@ ziffprod.com geek.com
 zlive-s3-assets.s3.amazonaws.com zyngagames.com
 zqtk.net wired.com
 zqtk.net wsj.com
+```
 
 ##### Easy mode
-
+```
 URLs visited:   83
 Domains (3rd party / all):  512 / 595
 Hosts (3rd party / all):    718 / 994
@@ -3972,10 +3974,10 @@ ytimg.com digitaltrends.com
 ytimg.com google.com
 ziffprod.com geek.com
 zlive-s3-assets.s3.amazonaws.com zyngagames.com
-Failed URLs:
+```
 
 ##### Medium mode
-
+```
 URLs visited:   83
 Domains (3rd party / all):  130 / 213
 Hosts (3rd party / all):    236 / 449
@@ -4110,9 +4112,10 @@ wsj.net wsj.com
 yimg.com yahoo.com
 ytimg.com google.com
 ytimg.com perezhilton.com
+```
 
 ##### Hard mode
-
+```
 URLs visited:   83
 Domains (3rd party / all):  84 / 167
 Hosts (3rd party / all):    182 / 394
@@ -4202,9 +4205,10 @@ wp.com thechive.com
 wsj.net marketwatch.com
 wsj.net wsj.com
 yimg.com yahoo.com
+```
 
 ##### Sessbench parameters
-
+```
 This was fed to sessbench:
 
 wait 15
@@ -4294,4 +4298,4 @@ http://www.smosh.com/
 http://www.xkcd.com/
 http://www.fark.com/
 http://www.theoatmeal.com/
-
+```
