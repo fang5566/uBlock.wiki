@@ -4208,9 +4208,10 @@ yimg.com yahoo.com
 ```
 
 ##### Sessbench parameters
-```
-This was fed to sessbench:
 
+This was fed to [sessbench](https://github.com/gorhill/sessbench):
+
+```
 wait 15
 repeat 2
 clear cache
