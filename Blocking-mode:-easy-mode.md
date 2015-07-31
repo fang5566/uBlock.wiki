@@ -1,12 +1,12 @@
-[Back to _Blocking mode_](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
+[返回 _Blocking mode_](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
 
 ***
 
-This is uBlock Origin's default mode.
+这是 uBlock Origin 的默认屏蔽模式。
 
-Roughly similar to using Adblock Plus with many filter lists.
+这个模式大致和开启了多个过滤规则列表的 Adblock Plus 相类似。
 
-Ads are blocked through _EasyList_ and _Peter Lowe’s Ad server list_, and privacy exposure is reduced through the use of _EasyPrivacy_. Some malware filter lists are selected by default. Also, uBlock Origin's own filter lists are selected as complement to the selected 3rd-party filter lists.
+_EasyList_ 和 _Peter Lowe’s Ad server list_ 负责屏蔽广告，_EasyPrivacy_ 则减少了隐私暴露。Some malware filter lists are selected by default. Also, uBlock Origin's own filter lists are selected as complement to the selected 3rd-party filter lists.
 
 This mode is suitable for those who are concerned about reducing their privacy exposure, but yet still prefer an install-and-forget approach.
 
