@@ -6,7 +6,7 @@
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - [控制面板的"设置"版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
     - [记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0)
-    - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
+    - [动态过滤](https://github.com/fang5566/uBlock/wiki/动态过滤)
        - [快速指南](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
        - [默认拒绝](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%EF%BC%9A%E9%BB%98%E8%AE%A4%E6%8B%92%E7%BB%9D%E6%A8%A1%E5%BC%8F)
        - [动态过滤：完全关闭 uBlock](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%EF%BC%9A%E5%AE%8C%E5%85%A8%E5%85%B3%E9%97%AD-uBlock)
@@ -16,12 +16,12 @@
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E6%A6%82%E8%A7%88)
        - [uBlock 网络过滤引擎详细说明](https://github.com/fang5566/uBlock/wiki/uBlock-%E7%BD%91%E7%BB%9C%E8%BF%87%E6%BB%A4%E5%BC%95%E6%93%8E%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E)
        - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-%E5%88%B0%E5%BA%95%E6%98%AF%E5%B1%8F%E8%94%BD%E5%B9%BF%E5%91%8A%E8%BF%98%E6%98%AF%E4%BB%85%E4%BB%85%E9%9A%90%E8%97%8F%E5%AE%83%E4%BB%AC%EF%BC%9F)
-    - [Blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
-       - [Very easy mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-very-easy-mode)
-       - [Easy mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-easy-mode) (default)
-       - [Medium mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode) (optimal for advanced users)
-       - [Hard mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-hard-mode)
-       - [Nightmare mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-nightmare-mode)
+    - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
+       - [极简模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：极简模式)
+       - [简单模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：简单模式)（默认）
+       - [中等模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)（适合高级用户使用）
+       - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
+       - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
 - [疑难解答](https://github.com/fang5566/uBlock/wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
@@ -48,4 +48,4 @@
 
 </br>
 </br>
-<sup>3b634c1</sup>
+<sup>0801</sup>
