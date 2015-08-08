@@ -1,37 +1,38 @@
-[抱歉，下面的截图是旧的]
+[Back to _Blocking mode_](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
 
 ***
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-7.png" /><br><sup>所有网站默认屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/585534/9136321/b78c227e-3ce3-11e5-9949-76e87e7e87e8.png" /><br><sup>所有网站默认屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
 
 ### 恶意域名保护
 
-URL：<http://www.riskiq.com/resources/blog/jquerycom-malware-attack-puts-privileged-enterprise-it-accounts-risk>
-
-被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 作为恶意代码，最近的例子是 [jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/) 。
-
-这个网站被攻击者盗用了，用户访问时看到的是被感染过的网页，它会促使浏览器从远端服务器下载渗透代码工具包。这种攻击手段首先是通过一个恶意的第三方 `<script>` 实现的，目的是在网页里动态创建和嵌入来自第三方的 `<iframe>`。
+被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码，最近的例子是~~[jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/)~~ [Firefox's javascript-based PDF reader](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)。
 
 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
+- [_"Firefox exploit found in the wild"_](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)
+- [_"Advert Strikes Out Via Copycat Gaming Site"_](https://blog.malwarebytes.org/malvertising-2/2015/07/advert-strikes-out-via-copycat-gaming-site/)
+- [_"Malicious advertisements served via Yahoo"_](http://blog.fox-it.com/2014/01/03/malicious-advertisements-served-via-yahoo/)
+- [_"jQuery.com Confirms Website Compromise"_](http://www.riskiq.com/blog/business/post/jquerycom-confirms-website-compromise)
 - [_"Democracy in Hong Kong Under Attack"_](http://www.volexity.com/blog/?p=33)
 - [_"Hackers compromise official PHP website, infect visitors with malware"_](http://arstechnica.com/security/2013/10/hackers-compromise-official-php-website-infect-visitors-with-malware/).
 - [_"Feds Are Suspects in New Malware That Attacks Tor Anonymity"_](http://www.wired.com/2013/08/freedom-hosting/)
 - [_"willysy.com Mass Injection ongoing, over 8 million infected pages, targets osCommerce sites"_](http://blog.armorize.com/2011/07/willysycom-mass-injection-ongoing.html)
+- [_"Firefox exploit found in the wild"_](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)
 - 诸如此类问题。
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub>volexity.com 的 <a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a> 博文。</sub><br><sup>uBlock 会显示一个提醒帮助用户屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/585534/9136475/d8ba8bf6-3ce4-11e5-807c-5346e33c971a.png" /><br><sub>volexity.com 的 <a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a> 博文。</sub><br><sup>uBlock Origin 会显示一个提醒帮助用户屏蔽第三方 &lt;iframe&gt; 标签。</sup></p>
 
-只要默认屏蔽第三方 `<iframe>` 就可以阻止被渗透。
+**只要默认屏蔽第三方 `<iframe>` 就可以阻止被渗透。**
 
-在上例中屏蔽第三方脚本的话效果会更好，这样恶意代码一开始就无法创建恶意的 `<iframe>`。但考虑到部分用户难以容忍网页受损，默认屏蔽（所有网站）第三方 `<iframe>` 其实是最好的解决办法了。
+屏蔽第三方脚本通常效果会更好，这样恶意代码一开始就会被阻止执行。但考虑到部分用户难以容忍网页受损，默认屏蔽（所有网站）第三方 `<iframe>` 标签其实是最好的解决办法了。
 
 最后，如果一个网站因为正常的第三方 `<iframe>` 被屏蔽而无法工作，你也只要一键点击就可以单独解除屏蔽：
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>所有站点默认屏蔽第三方 &lt;iframe&gt; 标签，<br><b>除了</b>当前站点（这里是指 github.com）。</sup></p>
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/585534/9136522/4455038c-3ce5-11e5-9e91-e8843f15c143.png" /><br><sup>所有站点默认屏蔽第三方 &lt;iframe&gt; 标签，<br><b>除了</b>当前站点（这里是指 github.com）。 -- <b>using a `noop` rule</b>.</sup></p>
+
+But even in this case, the best advice would be to actually find from which specific hostname iframe tags are required, and to create a *local* `noop` rule *only* for this hostname, rather than unblock all 3rd-party `iframe` tags on the site -- though this approach is better suited to advanced users.
 
 ### 跟踪保护
-
-URL：<http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block>
 
 还记得 ProPublica 网站的 [_"Meet the Online Tracking Device That is Virtually Impossible to Block"_](http://www.propublica.org/article/meet-the-online-tracking-device-that-is-virtually-impossible-to-block) 这篇文章吗？
 
