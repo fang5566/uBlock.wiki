@@ -1,4 +1,4 @@
-[Back to _Blocking mode_](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
+[返回_屏蔽模式_ 页面](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
 
 ***
 
@@ -6,7 +6,7 @@
 
 ### 恶意域名保护
 
-被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码，最近的例子是~~[jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/)~~ [Firefox's javascript-based PDF reader](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)。
+被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码，最近的例子是~~[jquery.com](http://blog.jquery.com/2014/09/24/update-on-jquery-com-compromises/)~~ [Firefox 基于 javascript 的 PDF 阅读器](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)。
 
 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 - [_"Firefox exploit found in the wild"_](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)
@@ -28,9 +28,9 @@
 
 最后，如果一个网站因为正常的第三方 `<iframe>` 被屏蔽而无法工作，你也只要一键点击就可以单独解除屏蔽：
 
-<p align="center"><img src="https://cloud.githubusercontent.com/assets/585534/9136522/4455038c-3ce5-11e5-9e91-e8843f15c143.png" /><br><sup>所有站点默认屏蔽第三方 &lt;iframe&gt; 标签，<br><b>除了</b>当前站点（这里是指 github.com）。 -- <b>using a `noop` rule</b>.</sup></p>
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/585534/9136522/4455038c-3ce5-11e5-9e91-e8843f15c143.png" /><br><sup>所有站点默认屏蔽第三方 &lt;iframe&gt; 标签，<br><b>除了针对</b>当前站点（这里是指 github.com）<b>使用一条 `noop` 规则</b>。</sup></p>
 
-But even in this case, the best advice would be to actually find from which specific hostname iframe tags are required, and to create a *local* `noop` rule *only* for this hostname, rather than unblock all 3rd-party `iframe` tags on the site -- though this approach is better suited to advanced users.
+但在此例中最好是能找出实际是哪条特定主机名需要用到 iframe 标签，然后只针对该主机名创建一条 *本地* `noop` 规则，而不是放行整个网站所有第三方 `iframe` 标签。不过这个方法更适合那些高级用户使用。
 
 ### 跟踪保护
 
