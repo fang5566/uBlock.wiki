@@ -8,11 +8,11 @@
 
 这种说法是想通过歪曲事实引起人们对 uBlock 的担忧，这类不实消息也恰巧有利于现有的广告过滤工具，甚至有利于对现有广告过滤工具的用户有兴趣的一部分人。
 
-Also another myth: I've seen in [many](https://np.reddit.com/r/AskReddit/comments/35s2je/whats_a_product_that_everybody_uses_but_nobody/cr7h8l6) [places](https://twitter.com/1v1MeInBed/status/611658444244951040) [lately](https://np.reddit.com/r/explainlikeimfive/comments/363569/eli5_how_come_adblockublock_doesnt_let_the_ad/crafo5p?context=3) [the](https://www.reddit.com/r/softwaregore/comments/3g8gg3/youtube_has_found_a_new_way_to_prevent_you_from/ctvybvc) following assertion:
+还有一则流言，是我[最近](https://np.reddit.com/r/explainlikeimfive/comments/363569/eli5_how_come_adblockublock_doesnt_let_the_ad/crafo5p?context=3)在[多](https://np.reddit.com/r/AskReddit/comments/35s2je/whats_a_product_that_everybody_uses_but_nobody/cr7h8l6)[地](https://twitter.com/1v1MeInBed/status/611658444244951040)所[看到](https://www.reddit.com/r/softwaregore/comments/3g8gg3/youtube_has_found_a_new_way_to_prevent_you_from/ctvybvc)的说法：
 
-> ublock blocks ads just like adblock plus, but triggers the ads API to think it got viewed
+> ublock 屏蔽广告的方式和 adblock plus 类似，但会触发广告的 API 让人觉得广告已经看过了。
 
-Completely false. uBlock Origin does not "trigger" any "ads API" (whatever that is). It prevents network requests from being made according to filter lists (or [dynamic filtering rules](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)) so that your browser does not connect to remote servers, period.
+完全不对。uBlock Origin 不会"触发"任何"广告的 API"（不管这是什么）。它是根据过滤规则列表或[动态过滤规则](https://github.com/fang5566/uBlock/wiki/动态过滤)来屏蔽网络请求，防止你的浏览器连接到远端服务器。
 
 ***
 
