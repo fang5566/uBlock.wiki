@@ -1,28 +1,28 @@
-Support for cloud storage started with uBlock Origin 1.1.0.0.
+uBlock Origin 从 1.1.0.0 版本开始支持云存储特性。
 
-_Cloud storage_ in uBlock Origin is supported through your browser's _sync_ feature, as in [_Firefox Sync_](https://support.mozilla.org/1/firefox/43.0a1/Linux/en-US/prefs-weave), or [Chrome browser's Google account](https://support.google.com/chrome/answer/165139), i.e. through your browser's ability to synchronize extensions settings across multiple devices.
+uBlock Origin 对_云存储_的支持是通过浏览器的_同步_功能实现的，例如使用[_Firefox 同步_](https://support.mozilla.org/1/firefox/43.0a1/Linux/en-US/prefs-weave)，或[Chrome 浏览器的 Google 帐号](https://support.google.com/chrome/answer/165139)，通过你的浏览器在多个设备之间同步扩展的设置。
 
-Using your browser's built-in sync ability means uBlock Origin does not need a remote server of its own, your browser's specific solution for syncing data will be used, assuming you enabled such feature in your browser.
+使用浏览器内建的同步功能意味着 uBlock Origin 不必自建远端服务器，只需使用浏览器指定的数据同步方案，前提是你已在浏览器里启用了这项功能。
 
-In uBlock Origin, cloud storage support must be explicitly enabled by the user, from the _Settings_ pane in the dashboard: check the _"Enable cloud storage support"_ checkbox.
+对于 uBlock Origin，用户必须自行启用云存储支持，即在控制面板的_设置_版块勾选_"启用云存储支持"_ 选项。
 
-Once you enable cloud storage support, a new UI widget will be available in the dashboard for panes which support the export/import of settings to/from cloud storage:
+一旦你启用了云存储支持，在控制面板对应的设置版块会出现一个新的用户界面，允许你从云存储导入或导出设置：
 
-![screenshot](https://cloud.githubusercontent.com/assets/585534/9213128/5f29f5f2-405d-11e5-92a9-b2d9e8db3d42.png)
-
-***
-
-> **Important:** Even if cloud storage support is enabled, it will work **if and only if** you actually enable sync support in your browser -- as uBlock itself does not connect to any remote server, your browser does this through its own sync feature, if you enabled such feature.
+![截图](https://cloud.githubusercontent.com/assets/585534/9213128/5f29f5f2-405d-11e5-92a9-b2d9e8db3d42.png)
 
 ***
 
-Your uBlock Origin settings are precious, and in order to prevent any automated browser's syncing task to cause precious local data (or cloud data) to be mistakenly overwritten, the chosen solution in uBlock Origin is to _never_ ever export to/import from cloud storage without **the user expressly asking uBlock Origin to do so**.
+> **重要提示：**即使你已启用了云存储支持，**当且仅当**你的浏览器也启用了同步功能，它才可以使用，这是因为 uBlock 本身不会连接任何远端服务器，你的浏览器启用了同步功能以后才会这么做。
 
-So essentially, the sync feature in uBlock is implemented as a global clipboard (through cloud storage) to where settings are copied to/pasted from, and only you decide when to export/import.
+***
 
-The granularity of uBlock settings regarding cloud storage support is straightforward: one dashboard pane = one dedicated cloud storage entry. This way it is possible for a user to use cloud storage for specific panes, and not for others. Given that cloud storage is limited by browser vendors, one can choose to not persist one specific pane to the cloud.
+你的 uBlock Origin 设置很宝贵，为了避免你宝贵的本地数据或云端数据被浏览器自动同步时错误覆盖，uBlock Origin 选择的方案是除非**用户手动点击**，uBlock Origin _绝不会_ 自行导入或导出云储存的设置。
 
-The import/export of cloud storage data in a pane works strictly at the UI level, i.e. when you import cloud storage data, it will fill in the pane's UI as if you entered the data yourself: depending on the pane, you will still have to validate/commit the imported data.
+因此本质上 uBlock 同步功能实现方式就像是一个全局的剪贴板（利用云存储），设置可以在此被剪切和粘贴，并且只有你才可以决定何时导入和导出设置。
+
+在支持云存储时 uBlock 设置的颗粒度是简单易懂的：一个控制面板的版块等于一个专门的云存储条目。这样才可以保证用户可以使用云存储同步指定版块，而不是所有版块。考虑到云存储会受到不同浏览器的限制，用户可以选择不将某个指定的版块设置保留在云端。
+
+某个版块在导入和导出云储存里的数据时是严格在用户界面层面进行的，也就是说在你导入云存储里的数据时，它会像你自己输入数据那样填入该版块：有的版块你还得检查和应用这些导入的数据。
 
 ***
 
