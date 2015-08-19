@@ -17,10 +17,10 @@
 | | 手动编辑基于站点的开关 |
 | | [基于站点的修饰规则开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E7%A6%81%E6%AD%A2%E4%BF%AE%E9%A5%B0%E8%A7%84%E5%88%99%E7%94%9F%E6%95%88) |
 | [通过 FF 的查看器添加修饰规则](https://github.com/chrisaljoudi/uBlock/issues/1211#issuecomment-91652206) | |
-| [修改用户界面](https://github.com/chrisaljoudi/uBlock/releases/tag/0.9.3.5) | |
+| [修改用户界面](https://github.com/chrisaljoudi/uBlock/releases/tag/0.9.3.5)（更换了外观）  | |
 | [去除字体图标](https://github.com/chrisaljoudi/uBlock/issues/1181) | |
-| [~~基于站点的开关~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
-| [~~严格屏蔽~~](https://github.com/chrisaljoudi/uBlock/issues/1306) | |
+| [~~基于站点的开关~~](https://github.com/chrisaljoudi/uBlock/issues/1306) ([已取消](https://github.com/chrisaljoudi/uBlock/commit/fa3666f85d7dddfc274f6f27d20c6787d8bc43b8#diff-305c2fdde2804d752c9bfde050f38df9)) | |
+| [~~严格屏蔽~~](https://github.com/chrisaljoudi/uBlock/issues/1306) ([已取消](https://github.com/chrisaljoudi/uBlock/commit/fa3666f85d7dddfc274f6f27d20c6787d8bc43b8#diff-6e66de32e163ae59682ad852a7ca3762)) | |
 | | [适合色盲用户的模式](https://github.com/chrisaljoudi/uBlock/issues/467#issuecomment-95177219) |
 | | [统一的记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0) |
 | | 在记录台显示修饰规则 |
@@ -35,6 +35,8 @@
 | | [基于站点的禁止远程字体开关](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2#%E7%A6%81%E6%AD%A2%E8%BF%9C%E7%A8%8B%E5%AD%97%E4%BD%93) |
 | | [查找静态规则所属的规则列表](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0#%E6%9F%A5%E6%89%BE%E9%9D%99%E6%80%81%E8%A7%84%E5%88%99%E6%89%80%E5%B1%9E%E7%9A%84%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8) |
 | | [对老版本 Firefox 添加工具栏支持](https://github.com/gorhill/uBlock/issues/264)  |
+| | [隐私：避免 WebRTC 泄露本地 IP 地址](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97#%E9%81%BF%E5%85%8D-webrtc-%E6%B3%84%E9%9C%B2%E6%9C%AC%E5%9C%B0-ip-%E5%9C%B0%E5%9D%80)  |
+| | [DOM 查看器](https://github.com/gorhill/uBlock/releases/tag/1.0.0.0)  |
 
 #### "uBlock Origin 比 uBlock 更高效"或 "uBlock 比 uBlock Origin 更高效"
 
@@ -60,7 +62,8 @@ uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。�
 
 在**接手**以前，他一直致力于进一步开发 Safari 版本的 uBlock，此版本[最初](https://github.com/gorhill/uBlock/commits/98464a56fe4fa2a28372018640d648a1f772ea36/meta/safariextz)是由另一名开发者 [Deathamns](https://github.com/Deathamns) [实现](https://github.com/gorhill/uBlock/commits/master/platform/safari?page=3)的。
 
-在接管项目以后，他_自己_ 所做的_绝大部分_ 工作只是[重新修改 uBlock 的外观](https://github.com/chrisaljoudi/uBlock/releases)而已。
+在接管项目以后，他_自己_ 所做的_绝大部分_ 
+工作只是[重新修改 uBlock 的外观](https://github.com/chrisaljoudi/uBlock/releases)而已。
 
 所以称他为" uBlock 的原作者" 对那些真抓实干让 uBlock 有今日成就的人来说是一个不小的打击。
 
