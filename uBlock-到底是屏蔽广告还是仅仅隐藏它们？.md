@@ -8,6 +8,12 @@
 
 这种说法是想通过歪曲事实引起人们对 uBlock 的担忧，这类不实消息也恰巧有利于现有的广告过滤工具，甚至有利于对现有广告过滤工具的用户有兴趣的一部分人。
 
+Also another myth: I've seen in [many](https://np.reddit.com/r/AskReddit/comments/35s2je/whats_a_product_that_everybody_uses_but_nobody/cr7h8l6) [places](https://twitter.com/1v1MeInBed/status/611658444244951040) [lately](https://np.reddit.com/r/explainlikeimfive/comments/363569/eli5_how_come_adblockublock_doesnt_let_the_ad/crafo5p?context=3) [the](https://www.reddit.com/r/softwaregore/comments/3g8gg3/youtube_has_found_a_new_way_to_prevent_you_from/ctvybvc) following assertion:
+
+> ublock blocks ads just like adblock plus, but triggers the ads API to think it got viewed
+
+Completely false. uBlock Origin does not "trigger" any "ads API" (whatever that is). It prevents network requests from being made according to filter lists (or [dynamic filtering rules](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)) so that your browser does not connect to remote servers, period.
+
 ***
 
 任何声称 uBlock 无法按照预期屏蔽网络请求的人都应该新建一个 [issue](https://github.com/gorhill/uBlock/issues) 并附带**所有**细节描述 。如果该 issue 无法得到满意处理，这些人应该向 [PRISM Break project](https://github.com/nylira/prism-break/issues) 报告他们发现的问题及证据以保证 [uBlock](https://prism-break.org/en/projects/ublock-origin/) 从该项目中移除。
