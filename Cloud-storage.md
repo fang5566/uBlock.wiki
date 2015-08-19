@@ -1,10 +1,10 @@
 uBlock Origin 从 1.1.0.0 版本开始支持云存储特性。
 
-uBlock Origin 对_云存储_的支持是通过浏览器的_同步_功能实现的，例如使用[_Firefox 同步_](https://support.mozilla.org/1/firefox/43.0a1/Linux/en-US/prefs-weave)，或[Chrome 浏览器的 Google 帐号](https://support.google.com/chrome/answer/165139)，通过你的浏览器在多个设备之间同步扩展的设置。
+uBlock Origin 对_云存储_ 的支持是通过浏览器的_同步_ 功能实现的，例如使用 [_Firefox 同步_](https://support.mozilla.org/1/firefox/43.0a1/Linux/en-US/prefs-weave)，或 [Chrome 浏览器的 Google 帐号](https://support.google.com/chrome/answer/165139)，通过你的浏览器在多个设备之间同步扩展的设置。
 
 使用浏览器内建的同步功能意味着 uBlock Origin 不必自建远端服务器，只需使用浏览器指定的数据同步方案，前提是你已在浏览器里启用了这项功能。
 
-对于 uBlock Origin，用户必须自行启用云存储支持，即在控制面板的_设置_版块勾选_"启用云存储支持"_ 选项。
+对于 uBlock Origin，用户必须自行启用云存储支持，即在控制面板的_设置_ 版块勾选_"启用云存储支持"_ 选项。
 
 一旦你启用了云存储支持，在控制面板对应的设置版块会出现一个新的用户界面，允许你从云存储导入或导出设置：
 
@@ -26,13 +26,13 @@ uBlock Origin 对_云存储_的支持是通过浏览器的_同步_功能实现�
 
 ***
 
-> **Tip:** if you hold the <kbd>Shift</kbd> key when clicking the _"Import from cloud storage"_ button, uBlock will import and _merge_ with the current pane settings (as opposed to overwriting the pane current settings).
+> **小提示：**如果你按住 <kbd>Shift</kbd> 键再点击_"从云存储中导入"_ 按钮，uBlock 会导入并_合并_当前版块的设置，正好与覆盖版块当前设置相对应。
 
 ***
 
-If ever an export operation causes the cloud storage capacity limit to be reached, typically the cloud storage providers will refuse the operation, and the data on the cloud storage will be left unchanged. This is what I have observed with Chromium-based browsers.
+如果导出设置到云存储时出现容量不足的情况，通常云存储提供商会拒绝此项操作，但云端数据不发生任何变化。我在使用基于 Chromium 的浏览器时观察到了这一点。
 
-If you do not have a syncing account with your browser vendor, I have observed that the cloud storage feature can still be used as a local clipboard to save a pane settings. Might be convenient sometimes, but please do not use cloud storage as a replacement for [uBlock Origin's backup feature](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section). It is recommended you back up your settings regularly, this is especially true for those who have extensive custom static filters, custom rules, whitelist directives.
+如果你没有浏览器提供的同步帐号If you do not have a syncing account with your browser vendor, I have observed that the cloud storage feature can still be used as a local clipboard to save a pane settings. Might be convenient sometimes, but please do not use cloud storage as a replacement for [uBlock Origin's backup feature](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section). It is recommended you back up your settings regularly, this is especially true for those who have extensive custom static filters, custom rules, whitelist directives.
 
 ***
 
