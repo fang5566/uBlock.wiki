@@ -26,31 +26,31 @@ uBlock Origin 对_云存储_ 的支持是通过浏览器的_同步_ 功能实现
 
 ***
 
-> **小提示：**如果你按住 <kbd>Shift</kbd> 键再点击_"从云存储中导入"_ 按钮，uBlock 会导入并_合并_当前版块的设置，正好与覆盖版块当前设置相对应。
+> **小提示：**如果你按住 <kbd>Shift</kbd> 键再点击_"从云存储中导入"_ 按钮，uBlock 会导入及_合并_当前版块的设置，正好与覆盖版块当前设置相对应。
 
 ***
 
 如果导出设置到云存储时出现容量不足的情况，通常云存储提供商会拒绝此项操作，但云端数据不发生任何变化。我在使用基于 Chromium 的浏览器时观察到了这一点。
 
-如果你没有浏览器提供的同步帐号If you do not have a syncing account with your browser vendor, I have observed that the cloud storage feature can still be used as a local clipboard to save a pane settings. Might be convenient sometimes, but please do not use cloud storage as a replacement for [uBlock Origin's backup feature](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section). It is recommended you back up your settings regularly, this is especially true for those who have extensive custom static filters, custom rules, whitelist directives.
+如果你没有浏览器提供的同步帐号，据我观察，云存储功能依然可以作为一个本地的剪贴板用来保存各版块的设置。虽然这有时候蛮方便的，但请避免将云存储代替 [uBlock Origin 的备份功能](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97#%E5%A4%87%E4%BB%BD%E5%92%8C%E6%81%A2%E5%A4%8D) 。建议你定期手动备份你的设置，尤其是在你有自己的静态规则、动态规则和白名单规则的情况下。
 
 ***
 
-> **Important:** Some browsers offer the ability to use a passphrase for their sync feature, in order to enable end-to-end encryption of the data stored for sync purpose ([example](https://support.google.com/chrome/answer/1181035)). It is strongly suggested to make use of such passphrase.
+> **重要提示：**部分浏览器同步时允许使用加密短语，为的是为同步启用端到端的数据加密（例如[这里](https://support.google.com/chrome/answer/1181035)），强烈建议你此时使用该加密短语。
 
 ***
 
-#### Caveats
+#### 提醒
 
-Cloud storage services offered by specific browser vendors have their own limitations and quirks -- and this is out of control of uBlock.
+云存储服务是由不同的浏览器提供的，因此有各自使用特点和使用限制，在这方面 uBlock 无法控制。
 
-##### Chromium-based browsers
+##### 基于 Chromium 的浏览器
 
-- Various size limits: for example, on Chrome storage space limit is 102,400 bytes.
-- Various limits on the number of operations per unit of time.
-- See [`chrome.storage` API](https://developer.chrome.com/extensions/storage#property-sync) for more technical details.
+- 有各种容量限制：例如 Chrome 的存储空间限制在 102,400 字节。
+- 在一个时间单位里会限制操作的次数。
+- 更多技术细节参见 [`chrome.storage` API](https://developer.chrome.com/extensions/storage#property-sync) 。
 
-##### Firefox browsers
+##### Firefox 浏览器
 
 - I have observed that too large amount of per-pane data will cause a warning in the browser console (> 8K).
 - A new installation of uBlock Origin will cause cloud storage data to be blanked.
