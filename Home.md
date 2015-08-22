@@ -4,7 +4,13 @@
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
-    - [控制面板的"设置"版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
+    - [控制面板]
+       - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
+       - _第三方规则列表_ 版块
+       - _自定义规则列表_ 版块
+       - _自定义规则_ 版块
+       - _白名单_ 版块
+       - [导入和导出设置到云存储](https://github.com/fang5566/uBlock/wiki/云存储)
     - [记录台](https://github.com/fang5566/uBlock/wiki/%E8%AE%B0%E5%BD%95%E5%8F%B0)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/动态过滤)
        - [快速指南](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
