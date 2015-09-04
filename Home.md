@@ -6,7 +6,8 @@
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97%EF%BC%9A%E5%BC%B9%E5%87%BA%E7%95%8C%E9%9D%A2)
     - 控制面板
        - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97)
-       - _第三方规则列表_ 版块
+       - [_第三方规则列表_](https://github.com/fang5566/uBlock/wiki/控制面板的“第三方规则列表”版块) 版块
+            - [来自互联网各处的过滤规则列表](https://github.com/fang5566/uBlock/wiki/来自互联网各处的过滤规则列表)
        - _自定义规则列表_ 版块
        - _自定义规则_ 版块
        - _白名单_ 版块
@@ -29,6 +30,7 @@
        - [中等模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)（适合高级用户使用）
        - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
        - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
+    - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
 - [疑难解答](https://github.com/fang5566/uBlock/wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
