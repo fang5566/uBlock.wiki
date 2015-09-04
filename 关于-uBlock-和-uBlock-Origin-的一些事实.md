@@ -1,6 +1,6 @@
 #### uBlock 才是主分支，uBlock Origin 只是修复了些 bug
 
-证据：_"如果你正使用 uBlock Origin，我们更欢迎你**转用我们的 uBlock 主项目**"_（[ublock.org 常见问题解答](https://www.ublock.org/faq/)）。
+证据：_"如果你正使用 uBlock Origin，我们更欢迎你转用我们的 **uBlock 主项目**"_（[ublock.org 常见问题解答](https://www.ublock.org/faq/)）。
 
 完全不对。
 
@@ -51,7 +51,7 @@
 
 毫无意义。
 
-uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。它在 fork 的时候业已成熟，并且在修复 [issue #58](https://github.com/gorhill/uBlock/issues/58) 和 [issue #59](https://github.com/gorhill/uBlock/issues/59) 过程中[代码得到 uBlock Origin 的重构](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441)。所以这两个分支的核心过滤引擎基本上是一样的，即拥有几乎相同的性能。
+uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。它在 fork 的时候业已成熟，并且在修复 [issue #58](https://github.com/gorhill/uBlock/issues/58) 和 [issue #59](https://github.com/gorhill/uBlock/issues/59) 过程中[代码得到 uBlock Origin 的重构](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441)。所以这两个分支的核心过滤引擎基本上是一样的，即拥有几乎相同的性能。**更新** (2015-08-28)：静态过滤引擎可以更进一步地用来[修复 uBlock Origin 的 issue #621 ](https://github.com/gorhill/uBlock/issues/621).
 
 - [uBlock: `static-net-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/static-net-filtering.js) vs [uBlock Origin `static-net-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/static-net-filtering.js)
 - [uBlock: `cosmetic-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/cosmetic-filtering.js) vs [uBlock Origin `cosmetic-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/cosmetic-filtering.js)
