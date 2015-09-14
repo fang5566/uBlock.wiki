@@ -32,6 +32,7 @@
        - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
     - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
 - [疑难解答](https://github.com/fang5566/uBlock/wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
+- [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
@@ -57,4 +58,4 @@
 
 </br>
 </br>
-<sup>0903</sup>
+<sup>0914</sup>
