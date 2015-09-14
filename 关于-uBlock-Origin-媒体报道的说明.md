@@ -1,15 +1,15 @@
-For conciseness, "uBlock Origin" shortened as "uBlock" below.
+为求方便，以下会将 "uBlock Origin" 简称为 "uBlock"。
 
-#### 10 Ad Blocking Extensions Tested for Best Performance
+#### 10 款广告屏蔽扩展的性能比较测试
 
-<sup>Link: <https://www.raymond.cc/blog/10-ad-blocking-extensions-tested-for-best-performance/></sup>
+<sup>原文链接：<https://www.raymond.cc/blog/10-ad-blocking-extensions-tested-for-best-performance/></sup>
 
-The author of the benchmark mentions that the default settings of all tested blockers were used, except for Ghostery, which was set to block "advertising blocking option" only.
+作者有提到参与测试的扩展使用的是各自的默认设置，除了 Ghostery 还开启了"过滤广告"的选项。
 
-The fact that default settings were used for all blockers does put uBlock at an advantage and also at a disadvantage:
+使用扩展各自的默认设置对于 uBlock 来说既有优势也有劣势：
 
-- The more stuff blocked the more likely this will improve page load time.
-- The more filters are parsed and enforced, the more likely this will increase CPU and memory footprint.
+- 屏蔽的内容越多，减少网页加载时间的可能性也越大。
+- 解析和应用的规则越多，增加 CPU 和内存占用的可能性也越大。
 
 uBlock is **uncompromisingly pro-user interests**, and as such its default installation is to block ads, trackers, malwares, etc.<sup>[1]</sup> As of writing, uBlock's default installation consists of loading into memory over 46,000 network filters and over 34,000 cosmetic filters.
 
