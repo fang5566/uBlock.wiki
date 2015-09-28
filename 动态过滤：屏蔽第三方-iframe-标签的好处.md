@@ -6,7 +6,7 @@
 
 ### 恶意域名保护
 
-被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码，最近的例子是 ~~[Firefox 基于 javascript 的 PDF 阅读器](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)~~ [你的新闻被恶意骚扰？福布斯网站遭受恶意广告攻击Forbes Website Victim of Malvertising Attack](https://www.fireeye.com/blog/threat-research/2015/09/malvertising_attack.html)。
+被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码，最近的例子是 ~~[Firefox 基于 javascript 的 PDF 阅读器](https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/)~~ [你的新闻被恶意骚扰？福布斯网站遭受恶意广告攻击](https://www.fireeye.com/blog/threat-research/2015/09/malvertising_attack.html)。
 
 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 - [_"Malware With Your News? Forbes Website Victim of Malvertising Attack"_](https://www.fireeye.com/blog/threat-research/2015/09/malvertising_attack.html) (新增)
