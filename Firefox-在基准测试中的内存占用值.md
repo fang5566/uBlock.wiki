@@ -1,4 +1,4 @@
-**注意：**以下是使用 Firefox 41 和 Chromium 45 测试得到的最新结果。这篇文章内容和之前的那篇基本一致（Firefox 35/Chromium 39，[原文章](https://github.com/fang5566/uBlock/wiki/Firefox-在基准测试中的内存占用值（2015-03-07）），除了测试结果数据取自最新的浏览器版本。
+**注意：**以下是使用 Firefox 41 和 Chromium 45 测试得到的最新结果。这篇文章内容和之前的那篇基本一致（Firefox 35/Chromium 39，[原文章](https://github.com/fang5566/uBlock/wiki/Firefox-在基准测试中的内存占用值（2015-03-07）)，除了测试结果数据取自最新的浏览器版本。
 
 ***
 
