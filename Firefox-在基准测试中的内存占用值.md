@@ -1,4 +1,4 @@
-**注意：**以下是使用 Firefox 41 和 Chromium 45 测试得到的最新结果。这篇文章内容和之前的那篇基本一致（测试浏览器：Firefox 35/Chromium 39，[原文章](https://github.com/fang5566/uBlock/wiki/Firefox-在基准测试中的内存占用值（2015-03-07）)），除了测试结果数据取自最新的浏览器版本。
+**注意：**以下是使用 Firefox 41 和 Chromium 45 测试得到的最新结果。这篇文章的内容和之前的那篇基本一致（测试浏览器：Firefox 35/Chromium 39，[原文章](https://github.com/fang5566/uBlock/wiki/Firefox-在基准测试中的内存占用值（2015-03-07）)），除了测试结果数据取自最新的浏览器版本。
 
 ***
 
@@ -59,10 +59,8 @@
 
 本次测试是在 Linux Mint 系统的 64 位 Firefox 41.0 和 64 位 Chromium 45.0.2454.85 浏览器中进行的，并且不存在其他任何扩展。
 
-本次测试是在 Linux Mint 系统的 64 位 Firefox 34 和 64 位 Chromium 39 浏览器中进行的，并且不存在其他任何扩展。
+对于 Firefox，我采用 _"Explicit Allocations"_ （显式分配）的值，因为它是内存使用方面“最值得关注的一个数值”。
 
-对于 Firefox，我之所以采用 _"Explicit Allocations"_ 的值是因为它是内存使用方面"最值得关注的一个数值"。
-
-没有详细的细节说明，本次测试的硬件配置为 i5 四核 CPU 加 8 GB 物理内存。
+没有更多的细节说明，本次测试的硬件配置为 i5 四核 CPU 加 8 GB 物理内存。
 
 如果任何人有兴趣重复我的测试，那很好，能确认一下我测试结果的正确性。
