@@ -31,7 +31,7 @@
        - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
        - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
     - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
-- [疑难解答](https://github.com/fang5566/uBlock/wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
+- [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
 - [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - [如何添加白名单](/fang5566/uBlock/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E7%99%BD%E5%90%8D%E5%8D%95)
