@@ -38,7 +38,7 @@
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [我对网上商店一些评论的回答](https://github.com/fang5566/uBlock/wiki/我对网上商店一些评论的回答)
 - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
-- [扩充的过滤规则语法](https://github.com/fang5566/uBlock/wiki/扩充的过滤规则语法)
+- [静态过滤规则语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)
 - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
 - 各种与性能/效率有关的话题
     - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](https://github.com/fang5566/uBlock/wiki/从内存占用角度阐述-uBlock-安装以后内部发生了什么)
