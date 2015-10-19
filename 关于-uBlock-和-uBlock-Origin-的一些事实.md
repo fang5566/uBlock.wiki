@@ -36,12 +36,13 @@
 | | [隐私：避免 WebRTC 泄露本地 IP 地址](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%22%E8%AE%BE%E7%BD%AE%22%E7%89%88%E5%9D%97#%E9%81%BF%E5%85%8D-webrtc-%E6%B3%84%E9%9C%B2%E6%9C%AC%E5%9C%B0-ip-%E5%9C%B0%E5%9D%80)  |
 | | [DOM 查看器](https://github.com/gorhill/uBlock/releases/tag/1.0.0.0)  |
 | | [云存储支持](https://github.com/fang5566/uBlock/wiki/云存储)  |
+| | [内联脚本标签过滤](https://github.com/fang5566/uBlock/wiki/内联脚本标签过滤) |
 
 修复 Bug/issue 与添加有用的新特性一样至关重要，尤其对于一个自称一直在积极开发的项目来说。
 
 对于已报告的 [issues，uBlock Origin 已经修复了，今后也会继续修复](https://github.com/gorhill/uBlock/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc)。
 
-就在文本写作时 (2015-08-28)，uBlock 的开发基本上已停滞数周了，包括停止[修复 bug](https://github.com/chrisaljoudi/uBlock/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc)（虽然维护者在其[捐赠页面](https://donorbox.org/ublock)声称_"uBlock 小组一直致力于开发和设计 uBlock"_）。
+就在文本写作时 (2015-08-28)，uBlock 的开发基本上已停滞数月了，包括停止[修复 bug](https://github.com/chrisaljoudi/uBlock/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc)（虽然维护者在其[捐赠页面](https://donorbox.org/ublock)声称_"uBlock 小组一直致力于开发和设计 uBlock"_）。
 
 ***
 
@@ -51,11 +52,11 @@
 
 毫无意义。
 
-uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。它在 fork 的时候业已成熟，并且在修复 [issue #58](https://github.com/gorhill/uBlock/issues/58) 和 [issue #59](https://github.com/gorhill/uBlock/issues/59) 过程中[代码得到 uBlock Origin 的重构](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441)。所以这两个分支的核心过滤引擎基本上是一样的，即拥有几乎相同的性能。**更新** (2015-08-28)：静态过滤引擎可以更进一步地用来[修复 uBlock Origin 的 issue #621 ](https://github.com/gorhill/uBlock/issues/621).
+uBlock 之所以高效是因为它由多部分所组成的核心过滤引擎。它在 fork 的时候业已成熟，并且在修复 [issue #58](https://github.com/gorhill/uBlock/issues/58) 和 [issue #59](https://github.com/gorhill/uBlock/issues/59) 过程中[代码得到 uBlock Origin 的重构](https://github.com/gorhill/uBlock/commit/2234933b82d1c17af42ba574b6515937c7515029#diff-522a16ddeed280252d7c3a351261b441)。所以这两个分支的核心过滤引擎基本上是一样的，即拥有几乎相同的性能。
 
-- [uBlock: `static-net-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/static-net-filtering.js) vs [uBlock Origin `static-net-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/static-net-filtering.js)
-- [uBlock: `cosmetic-filtering.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/cosmetic-filtering.js) vs [uBlock Origin `cosmetic-filtering.js`](https://github.com/gorhill/uBlock/commits/master/src/js/cosmetic-filtering.js)
-- [uBlock: `contentscript-end.js`](https://github.com/chrisaljoudi/uBlock/commits/master/src/js/contentscript-end.js) vs [uBlock Origin `contentscript-end.js`](https://github.com/gorhill/uBlock/commits/master/src/js/contentscript-end.js)
+**更新** (2015-08-28)：静态过滤引擎可以更进一步地用来修复 [_"Suggestion - list which content is blocked"_](https://github.com/gorhill/uBlock/issues/58) 和 [_"Problem on Yahoo Search Pages"_](https://github.com/gorhill/uBlock/issues/621) 这两个 issue。
+
+**更新** (2015-10-15)：修饰规则过滤引擎可以更进一步地用来修复 [_"Logger does not report [style=...]"_](https://github.com/gorhill/uBlock/issues/435) 和 [_"Revisit cosmetic filtering's `FilterPlain` implementation"_](https://github.com/gorhill/uBlock/issues/711) 两个 issue。
 
 ***
 
