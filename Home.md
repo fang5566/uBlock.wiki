@@ -9,8 +9,10 @@
        - [_第三方规则列表_](https://github.com/fang5566/uBlock/wiki/控制面板的“第三方规则列表”版块) 版块
             - [来自互联网各处的过滤规则列表](https://github.com/fang5566/uBlock/wiki/来自互联网各处的过滤规则列表)
        - _自定义规则列表_ 版块
+            - [静态过滤规则语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)
        - _自定义规则_ 版块
        - _白名单_ 版块
+            - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
        - [导入和导出设置到云存储](https://github.com/fang5566/uBlock/wiki/云存储)
     - [记录台](https://github.com/fang5566/uBlock/wiki/记录台)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/动态过滤)
@@ -35,11 +37,9 @@
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
 - [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
-- [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [我对网上商店一些评论的回答](https://github.com/fang5566/uBlock/wiki/我对网上商店一些评论的回答)
 - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
-- [静态过滤规则语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)
 - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
 - 各种与性能/效率有关的话题
     - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](https://github.com/fang5566/uBlock/wiki/从内存占用角度阐述-uBlock-安装以后内部发生了什么)
@@ -59,4 +59,4 @@
 
 </br>
 </br>
-<sup>1019</sup>
+<sup>1027</sup>
