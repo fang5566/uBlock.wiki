@@ -2,7 +2,7 @@
 
 举例来说，如果你在使用一个 VPN，你面向互联网的 IP 地址就是这个 VPN 提供的 IP，因此你 ISP 提供的 IP 地址应该不会被外面的网络看到（在此设置启用时）。但是，如果你不在任何 VPN 或者代理的后面，你的 ISP 提供的 IP 地址就将是可见的，无论你是否启用此设置。
 
-Test: [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/) (click the <kbd>Gather candidates</kbd> button at the bottom).
+测试：[Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/)（点击页面底部的 <kbd>Gather candidates</kbd> 按钮）。
 
 #### 注意事项
 
