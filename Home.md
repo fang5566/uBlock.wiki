@@ -35,6 +35,7 @@
        - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
     - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
+    - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
 - [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
