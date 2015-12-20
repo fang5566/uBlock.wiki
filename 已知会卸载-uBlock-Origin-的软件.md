@@ -1,6 +1,12 @@
-部分软件会删除 uBlock Origin ("uBO")，原因尚不清楚，也许是 uBO 的扩展包包含了恶意软件规则列表 -- 我做这么做是希望 uBO 安装后不必先下载就能使用所有的过滤规则（后台更新是自动完成的，最终规则列表也会在后台自动更新）。
+部分软件会删除 uBlock Origin ("uBO")，原因尚不清楚，也许是 uBO 的扩展包包含了恶意软件规则列表 -- 我这么做是希望 uBO 安装后不必先下载就能使用所有的过滤规则（后台更新是自动完成的，最终规则列表也会在后台自动更新）。
 
 下面是一些已知会卸载 uBlock Origin 的软件：
-- Avira AntiVirus（参见 https://github.com/gorhill/uBlock/issues/882）。
-- Junkware Removal Tool（参见 https://github.com/gorhill/uBlock/issues/882#issuecomment-154879542）。
-- SpyHunter 4 (see https://github.com/gorhill/uBlock/issues/1009).
+
+- Avira AntiVirus
+    - <https://github.com/gorhill/uBlock/issues/882>
+    - <https://github.com/gorhill/uBlock/issues/1074>
+- Junkware Removal Tool
+    - <https://github.com/gorhill/uBlock/issues/882#issuecomment-154879542>
+- SpyHunter 4
+    - <https://github.com/gorhill/uBlock/issues/1009>
+    - [有兴趣的可以看看](http://www.bleepingcomputer.com/forums/t/550005/spyhunter-vs-malwarebytes-vs-iobit/#entry3491488): "In _my opinion_ SpyHunter is a **dubious program** with a high rate of [false positives](https://www.mywot.com/en/scorecard/enigmasoftware.com)"。
