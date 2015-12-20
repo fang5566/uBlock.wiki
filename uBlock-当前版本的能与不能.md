@@ -20,8 +20,7 @@ uBlock 不支持 `$document` 规则选项，参见 [issue #405](https://github.c
 
 不，uBlock 目前提供的功能更多：
 
-- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/%E6%89%A9%E5%85%85%E7%9A%84%E8%BF%87%E6%BB%A4%E8%A7%84%E5%88%99%E8%AF%AD%E6%B3%95)。
-- ~~[本地镜像](https://github.com/fang5566/uBlock/wiki/%E5%AE%9E%E9%AA%8C%E9%98%B6%E6%AE%B5%E7%89%B9%E6%80%A7#%E5%87%8F%E5%B0%91%E9%9A%90%E7%A7%81%E6%9A%B4%E9%9C%B2%E6%9C%AC%E5%9C%B0%E9%95%9C%E5%83%8F)，目前是实验阶段特性，今后会正式提供。~~（现阶段很可能会剥离为一个独立的扩展，因为有太多问题需要研究看看能否解决）。
+- [扩充了规则的语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)。
 - [动态过滤](https://github.com/fang5566/uBlock/wiki/%E5%8A%A8%E6%80%81%E8%BF%87%E6%BB%A4)，允许鼠标一指一点屏蔽/允许第一方或第三方的 `script` 和 `iframe` 标签。我认为这是 uBlock 的一项[关键特性](https://github.com/fang5566/uBlock/wiki/动态过滤示例)。
 - 更为新式的元素选择工具。
 - 允许你默认选择更常见的规则列表，无需事先导入。
