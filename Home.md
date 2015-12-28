@@ -55,7 +55,6 @@
     - [关于“那个扩展显示的屏蔽内容更多！”的说法](https://github.com/fang5566/uBlock/wiki/关于“那个扩展显示的屏蔽内容更多！”的说法)
     - [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/通过不同视频并排比较复杂网页的载入速度)
 - [uBlock 当前版本的能与不能](/fang5566/uBlock/wiki/uBlock-当前版本的能与不能)
-- [uBlock 的真假 fork 版本](https://github.com/fang5566/uBlock/wiki/uBlock-的真假-fork-版本)
 - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
 
 </br>
