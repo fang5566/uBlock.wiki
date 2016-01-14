@@ -4,6 +4,7 @@
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/隐私政策)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
+        - [基于站点的开关](https://github.com/fang5566/uBlock/wiki/基于站点的开关)
     - [控制面板](https://github.com/fang5566/uBlock/wiki/控制面板)
        - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/控制面板的"设置"版块)
        - [_第三方规则列表_](https://github.com/fang5566/uBlock/wiki/控制面板的“第三方规则列表”版块) 版块
@@ -59,4 +60,4 @@
 
 </br>
 </br>
-<sup>1228</sup>
+<sup>0114</sup>
