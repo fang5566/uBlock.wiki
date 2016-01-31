@@ -15,6 +15,17 @@
        - _白名单_ 版块
             - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
        - [导入和导出设置到云存储](https://github.com/fang5566/uBlock/wiki/云存储)
+    - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
+       - [极简模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：极简模式)
+       - [简单模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：简单模式)（默认）
+            - [简单模式 + 加强安全性/隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：屏蔽第三方 iframe 标签的好处)
+            - [简单模式 + 进一步的隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：轻松减少隐私暴露)
+       - [中等模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)（适合高级用户使用）
+       - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
+       - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
+    - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
+    - [严格屏蔽](https://github.com/fang5566/uBlock/wiki/严格屏蔽)
+        - [有风险的恶意软件网站](https://github.com/fang5566/uBlock/wiki/有风险的恶意软件网站)
     - [记录台](https://github.com/fang5566/uBlock/wiki/记录台)
     - [动态过滤](https://github.com/fang5566/uBlock/wiki/动态过滤)
        - [快速指南](https://github.com/fang5566/uBlock/wiki/动态过滤快速指南)
@@ -26,15 +37,6 @@
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)
        - [uBlock 网络过滤引擎详细说明](https://github.com/fang5566/uBlock/wiki/uBlock-网络过滤引擎详细说明)
        - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-到底是屏蔽广告还是仅仅隐藏它们？)
-    - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
-       - [极简模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：极简模式)
-       - [简单模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：简单模式)（默认）
-            - [简单模式 + 加强安全性/隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：屏蔽第三方 iframe 标签的好处)
-            - [简单模式 + 进一步的隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：轻松减少隐私暴露)
-       - [中等模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)（适合高级用户使用）
-       - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
-       - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
-    - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
 - [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
