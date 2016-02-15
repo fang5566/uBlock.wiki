@@ -6,7 +6,7 @@
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
         - [基于站点的开关](https://github.com/fang5566/uBlock/wiki/基于站点的开关)
     - [控制面板](https://github.com/fang5566/uBlock/wiki/控制面板)
-       - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/控制面板的"设置"版块)
+       - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块)
        - [_第三方规则列表_](https://github.com/fang5566/uBlock/wiki/控制面板的“第三方规则列表”版块) 版块
             - [来自互联网各处的过滤规则列表](https://github.com/fang5566/uBlock/wiki/来自互联网各处的过滤规则列表)
        - _自定义规则列表_ 版块
