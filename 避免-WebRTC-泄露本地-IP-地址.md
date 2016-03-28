@@ -12,7 +12,7 @@
 
 如果您在使用基于扩展的 VPN，此设置不能[避免你 ISP 的 IP 地址泄露](https://code.google.com/p/chromium/issues/detail?id=457492#c44)。
 
-另外["在使用代理时，WebRTC 会泄露非代理的 IP 地址，即使 multiple routes 已禁用"](https://code.google.com/p/chromium/issues/detail?id=497040)。
+此外还有：[“在使用代理时，WebRTC 会泄露非代理的 IP 地址，即使 multiple routes 已禁用"](https://code.google.com/p/chromium/issues/detail?id=497040)（已有报告称已在 Chromium 47 中得到修复，[参见 comment #25](https://bugs.chromium.org/p/chromium/issues/detail?id=497040#c25)）。
 
 此功能仅在 42 及更高版本上有效。
 
