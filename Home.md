@@ -38,6 +38,7 @@
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)
        - [uBlock 网络过滤引擎详细说明](https://github.com/fang5566/uBlock/wiki/uBlock-网络过滤引擎详细说明)
        - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-到底是屏蔽广告还是仅仅隐藏它们？)
+- [工具](https://github.com/fang5566/uBlock/wiki/工具)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
 - [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
@@ -63,4 +64,4 @@
 
 </br>
 </br>
-<sup>0310</sup>
+<sup>0328</sup>
