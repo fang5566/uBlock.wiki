@@ -5,8 +5,6 @@
 - [打开网页后增加的内存占用值](#打开网页后增加的内存占用值)
 - [打开网页后增加的 CPU 开销](#打开网页后增加的-cpu-开销)
 
-顺便说一下，在这里我要澄清一个常会出现的荒唐流言，事实上 [Adblock Edge 使用的是 Adblock Plus 的过滤引擎](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/abp-abe.png)，所以它**不会**比 ABP 更高效。
-
 ### 自身内存占用值
 
 下面截图显示的是通过一个相当[严苛的基准测试](https://github.com/fang5566/uBlock/wiki/%E5%8F%82%E8%80%83%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)之后 ABP 和 uBlock 的内存占用值。一旦完成测试，我会多次点击废纸篓图标（位于开发控制台）来强制浏览器对扩展内存进行垃圾回收 -- 这一步非常重要，因为不这么做的话得出的内存占用值就不太可信。
