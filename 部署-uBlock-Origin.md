@@ -4,7 +4,7 @@
 
 ### 自定义设置
 
-管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings`的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
+管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
 
 对于 Firefox，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
 
