@@ -1,20 +1,20 @@
-I do not know much about that administrator stuff, so I will let a knowledgeable person guide you:
-- [Managing Google Chrome with adblocking and security](https://decentsecurity.com/enterprise/#/ublock-for-google-chrome-deployment/) by [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504)
-- [Deploying uBlock Origin for Firefox with CCK2 and Group Policy](https://decentsecurity.com/enterprise/#/ublock-for-firefox-deployment/) by [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504)
+对于这些管理员要做的事我并不是很了解，所以我会让更在行的人来指导你：
+- 通过 [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504) 来[管理 Google Chrome 的广告屏蔽和安全功能](https://decentsecurity.com/enterprise/#/ublock-for-google-chrome-deployment/) 
+- 通过 [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504) 来[使用 CCK2 和组策略部署 Firefox 版本的 uBlock Origin](https://decentsecurity.com/enterprise/#/ublock-for-firefox-deployment/) 
 
-### Customizing the settings
+### 自定义设置
 
-Administrators can force specific configurations to deployed uBlock Origin ("uBO"). At launch time, uBO will look for a setting named `adminSettings`, and if it exists, it will parse, extract and overwrite a user's settings with the administrator-assigned ones.
+管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings`的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
 
-For Firefox, the `adminSettings` entry must be added to `about:config`, the key name is `extensions.ublock0.adminSettings`, and the value is a plain string -- which must be JSON-parseable.
+对于 Firefox，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
 
-For Chrome, `adminSettings` must be an entry part of the policy for the extension. See <http://www.chromium.org/administrators/configuring-policy-for-extensions>.
+对于 Chrome，`adminSettings` 设置项必须是扩展策略的一部分。参见 <http://www.chromium.org/administrators/configuring-policy-for-extensions>。
 
-This is still a work in progress, there are limitations. For example, it is not possible to merge an admin's settings with the user's ones -- a setting can only be overwritten. Hopefully I will address this limitation eventually, as time permit. (See https://github.com/gorhill/uBlock/issues/832#issuecomment-248138558).
+这种部署方式还是一个半成品，它有一些限制。例如，它还无法做到将管理员设置和用户设置进行合并，它只能是被覆盖。如果时间允许的话，我希望最终能解决这个问题（参见 https://github.com/gorhill/uBlock/issues/832#issuecomment-248138558）。
 
-The content of `adminSettings` is pretty straightforward: configure uBO as you wish for your users, then create a backup using the _"Backup to file"_ in the _Settings_ pane. Now open this backup file using a text editor, and remove all entries you do not want to overwrite, while taking care to end up with a valid JSON file (mind trailing commas, etc.). All the entries left are the ones which will be overwritten on the user's side.
+`adminSettings` 的内容相当简单：根据你的需要为你的用户配置好 uBO，接着使用_设置_ 版块的_“备份到文件”_ 功能创建一个备份。现在你可以使用一个文本编辑器打开这个备份文件，删除所有你不想覆盖的设置项，并注意以一个有效的 JSON 文件作为结尾（介意使用逗号结尾等）。用户侧其余的设置项就将被覆盖。
 
-An example, I created a backup file after having customized uBO, and removed everything except for the _"Color-blind friendly"_ setting, to force that setting to be set on the user's side. Resulting text file:
+举个例子，我在自定义好 uBO 以后创建了一个备份文件，然后删除了_"Color-blind friendly"_ 以外所有的设置项以便它强制在用户侧生效。最终的文本文件显示如下：
 
     {
       "userSettings": {
@@ -22,10 +22,10 @@ An example, I created a backup file after having customized uBO, and removed eve
       }
     }
 
-Now, the value for `adminSettings` must itself be a plain string, and this means we need to encode the above text into a string, using `JSON.stringify`. Here is a small utility to help you deal with this step: <http://raymondhill.net/ublock/adminSetting.html>.
+在这里，`adminSettings` 的值本身必须是一个普通字符串，这意味着我们需要使用 `JSON.stringify` 将上述文本编码为字符串。这里我提供一个小工具帮助各位处理这个环节：<http://raymondhill.net/ublock/adminSetting.html>。
 
-### Further readings
+### 进一步了解
 
-Here are issues related to the customization of settings for deployed uBO, there might be advises in there which you may find useful:
+下面是在部署 uBO 时与自定义设置有关的 issue，里面的一些建议可能会对你有所帮助：
 - https://github.com/gorhill/uBlock/issues/832
 - https://github.com/gorhill/uBlock/issues/531
