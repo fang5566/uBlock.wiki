@@ -2,6 +2,7 @@
 - [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/关于扩展需要获取的权限)
     - [uBlock 还值得相信吗？](https://github.com/fang5566/uBlock/wiki/uBlock-还值得相信吗？)
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/隐私政策)
+- [“如何...”系列](https://github.com/fang5566/uBlock/wiki/“如何...”系列)
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
         - [基于站点的开关](https://github.com/fang5566/uBlock/wiki/基于站点的开关)
