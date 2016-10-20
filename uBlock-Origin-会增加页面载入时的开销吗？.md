@@ -1,10 +1,10 @@
-**太长不看版：**如果你担心 uBO 会增加非臃肿站点载入时的开销，只要针对单个站点[禁止修饰规则生效](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止修饰规则生效)就可以了，这是最好的办法：它在将页面增加的开销减到最低程度的同时还可以保护你的安全和隐私（根据你开启的规则列表和规则）。
+**太长不看版：**如果你担心 uBO 会增加非臃肿站点载入时的开销，只要针对单个站点[禁止修饰规则生效](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止修饰规则生效)就可以了，这是最好的办法：它在将页面增加的开销减到最低的同时还可以保护你的安全和隐私（根据你开启的规则列表和规则）。
 
 ***
 
-是的，uBlock Origin（“uBO”）会增加页面载入时的开销。不存在任何不增加 CPU 或内存开销的内容拦截工具。
+是的，uBlock Origin（“uBO”）会增加页面载入时的开销。任何内容过滤工具都不可能不增加 CPU 或内存开销。
 
-**However**, for most web pages nowadays, that extra overhead is paid back many times from all the blocked resources which won't consume CPU cycles and memory.
+**但是**，for most web pages nowadays, that extra overhead is paid back many times from all the blocked resources which won't consume CPU cycles and memory.
 
 A good metaphor is to see the added overhead as an investment: you want the best return on what you invest, and here the capital is your CPU cycles and computer memory.
 
@@ -22,12 +22,12 @@ If you are curious about the overhead added by uBO for any given web page, you c
 
 Here is an example of uBO's overhead added to a [atypically large page from a nice site](https://en.wikipedia.org/wiki/List_of_country_calling_codes):
 
-| | Average |
+| | 平均值 |
 | --- | --- |
-|uBO fully enabled | 537.63 ms
-|uBO enabled, cosmetic filtering disabled | 488.23 ms
-|uBO disabled | 488.41 ms
-|No blocker |  474.77 ms
+|完全启用 uBO | 537.63 毫秒
+|启用 uBO enabled，禁用修饰规则 | 488.23 毫秒
+|禁用 uBO | 488.41 毫秒
+|未安装过滤工具 |  474.77 毫秒
 
 Of course, there is no point benchmarking pages from less nice sites, as these pages will always load much faster when using a blocker -- though you may want to benchmark different blockers with similar settings.
 
