@@ -1,8 +1,8 @@
-**TL;DR:** if you worry about uBO's added overhead for non-bloated sites, just [disable cosmetic filtering](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-cosmetic-filtering) on a per-site basis, it is the optimal approach: this will keep you protected security- and privacy-wise (as far as your filters/rules allow) while minimizing the added overhead.
+**太长不看版：**如果你担心 uBO 会增加非臃肿站点载入时的开销，只要针对单个站点[禁止修饰规则生效](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止修饰规则生效)就可以了，这是最好的办法：它在将页面增加的开销减到最低程度的同时还可以保护你的安全和隐私（根据你开启的规则列表和规则）。
 
 ***
 
-Yes, uBlock Origin ("uBO") adds overhead to page load. It's impossible for a content blocker to add zero CPU cycles and/or memory overhead.
+是的，uBlock Origin（“uBO”）会增加页面载入时的开销。不存在任何不增加 CPU 或内存开销的内容拦截工具。
 
 **However**, for most web pages nowadays, that extra overhead is paid back many times from all the blocked resources which won't consume CPU cycles and memory.
 
