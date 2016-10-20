@@ -4,11 +4,11 @@
 
 是的，uBlock Origin（“uBO”）会增加页面载入时的开销。任何内容过滤工具都不可能不增加 CPU 或内存开销。
 
-**但是**，for most web pages nowadays, that extra overhead is paid back many times from all the blocked resources which won't consume CPU cycles and memory.
+**然而**，对于现如今大多数的网页，其屏蔽后的所有资源均不消耗 CPU 和内存，所以这些额外的开销就可以得到多倍偿还。
 
-A good metaphor is to see the added overhead as an investment: you want the best return on what you invest, and here the capital is your CPU cycles and computer memory.
+一个好的比喻是将增加的开销看成是一项投资：你希望通过你的投资获得最佳的回报，而这里的资金就是你的 CPU 和内存开销。
 
-The duty of a content blocker is to minimize the capital to invest on behalf of the user so as to lower the point at which it is paid back in full in order to start to profit as soon as possible from your investment -- minimizing the overhead guarantees the best return.
+内容过滤工具的职责就是代表用户将投资所用的资金减到最低，以便进一步在最低点实现全额偿还，这么做也是为了尽可能快地开始从投资中获利 -- 将开销减到最低保证了你能获得最佳的回报。
 
 That said, for web pages where uBO finds nothing or very little to block (let's call them "nice sites" from now on), there won't be any return on investment to be had, which means the invested CPU cycles and memory is a net loss -- another reason why content blockers must do their best to minimize added overhead. One way to minimize such "loss" is to disable uBO on such nice sites for which a content blocker seems unnecessary. On the other hand, the "loss" on such sites will obviously be typically already rather low so the added overhead is probably not really an issue.
 
@@ -25,7 +25,7 @@ Here is an example of uBO's overhead added to a [atypically large page from a ni
 | | 平均值 |
 | --- | --- |
 |完全启用 uBO | 537.63 毫秒
-|启用 uBO enabled，禁用修饰规则 | 488.23 毫秒
+|启用 uBO，禁用修饰规则 | 488.23 毫秒
 |禁用 uBO | 488.41 毫秒
 |未安装过滤工具 |  474.77 毫秒
 
