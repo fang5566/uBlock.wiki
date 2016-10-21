@@ -29,6 +29,6 @@
 |禁用 uBO | 488.41 毫秒
 |未安装过滤工具 |  474.77 毫秒
 
-当然，在不那么简洁的站点使用这项测试是没用的，因为这类网页在使用过滤工具以后始终会带来更快的载入速度as these pages will always load much faster when using a blocker -- though you may want to benchmark different blockers with similar settings.
+当然，在不那么简洁的站点使用这项测试是没用的，因为这类网页在使用过滤工具以后始终会带来更快的载入速度，但想必你还是想要对使用相近设置的不同过滤工具进行一番测试。
 
 **结论：**如果你担心 uBO 会在它认为没必要屏蔽的简洁站点增加额外的开销，禁用修饰过滤规则会是一个最好的办法，它保护了你的安全和隐私。
