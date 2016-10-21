@@ -39,6 +39,7 @@
     - [uBlock 的网络过滤引擎概览](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)
        - [uBlock 网络过滤引擎详细说明](https://github.com/fang5566/uBlock/wiki/uBlock-网络过滤引擎详细说明)
        - [uBlock 到底是屏蔽广告还是仅仅隐藏它们？](https://github.com/fang5566/uBlock/wiki/uBlock-到底是屏蔽广告还是仅仅隐藏它们？)
+       - [uBlock Origin 会增加页面载入时的开销吗？](https://github.com/fang5566/uBlock/wiki/uBlock-Origin-会增加页面载入时的开销吗？)
 - [工具](https://github.com/fang5566/uBlock/wiki/工具)
 - [部署 uBlock Origin](https://github.com/fang5566/uBlock/wiki/部署-uBlock-Origin)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
