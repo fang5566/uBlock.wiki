@@ -10,17 +10,17 @@
 
 内容过滤工具的职责就是代表用户将投资所用的资金减到最低，以便进一步在最低点实现全额偿还，这么做也是为了尽可能快地开始从投资中获利 -- 将开销减到最低保证了你能获得最佳的回报。
 
-That said, for web pages where uBO finds nothing or very little to block (let's call them "nice sites" from now on), there won't be any return on investment to be had, which means the invested CPU cycles and memory is a net loss -- another reason why content blockers must do their best to minimize added overhead. One way to minimize such "loss" is to disable uBO on such nice sites for which a content blocker seems unnecessary. On the other hand, the "loss" on such sites will obviously be typically already rather low so the added overhead is probably not really an issue.
+这就是说，对于那些 uBO 觉着不需要或只需稍加屏蔽的网页（从现在开始称之为“简洁的站点”），你的投资得不到任何回报，即投入的 CPU 和内存开销都变成了净亏损 -- 这又是一个内容过滤工具为何要尽最大努力将增加的开销减到最低的原因。其中一个最少化“损失”的方法是在这类内容过滤工具认为没必要屏蔽的简洁站点禁用 uBO。另一方面，通常这类站点的“损失”显然是比较小的，所以增加的开销很可能不会成为一个问题。
 
-Disabling uBO for a site to avoid added the overhead is a judgment call to be made by the user, considering many factors:
-- There is more than just the CPU cycles and memory return to consider with regard to invested overhead: there is also the peace-of-mind return of knowing your blocker is protecting you. There is no guarantee that a nice site will not stop being nice at any given moment, or that a nice site won't ever be hijacked and start to serve bad stuff.
-- If you use [_medium mode_](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode), it does not make much sense to disable uBO since typically this mode is used to also protect against [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery).
+禁用 uBO 避免对网站增加额外开销其实是属于用户的主观判断，它需要考虑诸多因素，例如：
+- 对于投入的开销，我们不能只考虑它带来的 CPU 和内存方面的回报，知道你的过滤工具正在保护你所带来的内心平和也同样是一种回报。一个简洁的网站也不能保证在任何时候都保持简洁，或不会被劫持用来投放不良的内容。
+- 如果你使用[_中等模式_](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)，那么再禁用 uBO 就更没什么意义了，因为该模式通常是用来保护你免受 [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) 的影响。
 
-There is also another way to reduce the overhead without sacrificing the security/privacy benefits as a result of disabling uBO: just [disable cosmetic filtering](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-cosmetic-filtering) for nice sites -- this will remove good chunk of overhead while keeping you well protected since network filtering is still fully enabled -- whereas, as hinted by its name, cosmetic filtering offers no protection value.
+另外还有一种方法让你在禁用 uBO 减少开销的同时避免牺牲你的安全或隐私：只需针对简洁的站点[禁止修饰规则生效](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止修饰规则生效) -- 这么做既减少了大量开销，又可以很好地保护到你，因为网络过滤还是完全启用的，而修饰过滤正如它的名字，没有任何保护方面的价值。
 
-If you are curious about the overhead added by uBO for any given web page, you can use this [page load speed tool](http://www.raymondhill.net/ublock/pageloadspeed.html) (won't work for pages which are not allowed to be embedded into frames), with which you can compare how fast a page load with and without uBO, and with different settings in uBO.
+如果你对 uBO 给网页带来的额外开销感到好奇，你可以使用这个[页面载入速度工具](http://www.raymondhill.net/ublock/pageloadspeed.html)（不支持禁止使用内嵌帧框架的页面）来比较启用 uBO 前后，或 uBO 不同设置下的页面载入速度。
 
-Here is an example of uBO's overhead added to a [atypically large page from a nice site](https://en.wikipedia.org/wiki/List_of_country_calling_codes):
+下面这个例子显示的是 uBO 在打开一个[简洁站点里的普通大体积网页](https://en.wikipedia.org/wiki/List_of_country_calling_codes)时增加的开销：
 
 | | 平均值 |
 | --- | --- |
@@ -29,6 +29,6 @@ Here is an example of uBO's overhead added to a [atypically large page from a ni
 |禁用 uBO | 488.41 毫秒
 |未安装过滤工具 |  474.77 毫秒
 
-Of course, there is no point benchmarking pages from less nice sites, as these pages will always load much faster when using a blocker -- though you may want to benchmark different blockers with similar settings.
+当然，在不那么简洁的站点使用这项测试是没用的，因为这类网页在使用过滤工具以后始终会带来更快的载入速度as these pages will always load much faster when using a blocker -- though you may want to benchmark different blockers with similar settings.
 
-**In conclusion:** if you worry about uBO's added overhead for so-called nice sites for which uBO appears unnecessary, just disabling cosmetic filtering is the optimal approach, this will keep you protected security- and privacy-wise.
+**结论：**如果你担心 uBO 会在它认为没必要屏蔽的简洁站点增加额外的开销，禁用修饰过滤规则会是一个最好的办法，它保护了你的安全和隐私。
