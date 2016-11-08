@@ -7,14 +7,14 @@
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
         - [基于站点的开关](https://github.com/fang5566/uBlock/wiki/基于站点的开关)
     - [控制面板](https://github.com/fang5566/uBlock/wiki/控制面板)
-       - [_设置_ 版块](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块)
+       - [_设置_](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块) 版块
        - [_第三方规则列表_](https://github.com/fang5566/uBlock/wiki/控制面板的“第三方规则列表”版块) 版块
             - [来自互联网各处的过滤规则列表](https://github.com/fang5566/uBlock/wiki/来自互联网各处的过滤规则列表)
        - _自定义规则列表_ 版块
             - [静态过滤规则语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)
        - _自定义规则_ 版块
             - [动态过滤规则语法](https://github.com/fang5566/uBlock/wiki/动态过滤：规则语法)
-       - _白名单_ 版块
+       - [_白名单_]((https://github.com/fang5566/uBlock/wiki/控制面板的“白名单”版块) 版块
             - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
        - [导入和导出设置到云存储](https://github.com/fang5566/uBlock/wiki/云存储)
     - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
