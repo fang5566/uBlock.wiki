@@ -14,7 +14,7 @@
             - [静态过滤规则语法](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法)
        - _自定义规则_ 版块
             - [动态过滤规则语法](https://github.com/fang5566/uBlock/wiki/动态过滤：规则语法)
-       - [_白名单_]((https://github.com/fang5566/uBlock/wiki/控制面板的“白名单”版块) 版块
+       - [_白名单_](https://github.com/fang5566/uBlock/wiki/控制面板的“白名单”版块) 版块
             - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
        - [导入和导出设置到云存储](https://github.com/fang5566/uBlock/wiki/云存储)
     - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
