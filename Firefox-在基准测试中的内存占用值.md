@@ -1,8 +1,7 @@
 **注意：**以下是使用 Firefox 52 和 Chromium 59 测试得到的最新结果。之前的基准测试情况参见：
 
 - Firefox 41/Chromium 45: [参见该历史版本](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC/dbeb5a2a6b01411413d9b29071374c0b5d5bed79)
--***
-+- Firefox 35/Chromium 39: [参见该文章](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC%EF%BC%882015-03-07%EF%BC%89)
+- Firefox 35/Chromium 39: [参见该文章](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC%EF%BC%882015-03-07%EF%BC%89)
 
 #### 初始设置
 
