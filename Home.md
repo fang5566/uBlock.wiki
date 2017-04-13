@@ -20,7 +20,7 @@
     - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
        - [极简模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：极简模式)
        - [简单模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：简单模式)（默认）
-            - [简单模式 + 加强安全性/隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：屏蔽第三方 iframe 标签的好处)
+            - [简单模式 + 加强安全性/隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：屏蔽第三方-iframe-标签的好处)
             - [简单模式 + 进一步的隐私保护](https://github.com/fang5566/uBlock/wiki/动态过滤：轻松减少隐私暴露)
        - [中等模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)（适合高级用户使用）
        - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
