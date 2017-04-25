@@ -1,6 +1,6 @@
-Motivation for creating this page, this comment made in the spirit of _Fake News_ (i.e. with no supporting objective evidences, merely a _"just trust me"_ statement):
+之所以我写这篇文章，完全是由于下面这种本着_制造假消息_（没有可支持的客观证据，只是说_“相信我吧”_）的精神所提出的说法：
  
- > Ublock is inferior in capabilities [to ABP] as a result of being lighter on the browser [[source](http://forums.mozillazine.org/viewtopic.php?p=14743232#p14743232)]
+ > [相比ABP]，ublock 是因为能力低下才在浏览器里显得更轻巧[[原文](http://forums.mozillazine.org/viewtopic.php?p=14743232#p14743232)]
  
  There is nothing wrong with preferring ABP to uBO. There is however something wrong when someone engages in misinformation regarding uBO because of their preference for ABP.
  
