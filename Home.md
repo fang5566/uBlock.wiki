@@ -44,7 +44,6 @@
 - [部署 uBlock Origin](https://github.com/fang5566/uBlock/wiki/部署-uBlock-Origin)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
-- [关于 uBlock Origin 媒体报道的说明](https://github.com/fang5566/uBlock/wiki/关于-uBlock-Origin-媒体报道的说明)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [我对网上商店一些评论的回答](https://github.com/fang5566/uBlock/wiki/我对网上商店一些评论的回答)
@@ -62,7 +61,6 @@
     - [uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](/fang5566/uBlock/wiki/uBlock-和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较)
     - [关于“那个扩展显示的屏蔽内容更多！”的说法](https://github.com/fang5566/uBlock/wiki/关于“那个扩展显示的屏蔽内容更多！”的说法)
     - [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/通过不同视频并排比较复杂网页的载入速度)
-- [uBlock 当前版本的能与不能](/fang5566/uBlock/wiki/uBlock-当前版本的能与不能)
 - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
 
 </br>
