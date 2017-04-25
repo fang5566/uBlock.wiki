@@ -21,7 +21,7 @@
  -------- | :---: | :---:
  **网络过滤**
  [多级过滤引擎](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)<br><sup>允许用户轻松按不同的站点覆盖第三方列表中的过滤规则</sup> |     | 是
- `@@...$document` | 是 | [no](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#not-supported)
+ `@@...$document` | 是 | [no](https://github.com/gorhill/uBlock/wiki/静态过滤规则语法#不支持)
  可读取 hosts 文件 |     | 是
  `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748) | 是
  `important`<br><sup>可覆盖白名单规则</sup> |     | 是
@@ -44,17 +44,17 @@
  禁止超链接审核 |     | 是
  禁止通过 WebRTC 泄露本地 IP 地址 |     | 是
  **其他特性**
- pre-compilation of filter lists for fast loading of filters |     | yes
- "acceptable ads" | yes | [no](https://github.com/gorhill/uBlock/blob/master/MANIFESTO.md)
- disable everywhere | yes |
- count filter hits | yes | [no](https://github.com/gorhill/uBlock/issues/1353)
- ability to globally ignore generic cosmetic filters<br><sup>useful for low-performance mobile devices</sup> |     | yes
- cloud storage |     | yes
- point-and-click firewall-like filtering<br><sup>allows for [relax](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-medium-mode) or [strict](https://github.com/gorhill/uBlock/wiki/Blocking-mode:-hard-mode) default-deny approach</up> |     | yes
- logger | per-page | unified
- point-and-click per-site no-popups |     | yes
- point-and-click per site no-cosmetic-filtering |     | yes
- point-and-click per site no-large-media-elements |     | yes
- point-and-click per site no-remote-fonts |     | yes
-integrated element picker | Chromium-based browsers only | yes
- easy backup/restore of all settings | Firefox only | yes
+ 预编译规则列表以便更快加载过滤规则 |     | 是
+ “可接受的广告” | 是 | [否](https://github.com/fang5566/uBlock/blob/master/MANIFESTO.md)
+ 完全禁用 | yes |
+ 过滤规则生效计数 | 是 | [否](https://github.com/gorhill/uBlock/issues/1353)
+ 允许全局忽略通用修饰规则<br><sup>适用于低性能移动设备的体验</sup> |     | 是
+ 云存储 |     | 是
+ 可一指一点实现类似于防火墙的过滤<br><sup>允许使用[休闲](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)或[严格](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)的默认拒绝方式</up> |     | 是
+ 记录台 | 每个页面一个 | 统一的
+ 可一指一点实现每个站点禁止弹出窗口 |     | 是
+ 可一指一点实现每个站点禁用修饰过滤 |     | 是
+ 可一指一点实现每个站点禁用大型媒体元素 |     | 是
+ 可一指一点实现每个站点禁用远程字体 |     | 是
+ 整合元素选择工具 | 仅支持基于 Chromium 的浏览器 | 是
+ 轻松备份和恢复所有设置 | 仅支持 Firefox | 是
