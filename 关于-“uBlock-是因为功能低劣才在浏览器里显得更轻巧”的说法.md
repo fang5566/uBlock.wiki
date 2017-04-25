@@ -39,11 +39,11 @@
  `script:contains` |     |仅支持 Firefox
  `script:inject`<br><sup>对付反过滤工具的关键</sup> |     | 是
  **隐私**
- pro-user default settings<br><sup>uBO is not monetized, it's under no pressure to [compromise](https://adblockplus.org/forum/viewtopic.php?f=17&t=50215) on pro-user interests</sup> |     | yes
- disable pre-fetching |     | yes
- disable hyperlink auditing |     | yes
- disable local IP addresses leakage through WebRTC |     | yes
- **other features**
+ 高级用户默认设置<br><sup>uBO 没有通过其变现，没有对高级用户[妥协](https://adblockplus.org/forum/viewtopic.php?f=17&t=50215)的压力</sup> |     | 是
+ 禁止预读取 |     | 是
+ 禁止超链接审核 |     | 是
+ 禁止通过 WebRTC 泄露本地 IP 地址 |     | 是
+ **其他特性**
  pre-compilation of filter lists for fast loading of filters |     | yes
  "acceptable ads" | yes | [no](https://github.com/gorhill/uBlock/blob/master/MANIFESTO.md)
  disable everywhere | yes |
