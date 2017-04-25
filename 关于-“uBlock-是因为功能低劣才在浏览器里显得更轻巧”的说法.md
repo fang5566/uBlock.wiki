@@ -21,7 +21,7 @@
  -------- | :---: | :---:
  **网络过滤**
  [多级过滤引擎](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)<br><sup>允许用户轻松按不同的站点覆盖第三方列表中的过滤规则</sup> |     | 是
- `@@...$document` | 是 | [no](https://github.com/gorhill/uBlock/wiki/静态过滤规则语法#不支持)
+ `@@...$document` | 是 | [no](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#不支持)
  可读取 hosts 文件 |     | 是
  `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748) | 是
  `important`<br><sup>可覆盖白名单规则</sup> |     | 是
