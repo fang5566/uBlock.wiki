@@ -26,6 +26,7 @@
        - [困难模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)
        - [恶梦模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式：恶梦模式)
     - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
+    - [元素去除器](https://github.com/fang5566/uBlock/wiki/元素去除器)
     - [严格屏蔽](https://github.com/fang5566/uBlock/wiki/严格屏蔽)
         - [有风险的恶意软件网站](https://github.com/fang5566/uBlock/wiki/有风险的恶意软件网站)
     - [记录台](https://github.com/fang5566/uBlock/wiki/记录台)
