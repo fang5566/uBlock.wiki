@@ -23,15 +23,15 @@
  [多级过滤引擎](https://github.com/fang5566/uBlock/wiki/uBlock-的网络过滤引擎概览)<br><sup>允许用户轻松按不同的站点覆盖第三方列表中的过滤规则</sup> |     | 是
  `@@...$document` | 是 | [否](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#不支持的语法)
  可读取 hosts 文件 |     | 是
- `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748) | 是
- `important`<br><sup>可覆盖白名单规则</sup> |     | 是
+ `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748) | [是](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#内联脚本)
+ `important`<br><sup>可覆盖白名单规则</sup> |     | [是](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#important)
  `popunder` | [否](https://issues.adblockplus.org/ticket/2095) | 是
  `redirect`<br><sup>可重定向到本地资源，是保护隐私、对付反过滤工具的关键</sup> |     | 是
  [严格屏蔽](https://github.com/fang5566/uBlock/wiki/严格屏蔽) |     | 是
  基于特定规则的过滤<br><sup>通过相应的可一指一点的界面提供类似于防火墙或基于 URL 的规则</sup> |     | 是
- 后台请求<br><sup>uBO 的记录台可报告后台请求，可选择是否过滤</sup> |     | 是
+ 后台请求<br><sup>uBO 的记录台可报告后台请求，可选择是否过滤</sup> |     | [是](https://github.com/fang5566/uBlock/wiki/后台网络请求)
  **修饰过滤**
- 基于实体的过滤规则 |     | 是
+ 基于实体的过滤规则 |     | [是](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#基于实体的修饰规则)
  `-abp-properties` | 是 | [否](https://github.com/gorhill/uBlock/issues/139)
  `:has` | [尚不支持](https://issues.adblockplus.org/ticket/2360) | 是
  `:has-text`<br>`:if` `:if-not`<br>`:matches-css` `:matches-css-before` `:matches-css-after`<br>`:xpath` |     | 是
@@ -40,21 +40,22 @@
  `script:inject`<br><sup>对付反过滤工具的关键</sup> |     | 是
  **隐私**
  高级用户默认设置<br><sup>uBO 没有通过其变现，没有对高级用户[妥协](https://adblockplus.org/forum/viewtopic.php?f=17&t=50215)的压力</sup> |     | 是
- 禁止预读取 |     | 是
- 禁止超链接审计 |     | 是
- 禁止通过 WebRTC 泄露本地 IP 地址 |     | 是
+ 禁止预读取 |     | [是](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#禁止预读取)
+ 禁止超链接审计 |     | [是](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#禁止-hyperlink-auditing（超链接审核）)
+ 禁止通过 WebRTC 泄露本地 IP 地址 |     | [是](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#避免-webrtc-泄露本地-ip-地址)
  **其他特性**
- 预编译规则列表以便更快加载过滤规则 |     | 是
+ 预编译规则列表以便更快加载过滤规则 |     | [是](https://github.com/fang5566/uBlock/wiki/启动性能和过滤规则列表加载性能)
  “可接受的广告” | 是 | [否](https://github.com/fang5566/uBlock/blob/master/MANIFESTO.md)
  完全禁用 | yes |
  过滤规则生效计数 | 是 | [否](https://github.com/gorhill/uBlock/issues/1353)
  允许全局忽略通用修饰规则<br><sup>适用于低性能移动设备的体验</sup> |     | 是
  云存储 |     | 是
  可一指一点实现类似于防火墙的过滤<br><sup>允许使用[休闲](https://github.com/fang5566/uBlock/wiki/屏蔽模式：中等模式)或[严格](https://github.com/fang5566/uBlock/wiki/屏蔽模式：困难模式)的默认拒绝方式</up> |     | 是
- 记录台 | 每个页面一个 | 统一的
- 可一指一点实现每个站点禁止弹出窗口 |     | 是
- 可一指一点实现每个站点禁用修饰过滤 |     | 是
- 可一指一点实现每个站点禁用大型媒体元素 |     | 是
- 可一指一点实现每个站点禁用远程字体 |     | 是
- 整合元素选择工具 | 仅支持基于 Chromium 的浏览器 | 是
+ 记录台 | 每个页面一个 | [统一的](https://github.com/fang5566/uBlock/wiki/记录台)
+ 可一指一点实现每个站点禁止弹出窗口 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止弹出窗口)
+ 可一指一点实现每个站点禁止修饰规则生效 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止修饰规则生效)
+ 可一指一点实现每个站点禁用大型媒体元素 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止大型媒体元素)
+ 可一指一点实现每个站点禁用远程字体 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止远程字体)
+ 整合元素选择工具 | 仅支持基于 Chromium 的浏览器 | [是](https://github.com/fang5566/uBlock/wiki/元素选择器)
+ element zapper | | [yes](https://github.com/gorhill/uBlock/wiki/Element-zapper)<br><sup>v1.12.5</sup>
  轻松备份和恢复所有设置 | 仅支持 Firefox | 是
