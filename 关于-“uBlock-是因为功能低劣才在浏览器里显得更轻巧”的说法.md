@@ -57,5 +57,5 @@
  可一指一点实现每个站点禁用大型媒体元素 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止大型媒体元素)
  可一指一点实现每个站点禁用远程字体 |     | [是](https://github.com/fang5566/uBlock/wiki/基于站点的开关#禁止远程字体)
  整合元素选择工具 | 仅支持基于 Chromium 的浏览器 | [是](https://github.com/fang5566/uBlock/wiki/元素选择器)
- element zapper | | [是](https://github.com/fang5566/uBlock/wiki/元素去除器)<br><sup>v1.12.5</sup>
+ 元素去除器 | | [是](https://github.com/fang5566/uBlock/wiki/元素去除器)<br><sup>v1.12.5</sup>
  轻松备份和恢复所有设置 | 仅支持 Firefox | 是
