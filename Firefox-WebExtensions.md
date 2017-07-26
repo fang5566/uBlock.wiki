@@ -3,13 +3,13 @@
 | Firefox 正式版：  | Firefox 54 | Firefox 55 | Firefox 56 | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
 | AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
 | AMO 稳定通道 |       | 混合型<br>uBO/webext | uBO/webext |       |
-| 未解决 bug |       | [1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)<br>[1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       |
+| 阻碍性 bug |       | [1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)<br>[1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       |
 
-在稳定版 uBO/webext 发布之前本文会时常更新。
+在 uBO/webext 稳定版发布之前本文会时常更新。
 
-### First install
+### 首次安装
 
-The first time uBO/webext executes, there might be a noticeable delay (a few seconds): this is caused by the fact that uBO/webext will import all the data from legacy storage, into webext storage. This is done only the first time the uBO/webext is executed, after this the import step will be skipped.
+uBO/webext 版本首次执行时您可能会明显感到延迟（几秒钟），这是由于 uBO/webext 会从传统版导入所有存储数据到 webext 版。但它只会在 uBO/webext 首次执行时才会发生，此后这个导入步骤将会被跳过。
 
 If you subsequently remove uBO/webext, this will cause the webext storage to be removed by Firefox, and upon re-installing uBO/webext version, the import code will again kick in.
 
@@ -17,20 +17,20 @@ Note that uBO/webext will still be labelled as "Legacy" in `about:addons`, becau
 
 The legacy storage is left untouched by uBO/webext, so you can always go back to uBO/legacy (stable release) if you do not want to use the webext version in the short term.
 
-### Firefox for Android
+### Android 版本 Firefox
 
 As per [documentation](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android), only with Firefox Mobile 55 (beta) you can access uBO's popup panel.
 
 However it appears there is an issue with installing webext extensions on Firefox for Android 55, the browser thinks the extensions are corrupted -- this does not appear specific to uBO/webext. Consequently, for now it seems it's best to stick to uBO/legacy on Firefox for Android.
 
-### Differences with uBO/legacy
+### 与 uBO/传统版的区别
 
 - `script:contains` filters will stop working
      - uBO's own filter lists have long ceased to rely on this filter syntax to solve reported filtering issues.
 - ~~cosmetic filters will no longer use the browser's user styles~~ [Fixed with f32868766340e2fb8ec689f4b5683a413de847b6](https://github.com/gorhill/uBlock/commit/f32868766340e2fb8ec689f4b5683a413de847b6)
 - uBO/webext has limited access to behind-the-scene network requests, unlike uBO/legacy which had full access to all behind-the-scene network requests. For example, you won't be able to see (and block) network requests made by other extensions. Related: ["Support moz-extension: urls in MatchPattern"](https://bugzilla.mozilla.org/show_bug.cgi?id=1271354#c14).
 
-### Tentative schedule
+### 暂定时间表
 
 As stated above, the current version of uBO/webext is _really_ a hybrid version. So in this section, let's distinguish the hybrid webext version from the pure webext version: uBO/webext-hybrid vs. uBO/webext.
 
@@ -62,13 +62,13 @@ However this is theoretical:
     - Firefox for Android 55 (beta): "The add-on downloaded from addons.cdn.mozilla.net could not be installed because it appears to be corrupt".
     - Firefox for Android 56 (nightly): works.
 
-### Future of uBO/legacy
+### uBO/传统版的未来
 
 For all those Firefox and Firefox-based browsers based on Firefox v53 and less, the dev channel of uBO will cease to work, and they will have to install manually the `xpi` version from the repo here if you want to keep using the dev version of uBO, or install the [stable version of uBO on AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/).
 
 As of writing, there is no plan to cease development of uBO/legacy. Hypothetically, this may change in some future if ever it becomes really non-trivial to keep a working the legacy version.
 
-### Miscellaneous
+### 其他
 
 [Issue #2795](https://github.com/gorhill/uBlock/issues/2795) will be a collection of [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) issues which currently affect the uBO/webext specifically.
 
