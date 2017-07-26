@@ -1,7 +1,7 @@
 | 暂定时间表 | 7 月 19 日 | 8 月 22 日 | 10 月 3 日 | 11 月 14 日 |
 | ----- |:-----:|:-----:|:-----:|:-----:|
 | Firefox 正式版：  | Firefox 54 | Firefox 55 | Firefox 56 | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
-| AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
+| AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
 | AMO 稳定通道 |       | 混合型<br>uBO/webext | uBO/webext |       |
 | 阻碍性 bug |       | [1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)<br>[1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       |
 
@@ -64,12 +64,12 @@ uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mo
 
 ### uBO/legacy 版本的未来
 
-For all those Firefox and Firefox-based browsers based on Firefox v53 and less, the dev channel of uBO will cease to work, and they will have to install manually the `xpi` version from the repo here if you want to keep using the dev version of uBO, or install the [stable version of uBO on AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/).
+对于所有基于 Firefox 53 及以下版本的 Firefox 及其衍生浏览器，开发通道的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须手动安装这里提供的 `xpi` 版本，或安装[ AMO 提供的 uBO 稳定版](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/)。
 
-As of writing, there is no plan to cease development of uBO/legacy. Hypothetically, this may change in some future if ever it becomes really non-trivial to keep a working the legacy version.
+就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候这个计划会有所改变。
 
 ### 其他
 
-[Issue #2795](https://github.com/gorhill/uBlock/issues/2795) will be a collection of [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) issues which currently affect the uBO/webext specifically.
+[Issue #2795](https://github.com/gorhill/uBlock/issues/2795) 集合了当前一系列 [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) 上只影响 uBO/webext 版本的问题。
 
-Be sure to create backups of your uBO settings, if the transition from uBO/legacy to uBO/webext fails, you can always just restore all your settings from the backup file (see [_Settings_ pane in the dashboard for the backup/restore features](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section)).
+记得备份你的 uBO 设置，如果从 uBO/legact 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的_设置_ 版块里的备份/还原功能](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#备份的还原)）。
