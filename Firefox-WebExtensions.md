@@ -72,4 +72,4 @@ uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mo
 
 [Issue #2795](https://github.com/gorhill/uBlock/issues/2795) 集合了当前一系列 [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) 上只影响 uBO/webext 版本的问题。
 
-记得备份你的 uBO 设置，如果从 uBO/legact 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的_设置_ 版块里的备份/还原功能](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#备份的还原)）。
+记得备份你的 uBO 设置，如果从 uBO/legact 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的 _设置_ 版块里的备份/还原功能](https://github.com/fang5566/uBlock/wiki/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%E7%9A%84%E2%80%9C%E8%AE%BE%E7%BD%AE%E2%80%9D%E7%89%88%E5%9D%97#%E5%A4%87%E4%BB%BD%E5%92%8C%E8%BF%98%E5%8E%9F)）。
