@@ -9,60 +9,60 @@
 
 ### 首次安装
 
-uBO/webext 版本首次执行时您可能会明显感到延迟（几秒钟），这是由于 uBO/webext 会从传统版导入所有存储数据到 webext 版。但它只会在 uBO/webext 首次执行时才会发生，此后这个导入步骤将会被跳过。
+uBO/webext 版本首次执行时你可能会明显感到延迟（几秒钟），这是由于 uBO/webext 会从旧版导入所有存储数据到 webext 版。但它只会在 uBO/webext 首次执行时发生，此后这个导入步骤将会被跳过。
 
-If you subsequently remove uBO/webext, this will cause the webext storage to be removed by Firefox, and upon re-installing uBO/webext version, the import code will again kick in.
+如果你随后卸载了 uBO/webext，那么 Firefox 也会移除扩展的 webext 存储数据，一旦你再次安装 uBO/webext 版本，导入也将再次发生。
 
-Note that uBO/webext will still be labelled as "Legacy" in `about:addons`, because uBO/webext is really a [webext-hybrid extension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions). Once the legacy storage has been imported at first install by the thin legacy wrapper, uBO/webext will fully function as a pure webext extension despite the "Legacy" label.
+注意 uBO/webext 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext 是一个真正的 [webext-混合式扩展](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions)。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
 
-The legacy storage is left untouched by uBO/webext, so you can always go back to uBO/legacy (stable release) if you do not want to use the webext version in the short term.
+旧式存储数据会被 uBO/webext 原封不动保留，所以如果你短期之内不想使用 webext 版，你都还是可以回到 uBO/legacy（旧版稳定版）。
 
-### Android 版本 Firefox
+### Firefox for Android
 
-As per [documentation](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android), only with Firefox Mobile 55 (beta) you can access uBO's popup panel.
+根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有到了 Firefox 55 (beta) 版本你才可以打开 uBO 的弹出面板。
 
-However it appears there is an issue with installing webext extensions on Firefox for Android 55, the browser thinks the extensions are corrupted -- this does not appear specific to uBO/webext. Consequently, for now it seems it's best to stick to uBO/legacy on Firefox for Android.
+然而似乎还有一个影响 Firefox for Android 55 下 webext 扩展安装的问题出现，浏览器会认为扩展是损坏的 -- 这不是只在 uBO/webext 版本安装时出现。因此现阶段Firefox 的 Android 版本最好还是停留在 uBO/旧版上。
 
-### 与 uBO/传统版的区别
+### 与 uBO/旧版的区别
 
-- `script:contains` filters will stop working
-     - uBO's own filter lists have long ceased to rely on this filter syntax to solve reported filtering issues.
-- ~~cosmetic filters will no longer use the browser's user styles~~ [Fixed with f32868766340e2fb8ec689f4b5683a413de847b6](https://github.com/gorhill/uBlock/commit/f32868766340e2fb8ec689f4b5683a413de847b6)
-- uBO/webext has limited access to behind-the-scene network requests, unlike uBO/legacy which had full access to all behind-the-scene network requests. For example, you won't be able to see (and block) network requests made by other extensions. Related: ["Support moz-extension: urls in MatchPattern"](https://bugzilla.mozilla.org/show_bug.cgi?id=1271354#c14).
+- `script:contains` 过滤规则会失效
+     - uBO 自带的规则列表早就停止依靠这种规则语法解决所报告的过滤问题。
+- ~~修饰规则不再使用浏览器的用户样式~~ [已在 f32868766340e2fb8ec689f4b5683a413de847b6 中修复](https://github.com/gorhill/uBlock/commit/f32868766340e2fb8ec689f4b5683a413de847b6)
+- uBO/webext 访问后台网络请求的能力受到限制，相比之下 uBO/legacy 可以完全访问所有后台网络请求。例如，你无法看到（和屏蔽）其他扩展建立的网络请求。相关的 bug 说明参见：["Support moz-extension: urls in MatchPattern"](https://bugzilla.mozilla.org/show_bug.cgi?id=1271354#c14).
 
 ### 暂定时间表
 
-As stated above, the current version of uBO/webext is _really_ a hybrid version. So in this section, let's distinguish the hybrid webext version from the pure webext version: uBO/webext-hybrid vs. uBO/webext.
+如上所述，当前版本的 uBO/webext 是一个 _真正_ 的混合式扩展。所以在这个章节，我们会对混合式 webext 版本和纯 webexit 版本加以区分：uBO/webext-hybrid vs. uBO/webext。
 
-Stable release of uBO/webext must be available to all users when [Firefox 57 is released](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/).
+uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/)时提供给所有用户。
 
-Of course for practical reasons, the stable release of uBO/webext should be available on AMO in advance of Firefox 57 release date.
+当然因为一些实际的理由，uBO/webext 的稳定版得在 Firefox 57 正式版到来前出现在 AMO。
 
-So I am just going to try this: publish stable release of uBO/webext one release cycle ahead of Firefox 57, i.e. publish stable uBO/webext when Firefox 56 is released.
+所以我打算试着这么做：在 Firefox 57 的前一个正式版发布 uBO/webext 的稳定版，也就是 Firefox 56 正式版。
 
-However, before releasing uBO/webext to stable channel on AMO, I must release uBO/webext-hybrid first, a necessary step for a seamless transition to uBO/webext. Again, it feels reasonable to publish uBO/webext-hybrid one release cycle ahead of Firefox 56, i.e. publish stable uBO/webext-hybrid when Firefox 55 is released.
+然而，在将 uBO/webext 带到 AMO 的稳定通道之前，我必须先发布一个 uBO/webext-混合版本，这是无缝转换到 uBO/webext 的必要步骤。再说，在 Firefox 56 的前一个版本，也就是 Firefox 55 正式版到来时就先发布一个 uBO/webext-混合版也是合理的。
 
-These are the dates of coming Firefox stable release versions, as per [RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar):
+下面是未来几个 Firefox 正式版的发布日期，来自于 [RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)：
 
-- Firefox 55: August 8
-- Firefox 56: September 26
-- Firefox 57: November 14
+- Firefox 55：8 月 8 日
+- Firefox 56：9 月 26 日
+- Firefox 57：11 月 14 日
 
-Ideally this is what should happen:
+下面是理想情况下的扩展发布计划：
 
-- August 8 + 2 weeks
-    - uBO/webext-hybrid published on AMO's stable channel
-    - uBO/webext published on AMO's dev channel
-- September 26 + 2 weeks
-    - uBO/webext published on AMO's stable channel
+- 8 月 8 日 + 2 周
+    - uBO/webext-混合版本发布到 AMO 的稳定通道
+    - uBO/webext 发布到 AMO 的开发通道
+- 9 月 26 日 + 2 周
+    - uBO/webext 发布到 AMO 的稳定通道
 
-However this is theoretical:
-- uBO/webext-hybrid on Firefox for Android is not ready yet: 
-    - Firefox for Android 54: no way to access the popup panel or dashboard.
-    - Firefox for Android 55 (beta): "The add-on downloaded from addons.cdn.mozilla.net could not be installed because it appears to be corrupt".
-    - Firefox for Android 56 (nightly): works.
+但这只是理论上的情形：
+- uBO/webext-混合版本还未准备好提供给 Firefox for Android：
+    - Firefox for Android 54：无法访问弹出面板或控制面板。
+    - Firefox for Android 55 (beta)：会出现“从 addons.cdn.mozilla.net 下载的附加组件无法被安装，因为它似乎是损坏的”的提示。
+    - Firefox for Android 56 (nightly)：正常使用。
 
-### uBO/传统版的未来
+### uBO/legacy 版本的未来
 
 For all those Firefox and Firefox-based browsers based on Firefox v53 and less, the dev channel of uBO will cease to work, and they will have to install manually the `xpi` version from the repo here if you want to keep using the dev version of uBO, or install the [stable version of uBO on AMO](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/).
 
@@ -72,4 +72,4 @@ As of writing, there is no plan to cease development of uBO/legacy. Hypothetical
 
 [Issue #2795](https://github.com/gorhill/uBlock/issues/2795) will be a collection of [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) issues which currently affect the uBO/webext specifically.
 
-+Be sure to create backups of your uBO settings, if the transition from uBO/legacy to uBO/webext fails, you can always just restore all your settings from the backup file (see [_Settings_ pane in the dashboard for the backup/restore features](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section)).
+Be sure to create backups of your uBO settings, if the transition from uBO/legacy to uBO/webext fails, you can always just restore all your settings from the backup file (see [_Settings_ pane in the dashboard for the backup/restore features](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#backuprestore-section)).
