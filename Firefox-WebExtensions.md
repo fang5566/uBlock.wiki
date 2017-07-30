@@ -13,7 +13,7 @@ uBO/webext 版本首次执行时你可能会明显感到延迟（几秒钟），
 
 如果你随后卸载了 uBO/webext，那么 Firefox 也会移除扩展的 webext 存储数据，一旦你再次安装 uBO/webext 版本，导入也将再次发生。
 
-注意 uBO/webext 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext 是一个真正的 [webext-混合式扩展](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions)。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
+注意 uBO/webext 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext 是一个真正的 [webext-混合型扩展](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions)。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
 
 旧式存储数据会被 uBO/webext 原封不动保留，所以如果你短期之内不想使用 webext 版，你都还是可以回到 uBO/legacy（旧版稳定版）。
 
