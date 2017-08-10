@@ -3,25 +3,26 @@
 | Firefox 正式版：  | Firefox 54 | Firefox 55 | Firefox 56 | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
 | AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
 | AMO 稳定通道 |       | 混合型<br>uBO/webext | uBO/webext |       |
-| 阻碍性 bug |       | [1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)<br>[1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       |
+| 阻碍性问题 |       | ~~[1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)~~ |       |
+| 非阻碍性问题 |       | [1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       | 
 
 在 uBO/webext 稳定版发布之前本文会时常更新。
 
 ### 首次安装
 
-uBO/webext 版本首次执行时你可能会明显感到延迟（几秒钟），这是由于 uBO/webext 会从旧版导入所有存储数据到 webext 版。但它只会在 uBO/webext 首次执行时发生，此后这个导入步骤将会被跳过。
+uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟（几秒钟），这是由于 uBO/webext-hybrid 会从旧版导入所有存储数据到 webext 版。但它只会在 uBO/webext-hybrid 首次执行时发生，此后这个导入步骤将会被跳过。
 
-如果你随后卸载了 uBO/webext，那么 Firefox 也会移除扩展的 webext 存储数据，一旦你再次安装 uBO/webext 版本，导入也将再次发生。
+如果你随后卸载了 uBO/webext-hybrid，那么 Firefox 也会移除扩展的 webext 存储数据，一旦你再次安装 uBO/webext-hybrid 版本，导入也将再次发生。
 
-注意 uBO/webext 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext 是一个真正的 [webext-混合型扩展](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions)。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
+注意 uBO/webext-hybrid 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext-hybrid 是一个真正的 [内嵌式 WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions) 扩展。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext-hybrid 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
 
-旧式存储数据会被 uBO/webext 原封不动保留，所以如果你短期之内不想使用 webext 版，你都还是可以回到 uBO/legacy（旧版稳定版）。
+旧式存储数据会被 uBO/webext-hybrid 原封不动保留，所以如果你短期之内不想使用 webext-hybrid 版，你都还是可以回到 uBO/legacy（旧版稳定版）。
 
 ### Firefox for Android
 
 根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有到了 Firefox 55 (beta) 版本你才可以打开 uBO 的弹出面板。
 
-然而似乎还有一个影响 Firefox for Android 55 下 webext 扩展安装的问题出现，浏览器会认为扩展是损坏的 -- 这不是只在 uBO/webext 版本安装时出现。因此现阶段Firefox 的 Android 版本最好还是停留在 uBO/旧版上。
+~~然而似乎还有一个影响 Firefox for Android 55 下 webext 扩展安装的问题出现，浏览器会认为扩展是损坏的 -- 这不是只在 uBO/webext 版本安装时出现。因此现阶段Firefox 的 Android 版本最好还是停留在 uBO/旧版上。~~**更新：**该问题已修复： <https://bugzilla.mozilla.org/show_bug.cgi?id=1367494>。
 
 ### 与 uBO/旧版的区别
 
@@ -32,7 +33,7 @@ uBO/webext 版本首次执行时你可能会明显感到延迟（几秒钟），
 
 ### 暂定时间表
 
-如上所述，当前版本的 uBO/webext 是一个 _真正_ 的混合式扩展。所以在这个章节，我们会对混合式 webext 版本和纯 webexit 版本加以区分：uBO/webext-hybrid vs. uBO/webext。
+如上所述，当前版本的 uBO/webext-hybrid 是一个 _真正_ 的内嵌式 WebExtension 扩展。而完全 webext 版本的 uBO，也就是 uBO/webext 目前可在 [Releases 版块](https://github.com/gorhill/uBlock/releases)下载到。
 
 uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/)时提供给所有用户。
 
