@@ -1,23 +1,23 @@
-More specifically, debunking [@christianbute](https://twitter.com/christianbute)'s claim in <https://twitter.com/christianbute/status/893462816270815232>. Two tweets quoted verbatim:
+更准确来说是驳斥 [@christianbute](https://twitter.com/christianbute) 在 <https://twitter.com/christianbute/status/893462816270815232> 里的说法，我逐字引用了这两条推文：
 
-> According to my tests, the best ad and malwaretising blocker for @MicrosoftEdge is AdGuard. Anything else just made the performance worse.
+> 根据我的测试，@MicrosoftEdge 最佳广告和恶意软件过滤器是 AdGuard，其他的都只会让性能恶化。
 
-> Yes, even uBlock Origin slowed down my browsing experience. On stock settings or custom lists, doesn't matter. Don't want to mention others
+> 是的，甚至 uBlock Origin 也会减慢我的浏览体验。自带设置或自定义列表都是，和这没关系。其他的就不想提了。
 
-I can't unfortunately investigate this claim on Microsoft Edge, as I do not have Windows. However, both extensions uses the same code on Microsoft Edge as they do on Chromium, thus I can at least benchmark with Chromium.
+很遗憾我没用 Windows，所以无法在 Microsoft Edge 上调查这个说法。但是 Microsoft Edge 和 Chromium 上的扩展使用的是相同的代码，至少我可以在 Chromium 做一番基准测试。
 
-My objective measurements, benchmarking on Chromium 59 on Linux 64-bit:
+下面是我的客观测量过程，基准测试使用的是 Linux 64-bit 的 Chromium 59：
 
 uBO 1.13.8
-- default settings/lists
-- all lists up to date
+- 默认设置和列表
+- 所有列表均保持最近更新
 
 Adguard 2.6.7
-- English + Spyware filters
-- disable "Allow search ads and websites' self-promotion"
-- all lists up to date
+- English + Spyware 过滤规则
+- 禁用“允许搜索广告和网站自我推广”
+- 所有列表均保持最近更新
 
-Steps to reproduce:
+复现步骤如下：
 1. Launch Chromium with only one of the blocker enabled
     - with pinned Extensions tab + only one new tab
     - no other extension
@@ -56,7 +56,7 @@ For the "memory usage" benchmark: all the same steps except developer tools of e
 - https://www.theatlantic.com/magazine/archive/2017/06/lolas-story/524490/?single_page=true
 - https://www.theguardian.com/technology/2017/jan/13/whatsapp-design-feature-encrypted-messages
 
-Results:
+测试结果：
 
 CPU usage (see pic):
 - uBlock Origin (top): 4,662.3 ms (3,403.6 ms + 1,258.7 ms)
@@ -70,7 +70,7 @@ Memory usage after all tabs loaded (see pic, top is after browser launch + garba
 
 ![d](https://user-images.githubusercontent.com/585534/28976324-6910e2c2-790b-11e7-9388-3591daaed7b6.png)
 
-### Conclusion:
+### 结论：
 
 Both extensions use essentially the same code on Microsoft Edge as they do on Chromium, so it is expected they will have the same relative performance outcome. Given that uBlock Origin consumes 1/3 of CPU cycles to actually accomplish more than Adguard (uBO's defaults includes Peter Lowe's and malware lists), to claim that the results are completely reversed on Microsoft Edge is quite an extraordinary claim, and thus needs to be substantiated by more than just a completely subjective and data-less assessment such as "methodology is real life usage".
 
