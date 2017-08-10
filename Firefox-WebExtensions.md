@@ -22,7 +22,7 @@ uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟（几秒�
 
 根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有到了 Firefox 55 (beta) 版本你才可以打开 uBO 的弹出面板。
 
-~~然而似乎还有一个影响 Firefox for Android 55 下 webext 扩展安装的问题出现，浏览器会认为扩展是损坏的 -- 这不是只在 uBO/webext 版本安装时出现。因此现阶段Firefox 的 Android 版本最好还是停留在 uBO/旧版上。~~**更新：**该问题已修复： <https://bugzilla.mozilla.org/show_bug.cgi?id=1367494>。
+~~然而似乎还有一个影响 Firefox for Android 55 下 webext 扩展安装的问题出现，浏览器会认为扩展是损坏的 -- 这不是只在 uBO/webext 版本安装时出现。因此现阶段Firefox 的 Android 版本最好还是停留在 uBO/旧版上。~~ **更新：** 该问题已修复： <https://bugzilla.mozilla.org/show_bug.cgi?id=1367494>。
 
 ### 与 uBO/旧版的区别
 
