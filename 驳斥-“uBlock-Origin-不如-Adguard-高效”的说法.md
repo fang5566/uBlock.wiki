@@ -18,10 +18,10 @@ Adguard 2.6.7
 - 所有列表均保持最近更新
 
 复现步骤如下：
-1. Launch Chromium with only one of the blocker enabled
-    - with pinned Extensions tab + only one new tab
-    - no other extension
-2. Open Chromium's own Task manager, wait for garbage collection in extension
+1. 只开启 Chromium 里其中一个过滤工具
+    - 只打开固定的扩展标签页 + 一个新标签页
+    - 不安装其他扩展
+2. 打开 Chromium 的任务管理器，等待执行扩展垃圾收集
 3. Open background page of extension, select "Performance" pane
 4. Click "Record" button in performance pane
 5. Select the already opened "New tab" in browser
