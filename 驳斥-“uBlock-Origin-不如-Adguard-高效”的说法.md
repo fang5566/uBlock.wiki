@@ -22,18 +22,18 @@ Adguard 2.6.7
     - 只打开固定的扩展标签页 + 一个新标签页
     - 不安装其他扩展
 2. 打开 Chromium 的任务管理器，等待执行扩展垃圾收集
-3. Open background page of extension, select "Performance" pane
-4. Click "Record" button in performance pane
-5. Select the already opened "New tab" in browser
-6. Right click on 20-tabs bookmark folder (see below), and select "Open all bookmarks"
-7. Wait for all tabs to be loaded
-8. Activate each of the newly opened tab one after the other
-9. Click "Stop" button in Performance pane
-10. Screenshot results in "Performance" pane
+3. 打开扩展的后台页面，选择“性能”面板
+4. 点击性能面板的“记录”按钮
+5. 选择浏览器里已打开的“新标签页”
+6. 右键点击包含 20 个标签页的书签文件夹（参见下方），选择“打开所有书签”
+7. 等待所有标签页加载完毕
+8. 一个接一个激活新打开的标签页
+9. 点击性能面板的“停止”按钮
+10. 将“性能”面板里面的测试结果截图
 
-For the "memory usage" benchmark: all the same steps except developer tools of extension is not opened, and only Task manager is taken into account. Wait at least 2 minutes after step 8. before taking a screenshot of Task manager.
+针对“内存占用”的基准测试：所有步骤都相同，除了不打开扩展的开发工具，并且只考虑任务管理器。步骤 8 后等待至少 2 分钟再将任务管理器截图。
 
-20-tabs bookmark folder in bookmarks bar (perused from top posts on Hacker News in the last year, hence "real life usage"):
+书签栏的书签文件夹所包含的 20 个标签页（根据去年 Hacker News 精选出的热门网页，然后是“现实生活常用的网页”）：
 - http://www.hntoplinks.com/year/2
 - https://www.susanjfowler.com/blog/2017/2/19/reflecting-on-one-very-strange-year-at-uber
 - http://www.nature.com/news/these-seven-alien-worlds-could-help-explain-how-planets-form-1.21512?WT.mc_id=TWT_NatureNews
@@ -58,15 +58,15 @@ For the "memory usage" benchmark: all the same steps except developer tools of e
 
 测试结果：
 
-CPU usage (see pic):
-- uBlock Origin (top): 4,662.3 ms (3,403.6 ms + 1,258.7 ms)
-- Adguard (bottom): 14,424 ms (11,638.8 ms + 2,785.2 ms)
+CPU 使用率（参见下面图片）：
+- uBlock Origin（顶部）：4,662.3 毫秒（3,403.6 毫秒 + 1,258.7 毫秒）
+- Adguard（底部）：14,424 毫秒（11,638.8 毫秒 + 2,785.2 毫秒）
 
 ![c](https://user-images.githubusercontent.com/585534/28976229-1a45cc20-790b-11e7-83df-31372efd5e93.png)
 
-Memory usage after all tabs loaded (see pic, top is after browser launch + garbage collection and before all tabs opened):
-- uBlock Origin (left): 1,254 MB
-- Adguard (right): 1,535 MB
+所有标签页加载完毕后的内存占用值（参见下面图片，顶部是在浏览器启动 + 垃圾收集以及走的所有标签页打开之前）：
+- uBlock Origin（左侧）：1,254 MB
+- Adguard（右侧）：1,535 MB
 
 ![d](https://user-images.githubusercontent.com/585534/28976324-6910e2c2-790b-11e7-9388-3591daaed7b6.png)
 
