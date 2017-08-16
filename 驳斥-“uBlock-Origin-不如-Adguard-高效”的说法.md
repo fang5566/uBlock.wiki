@@ -72,8 +72,7 @@ CPU 使用率（参见下面图片）：
 
 ### 结论：
 
-Both extensions use essentially the same code on Microsoft Edge as they do on Chromium, so it is expected they will have the same relative performance outcome. Given that uBlock Origin consumes 1/3 of CPU cycles to actually accomplish more than Adguard (uBO's defaults includes Peter Lowe's and malware lists), to claim that the results are completely reversed on Microsoft Edge is quite an extraordinary claim, and thus needs to be substantiated by more than just a completely subjective and data-less assessment such as "methodology is real life usage".
-
+Microsoft Edge 上的两个扩展和 Chromium 上的一样，使用的是相同的代码，所以预计它们相对的性能测试结果也是一致的。考虑到 uBlock Origin 还得额外消耗 1/3 的 CPU 资源来完成比 Adgurad 更多的测试任务（uBO 的默认设置还包含了 Peter Lowe's 和恶意网站列表），在 Microsoft Edge 上的测试结果会完全反转的这种说法那是相当的奇葩，支撑这一说法的不过是一个完全主观、缺乏数据支撑的估计，比如“方法论来自现实生活中的日常使用”。
 ***
 
-Apparently, publishing results backed by data + methodology to debunk an unsubstantiated claim is ["attacking"](https://twitter.com/christianbute/status/893523529437765632). [Subjectivity](https://en.wikipedia.org/wiki/Subjectivity), [bias](https://en.wikipedia.org/wiki/Bias), [placebo effect](https://en.wikipedia.org/wiki/Placebo) are a thing, and a way to counter these is to stick to objective data, which is what I did above.
+很显然，公布由数据和方法论共同支撑的测试结果来驳斥一个未经证实的说法是一种[“攻击”](https://twitter.com/christianbute/status/893523529437765632)。[主观想法](https://en.wikipedia.org/wiki/Subjectivity)、[偏见](https://en.wikipedia.org/wiki/Bias)、[安慰剂效应](https://en.wikipedia.org/wiki/Placebo) 是一回事，对付它们的办法就是坚持使用客观数据，就像我在上面做的那样。
