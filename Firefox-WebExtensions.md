@@ -1,3 +1,5 @@
+在 uBO/webext 稳定版发布之前本文会时常更新。
+
 | 暂定时间表 | 7 月 19 日 | 8 月 22 日 | 10 月 3 日 | 11 月 14 日 |
 | ----- |:-----:|:-----:|:-----:|:-----:|
 | Firefox 正式版：  | Firefox 54 | Firefox 55 | Firefox 56 | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
@@ -6,7 +8,10 @@
 | 阻碍性问题 |       | ~~[1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)~~ |       |
 | 非阻碍性问题 |       | [1313401](https://bugzilla.mozilla.org/show_bug.cgi?id=1313401) |       | 
 
-在 uBO/webext 稳定版发布之前本文会时常更新。
+- **uBO/legacy**：兼容 Firefox 24 到 Firefox 56
+- **uBO/webext-hybrid**：兼容 Firefox 54 到 Firefox 56
+    - 用于从 uBO/legacy 迁移数据到to uBO/webext
+- **uBO/webext**：兼容 Firefox 54 和更高版本
 
 ### 首次安装
 
