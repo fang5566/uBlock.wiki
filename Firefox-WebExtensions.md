@@ -1,8 +1,8 @@
 在 uBO/webext 稳定版发布之前本文会时常更新。
 
-| 暂定时间表 | 7 月 19 日 | 8 月 22 日 | 10 月 3 日 | 11 月 14 日 |
+| 暂定时间表 | 7 月 19 日 | 8 月 22 日 | 9 月 19 日 | 11 月 14 日 |
 | ----- |:-----:|:-----:|:-----:|:-----:|
-| Firefox 正式版：  | Firefox 54 | Firefox 55 | Firefox 56 | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
+| Firefox 正式版  | Firefox 54 | Firefox 55 |        |         | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
 | AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
 | AMO 稳定通道 |       | 混合型<br>uBO/webext | uBO/webext |       |
 | 阻碍性问题 |       | ~~[1367494](https://bugzilla.mozilla.org/show_bug.cgi?id=1367494)~~ |       |
@@ -42,11 +42,7 @@ uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟（几秒�
 
 uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/)时提供给所有用户。
 
-当然因为一些实际的理由，uBO/webext 的稳定版得在 Firefox 57 正式版到来前出现在 AMO。
-
-所以我打算试着这么做：在 Firefox 57 的前一个正式版发布 uBO/webext 的稳定版，也就是 Firefox 56 正式版。
-
-然而，在将 uBO/webext 带到 AMO 的稳定通道之前，我必须先发布一个 uBO/webext-hybrid 版本，这是无缝转换到 uBO/webext 的必要步骤。再说，在 Firefox 56 的前一个版本，也就是 Firefox 55 正式版到来时就先发布一个 uBO/webext-hybrid 版也是合理的。
+However, before releasing uBO/webext to stable channel on AMO, I must release uBO/webext-hybrid first, a necessary step for a seamless transition to uBO/webext.
 
 下面是未来几个 Firefox 正式版的发布日期，来自于 [RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)：
 
@@ -54,19 +50,14 @@ uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mo
 - Firefox 56：9 月 26 日
 - Firefox 57：11 月 14 日
 
-下面是理想情况下的扩展发布计划：
+下面是我的扩展发布计划：
 
 - 8 月 8 日 + 2 周
     - uBO/webext-hybrid 版本发布到 AMO 的稳定通道
     - uBO/webext 发布到 AMO 的开发通道
-- 9 月 26 日 + 2 周
+- uBO/webext-hybrid 发布 + 4 周 = 9 月 19 日
     - uBO/webext 发布到 AMO 的稳定通道
-
-但这只是理论上的情形：
-- uBO/webext-hybrid 版本还未准备好提供给 Firefox for Android：
-    - Firefox for Android 54：无法访问弹出面板或控制面板。
-    - Firefox for Android 55 (beta)：会出现“从 addons.cdn.mozilla.net 下载的附加组件无法被安装，因为它似乎是损坏的”的提示。
-    - Firefox for Android 56 (nightly)：正常使用。
+    - 如果 uBO/webext-hybrid 比预计更快被大多数用户使用的话，发布可能被会提前。
 
 ### uBO/legacy 版本的未来
 
