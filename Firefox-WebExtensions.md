@@ -10,7 +10,7 @@
 
 - **uBO/legacy**：兼容 Firefox 24 到 Firefox 56
 - **uBO/webext-hybrid**：兼容 Firefox 54 到 Firefox 56
-    - 用于从 uBO/legacy 迁移数据到to uBO/webext
+    - 用于从 uBO/legacy 迁移数据到 uBO/webext
 - **uBO/webext**：兼容 Firefox 54 和更高版本
 
 ### 首次安装
@@ -67,7 +67,7 @@ uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mo
 
 就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候计划会有所改变。
 
-我不希望使用旧版本 Firefox 的用户测试并汇报 uBO 的问题，因为我没有精力对所有老版本 Firefox 的用户进行测试。
+我不希望使用旧版本 Firefox 的用户测试并汇报 uBO 的问题，因为我没有时间对所有老版本 Firefox 的用户进行测试。
 
 ### 其他
 
