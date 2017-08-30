@@ -1,4 +1,4 @@
-**摘要：**相比 _Adblock Plus_ ("ABP") 不加区分地将超过 13,000 条通用 CSS 规则插入到每个页面和框架，_HTTP Switchboard_ ("HTTPSB") 最多只插入少量的通用 CSS 规则。HTTPSB 的做法是对网页进行一次快速调查，动态减少需要插入页面和框架的通用 CSS 选择符数量。举例来说：对于 [wired.com](http://www.wired.com/)，ABP 会插入超过 13,000 个通用 CSS 选择符，而 **HTTPSB 仅插入 8 个**；对于无广告存在的网页，ABP 依然会插入超过 13,000 个 CSS 选择符，**HTTPSB 则一个也没插入**。
+**摘要：** 相比 _Adblock Plus_ ("ABP") 不加区分地将超过 13,000 条通用 CSS 规则插入到每个页面和框架，_HTTP Switchboard_ ("HTTPSB") 最多只插入少量的通用 CSS 规则。HTTPSB 的做法是对网页进行一次快速调查，动态减少需要插入页面和框架的通用 CSS 选择符数量。举例来说：对于 [wired.com](http://www.wired.com/)，ABP 会插入超过 13,000 个通用 CSS 选择符，而 **HTTPSB 仅插入 8 个**；对于无广告存在的网页，ABP 依然会插入超过 13,000 个 CSS 选择符，**HTTPSB 则一个也没插入**。
 
 ***
 
@@ -8,13 +8,13 @@
 
 文中提到 ABP 元素隐藏规则的实现方式是在每个页面和框架里插入一个[巨大的样式表](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)，而大家却都归咎于 Firefox 的问题，这困扰到了我。
 
-不加区分地插入数量如此巨大的 CSS 规则没有任何意义，而这也是我认为要**首先**解决的问题，而不是让 Firefox 自己来解决。
+不加区分地插入数量如此巨大的 CSS 规则没有任何意义，而这也是我认为要 **首先** 解决的问题，而不是让 Firefox 自己来解决。
 
 这促使我添加对 ABP 修饰规则的实际支持：很容易看出在经过实际编写以后，代码是可以有所改进的。因此在 [0.9.4.0 版本](/gorhill/httpswitchboard/wiki/Change-log#0940)里，我开始支持 ABP 的修饰规则。
 
 它与 ABP 实现方式最大的不同在于只有和页面有关的 CSS 规则才会被插入，意味着在一个典型的广告类网页最多也只有少量规则被插入，普通网页甚至不会有规则被插入，这与 ABP 在每个页面都插入 20,000 条 CSS 规则（[按照 ABP 开发者所说](https://blog.mozilla.org/nnethercote/2014/05/14/adblock-pluss-effect-on-firefoxs-memory-usage/comment-page-1/#comment-11173)）完全相反。例如，在关闭矩阵过滤功能的情况下打开 [www.wired.com](http://www.wired.com/)，HTTPSB 只插入**一条 CSS 规则**。
 
-[**编辑：**在过滤规则覆盖范围从 87% 扩展到 99% 以后，目前插入到 Wired 首页的 CSS 规则数量为八个：`#header + #content > #left > #rlblock_left`、`.displayAd`、`.widget_widget_widgetwiredadtile`、`.WiredWidgetsMarketing`、`#post_nav`、`#magazine_rightRail_A`、`#leaderboard` 和 `#featured`]
+[**编辑：** 在过滤规则覆盖范围从 87% 扩展到 99% 以后，目前插入到 Wired 首页的 CSS 规则数量为八个：`#header + #content > #left > #rlblock_left`、`.displayAd`、`.widget_widget_widgetwiredadtile`、`.WiredWidgetsMarketing`、`#post_nav`、`#magazine_rightRail_A`、`#leaderboard` 和 `#featured`]
 
 考虑到这项特性还在 beta 测试初期，在写这篇文章的时候，所有修饰规则里大约有 87% 规则都已经得到支持（没有任何性能问题，支持剩余规则也只是时间问题，且没有什么影响）。需要注意的是我并没有花太多时间尝试进一步优化以便确认它的确改善了内存占用和网页载入速度（不插入 20,000 条 CSS 规则对浏览器解析网页的速度有显著提升）。
 
