@@ -1,7 +1,7 @@
 在 uBO/webext 稳定版发布之前本文会时常更新。
 
-| 暂定时间表 | 7 月 19 日 | 8 月 22 日 | 9 月 19 日 | 11 月 14 日 |
-| ----- |:-----:|:-----:|:-----:|:-----:|
+| 暂定计划表 | 7 月 19 日 | 8 月 10 日 | 8 月 22 日 | 9 月 19 日 | 11 月 14 日|
+| ----- |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Firefox 正式版  | Firefox 54 | Firefox 55 |        |         | [Firefox 57](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) |
 | AMO 开发通道 | [混合型<br>uBO/webext](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/versions/beta) | uBO/webext |       |       |
 | AMO 稳定通道 |       | 混合型<br>uBO/webext | uBO/webext |       |
@@ -15,13 +15,15 @@
 
 ### 首次安装
 
-uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟（几秒钟），这是由于 uBO/webext-hybrid 会从旧版导入所有存储数据到 webext 版。但它只会在 uBO/webext-hybrid 首次执行时发生，此后这个导入步骤将会被跳过。
+uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟<sup>[1]</sup>，这是由于 uBO/webext-hybrid 会从旧版导入所有存储数据到 webext 版。但它只会在 uBO/webext-hybrid 首次执行时发生，此后这个导入步骤将会被跳过。
 
 如果你随后卸载了 uBO/webext-hybrid，那么 Firefox 也会移除扩展的 webext 存储数据，一旦你再次安装 uBO/webext-hybrid 版本，导入也将再次发生。
 
 注意 uBO/webext-hybrid 在 `about:addons` 里仍会被标记为“旧式”，因为 uBO/webext-hybrid 是一个真正的[内嵌式 WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedded_WebExtensions) 扩展。一旦首次安装时旧式存储数据被 thin legacy wrapper 导入，uBO/webext-hybrid 运行起来就完全和纯 webext 版本一样，尽管它仍标记为“旧式”。
 
 旧式存储数据会被 uBO/webext-hybrid 原封不动保留，所以如果你短期之内不想使用 webext-hybrid 版，你都还是可以回到 uBO/legacy（旧版稳定版）。
+
+<sub>[1] 由于我的 CPU 较主流 CPU 更老旧，所以在默认设置和列表的情况下会有几秒钟延迟。你开启的规则列表越多，延迟也更久。</sub>
 
 ### Firefox for Android
 
@@ -38,11 +40,11 @@ uBO/webext-hybrid 版本首次执行时你可能会明显感到延迟（几秒�
 
 ### 暂定时间表
 
-如上所述，当前版本的 uBO/webext-hybrid 是一个 _真正_ 的内嵌式 WebExtension 扩展。而完全 webext 版本的 uBO，也就是 uBO/webext 目前可在 [Releases 版块](https://github.com/gorhill/uBlock/releases)下载到。
+如上所述，当前版本的 uBO/webext-hybrid 是一个 _真正_ 的内嵌式 WebExtension 扩展。而完全 webext 版本的 uBO，也就是 uBO/webext 目前可在 [Releases 版块](https://github.com/gorhill/uBlock/releases)下载到，或者在 [AMO 的开发通道](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/beta)下载到。
 
 uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/)时提供给所有用户。
 
-However, before releasing uBO/webext to stable channel on AMO, I must release uBO/webext-hybrid first, a necessary step for a seamless transition to uBO/webext.
+然而，在 uBO/webext 发布到 AMO 的稳定通道之前，我必须先发布 uBO/webext-hybrid 版本，它是无缝过渡到 uBO/webext 的必要步骤。
 
 下面是未来几个 Firefox 正式版的发布日期，来自于 [RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)：
 
@@ -64,6 +66,8 @@ However, before releasing uBO/webext to stable channel on AMO, I must release uB
 对于所有基于 Firefox 53 及以下版本的 Firefox 及其衍生浏览器，开发通道的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须手动安装这里提供的 `xpi` 版本，或安装[ AMO 提供的 uBO 稳定版](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/)。
 
 就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候计划会有所改变。
+
+我不希望使用旧版本 Firefox 的用户测试并汇报 uBO 的问题，因为我没有精力对所有老版本 Firefox 的用户进行测试。
 
 ### 其他
 
