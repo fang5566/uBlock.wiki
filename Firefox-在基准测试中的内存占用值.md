@@ -1,4 +1,4 @@
-**注意：**以下是使用 Firefox 52 和 Chromium 59 测试得到的最新结果。之前的基准测试情况参见：
+**注意：** 以下是使用 Firefox 52 和 Chromium 59 测试得到的最新结果。之前的基准测试情况参见：
 
 - Firefox 41/Chromium 45: [参见该历史版本](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC/dbeb5a2a6b01411413d9b29071374c0b5d5bed79)
 - Firefox 35/Chromium 39: [参见该文章](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC%EF%BC%882015-03-07%EF%BC%89)
@@ -41,12 +41,12 @@
 - **Firefox 52**（基准测试结果更新于 2017 年 4 月 3 日）
     - FF 52.0 需要测量两部分：主进程 + 网页内容
     - 不安装过滤扩展： 175 MB + 1,397 MB = **1,572 MB**（将此作为参考值）
-    - **Adblock Plus** 2.8.2：241 MB + 626 MB = **867 MB**（比参考值_少_ 705 MB）
-    - **uBlock Origin** 1.11.4：176 MB + 488 MB = **664 MB**（比参考值_少_ 908 MB，比 ABP _少_ 203 MB）
+    - **Adblock Plus** 2.8.2：241 MB + 626 MB = **867 MB**（比参考值 _少_ 705 MB）
+    - **uBlock Origin** 1.11.4：176 MB + 488 MB = **664 MB**（比参考值 _少_ 908 MB，比 ABP _少_ 203 MB）
 - **Chrome 59**（基准测试结果更新于 2017 年 4 月 3 日）
     - 不安装过滤扩展：**1,615 MB**（将此作为参考值）
-    - **Adblock Plus** 1.13.2：**1,253 MB**（比参考值_少_ 362 MB）
-    - **uBlock Origin** 1.11.4：**832 MB**（比参考值_少_ 783 MB，比 ABP _少_ 421 MB）
+    - **Adblock Plus** 1.13.2：**1,253 MB**（比参考值 _少_ 362 MB）
+    - **uBlock Origin** 1.11.4：**832 MB**（比参考值 _少_ 783 MB，比 ABP _少_ 421 MB）
 
 **重要说明：** 你不能直接比较两款浏览器的内存占用值，它们各自的运行机制不尽相同。本基准测试更多的是比较同一个浏览器内不同过滤扩展的内存占用量。
 
