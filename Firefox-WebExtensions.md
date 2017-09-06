@@ -63,7 +63,7 @@ uBO/webext 的稳定版必须要在 [Firefox 57 正式版发布](https://blog.mo
 
 ### uBO/legacy 版本的未来
 
-对于所有基于 Firefox 53 及以下版本的 Firefox 及其衍生浏览器，开发通道的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须手动安装这里提供的 `xpi` 版本，或安装[ AMO 提供的 uBO 稳定版](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/)。
+对于所有基于 Firefox 52 及以下版本的 Firefox 及其衍生浏览器，开发通道的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须手动安装这里提供的 `xpi` 版本，或安装[ AMO 提供的 uBO 稳定版](https://addons.mozilla.org/zh-CN/firefox/addon/ublock-origin/)。
 
 就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候计划会有所改变。
 
