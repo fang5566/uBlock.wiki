@@ -1,14 +1,14 @@
 ### 使用 uBO/webext 的用户请仔细阅读
 
-There are many [reports](http://forums.mozillazine.org/viewtopic.php?p=14764474#p14764474) of people experiencing issues with some web sites, or images not loading, etc. Turns out many of these are a result of using some legacy extensions along uBO/webext. For instance, Reek's AAK in [GreaseMonkey](https://www.reddit.com/r/uBlockOrigin/comments/6xl3em/image_links_suddenly_blocked_by_ublock_origin/) has been [causing](https://www.reddit.com/r/firefox/comments/6x8hbe/ublock_origin_is_a_webextension_in_amo_stable/dmf6j5k/) issues with images not loading.
+有许多用户[报告](http://forums.mozillazine.org/viewtopic.php?p=14764474#p14764474)说使用时遇到部分网站无法正常显示，或图片无法正常加载等问题。我发现其中有许多问题是由于在 uBO/webext 以外还使用了一些旧式扩展。例如，在 [GreaseMonkey](https://www.reddit.com/r/uBlockOrigin/comments/6xl3em/image_links_suddenly_blocked_by_ublock_origin/) 里开启了 Reek's AAK 脚本[导致](https://www.reddit.com/r/firefox/comments/6x8hbe/ublock_origin_is_a_webextension_in_amo_stable/dmf6j5k/) 图片无法载入。
 
-If you experience such issue, you will have to disable all your legacy extensions and see if this fixes your issue. If so, then you will have to re-enable your legacy extension one by one to find the one(s) causing the problem.
+如果遇到这类问题，你必须禁用所有旧式扩展看看问题是否解决。如果问题解决，你再一个一个启用旧式扩展来查找是哪个扩展引起的问题。
 
-Those legacy extensions can cause multi-process to be disabled in your browser, and apparently when multi-process is disabled, this can cause many cases of [page load failure](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27).
+部分旧式扩展会导致浏览器禁用多进程模式，显然多进程被关闭后会产生许多[页面载入失败](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27)问题。
 
-Everything is moving to WebExtensions, so it might be just a good time to start giving up on legacy extensions, they are not going to be supported at all in a couple of weeks when Firefox 57 is released.
+所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。
 
-There are also Firefox issues specific to webext extensions which can cause a web page to load improperly:
+还有一些特定的 webext 扩展会导致 Firefox 无法正确载入页面：
 
 - [Extension with listener at webRequest.onHeadersReceived breaks navigation (crash/blank page) when the previous page performs sync XHR upon unload](https://bugzilla.mozilla.org/show_bug.cgi?id=1401516)
 - [Empty page using uBo / ABP webext (even whitelisting the site)](https://bugzilla.mozilla.org/show_bug.cgi?id=1396226)
