@@ -1,8 +1,8 @@
-Stable release of uBO/webext has been available on AMO since early September 2017. uBO/webext is compatible with Firefox 52 and above. With Firefox 52 specifically, some features in uBO/webext may be disabled.
+uBO/webext 的稳定版早在 2017 年 9 月就在 AMO 上发布了，兼容 Firefox 52 及更高版本。对于 Firefox 52，uBO/webext 部分功能可能会被禁用。
 
-- [Read carefully if using uBO/webext](#read-carefully-if-using-ubowebext)
+- [使用 uBO/webext 的用户请仔细阅读](#使用-ubowebext-的用户请仔细阅读)
 - [Firefox for Android](#firefox-for-android)
-- [Future of uBO/legacy](#future-of-ubolegacy)
+- [uBO/legacy 版本的未来](#ubolegacy-版本的未来)
 
 ### 使用 uBO/webext 的用户请仔细阅读
 
@@ -24,24 +24,24 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 另一个选择是安装 [uBO 1.13.8](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/?page=1#version-1.13.8) 并取消它的自动更新功能。
 
-Having issues with uBO's cache storage being wiped-out on every restart of the browser? See if <http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189> helps.
+你是否有遇到每次重启浏览器后 uBO 的缓存数据都被清空的情况？不妨看看这篇帖子<http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189>是否有帮助。
 
 ### Firefox for Android
 
-**Firefox for Android 56:** you can access the popup panel using the "uBlock Origin" menu entry. However, the dashboard can't be accessed through `about:addons`. This is fixed in Firefox for Android 57. The workaround is to open uBO's dashboard through uBO's popup panel. Once you access the dashboard, you could create a bookmark out of it to allow direct access in the future.
+**Firefox for Android 56：**你可以使用 “uBlock Origin” 的菜单项来访问弹出面板，但无法通过 `about:addons` 访问控制面板。该问题已在 Android 57 得到修复。目前版本的临时解决办法是通过 uBO 的弹出面板来打开控制面板。一旦你打开了控制面板，你可以创建一个书签方便以后直接访问它。
 
-**Firefox for Android 55:** As per [documentation](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android), only with Firefox Mobile 55 (beta) you can access uBO's popup panel.
+**Firefox for Android 55：**根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有 Firefox 55 (beta) 版本才允许你直接打开 uBO 的弹出面板。
 
 ### 与 uBO/legacy 的区别
 
 - `script:contains` 过滤规则会失效
      - uBO 自带的规则列表早就停止依靠这种规则语法解决所报告的过滤问题。
 - ~~修饰规则不再使用浏览器的用户样式~~ [已在 f32868766340e2fb8ec689f4b5683a413de847b6 中修复](https://github.com/gorhill/uBlock/commit/f32868766340e2fb8ec689f4b5683a413de847b6)
-- uBO/webext 访问后台网络请求的能力受到限制，相比之下 uBO/legacy 可以完全访问所有后台网络请求。例如，你无法看到（和屏蔽）其他扩展建立的网络请求。相关的 bug 说明参见：["Support moz-extension: urls in MatchPattern"](https://bugzilla.mozilla.org/show_bug.cgi?id=1271354#c14).
+- uBO/webext 访问后台网络请求的能力受到限制，相比之下 uBO/legacy 可以完全访问所有后台网络请求。例如，你无法看到（和屏蔽）其他扩展建立的网络请求。相关的 bug 说明参见：["Support moz-extension: urls in MatchPattern"](https://bugzilla.mozilla.org/show_bug.cgi?id=1271354#c14)。
 
 ### uBO/legacy 版本的未来
 
-对于所有基于 Firefox 52 及以下版本的 Firefox 及其衍生浏览器，来自 <https://addons.mozilla.org/> 的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须[手动安装 `xpi` 版本](https://github.com/gorhill/uBlock/tree/master/dist#firefox-legacy)。
+对于所有基于 Firefox 52 及以下版本的 Firefox 及其衍生浏览器，来自 <https://addons.mozilla.org/> 的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须[手动安装这个 `xpi` 版本](https://github.com/gorhill/uBlock/tree/master/dist#firefox-legacy)。
 
 就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候计划会有所改变。
 
