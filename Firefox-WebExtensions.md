@@ -14,7 +14,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 部分旧式扩展会导致浏览器禁用多进程模式，显然**多进程被关闭**后会产生许多[页面载入失败](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27)问题。
 
-所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。
+所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。不妨看看你的旧式扩展里是否有对应的 beta webext 版本，例如这里就有[AMO 上的 beta webext 版本的 Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/beta)。
 
 还有一些特定的 webext 扩展会导致 Firefox 无法正确载入页面：
 
