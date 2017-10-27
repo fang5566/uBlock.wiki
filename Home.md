@@ -45,6 +45,7 @@
 - [部署 uBlock Origin](https://github.com/fang5566/uBlock/wiki/部署-uBlock-Origin)
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
+    - [使用 Firefox uBO/webext 的用户请仔细阅读](https://github.com/fang5566/uBlock/wiki/Firefox-WebExtensions)
 - [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
     - [我对网上商店一些评论的回答](https://github.com/fang5566/uBlock/wiki/我对网上商店一些评论的回答)
