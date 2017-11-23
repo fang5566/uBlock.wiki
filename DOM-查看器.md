@@ -1,5 +1,6 @@
+uBlock Origin 自带了一个定制的 DOM 查看器，可配合元素选择器辅助创建修饰规则（点击 `</>` 即可使用）：
 
-uBlock Origin 自带了一个定制的 DOM 查看器，可配合元素选择器辅助创建修饰规则。
+![a](https://user-images.githubusercontent.com/585534/33130150-5d6201da-cf60-11e7-9637-831792c96e7e.png)
 
 这个定制的 DOM 查看器并不 hook 到浏览器自带的 DOM 查看器，因此它具有以下优点：
 - 便携性好：不依赖特定的浏览器 API。
