@@ -35,7 +35,7 @@
  **修饰过滤**
  基于实体的过滤规则 |     | [是](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#基于实体的修饰规则)
  `-abp-properties` | 是 | [否](https://github.com/gorhill/uBlock/issues/139)
- `:has` | ~~[尚未支持](https://issues.adblockplus.org/ticket/2360)~~ yes (`:-abp-has`) | 是
+ `:has` | ~~[尚未支持](https://issues.adblockplus.org/ticket/2360)~~ 是 (`:-abp-has`) | 是
  `:has-text` | [是](https://issues.adblockplus.org/ticket/5249) (`-abp-contains`) | 是
  `:if` `:if-not`<br>`:matches-css` `:matches-css-before` `:matches-css-after`<br>`:xpath` |     | 是
  `:style` | [否](https://issues.adblockplus.org/ticket/756) | 是
