@@ -39,8 +39,10 @@
  `:has-text` | [是](https://issues.adblockplus.org/ticket/5249) (`-abp-contains`) | 是
  `:if` `:if-not`<br>`:matches-css` `:matches-css-before` `:matches-css-after`<br>`:xpath` |     | 是
  `:style` | [否](https://issues.adblockplus.org/ticket/756) | 是
- `script:contains` |     | 仅支持旧式 Firefox
+ `script:contains` |     | 是
  `script:inject`<br><sup>对付反过滤工具的关键</sup> |     | 是
+ **HTML 过滤**
+ 可即时修改响应数据<br><sup>WebExtensions uBO 1.15+</sup> |     | [是](https://github.com/fang5566/uBlock/wiki/静态过滤规则语法#html-规则)
  **隐私**
  高级用户默认设置<br><sup>uBO 没有通过其变现，没有对高级用户[妥协](https://adblockplus.org/forum/viewtopic.php?f=17&t=50215)的压力</sup> |     | 是
  禁止预读取 |     | [是](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#禁止预读取)
