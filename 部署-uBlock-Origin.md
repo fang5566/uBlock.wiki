@@ -29,3 +29,4 @@
 下面是在部署 uBO 时与自定义设置有关的 issue，里面的一些建议可能会对你有所帮助：
 - https://github.com/gorhill/uBlock/issues/832
 - https://github.com/gorhill/uBlock/issues/531
+- https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002
