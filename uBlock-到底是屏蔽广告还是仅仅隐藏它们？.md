@@ -1,25 +1,3 @@
-最近我听到许多关于 uBlock 的不实消息，这些消息并不意外地都来自匿名的渠道。
-
-我会将它们正式记录在这里。
-
-最近有很多人在各种场合用低劣的手段抨击 uBlock，下面是一个典型的说辞：
-
-> 最近有人发现 uBlock 实际上没有"屏蔽"广告，仅仅是在显示以后隐藏它们，而 Adblock 才真正是在广告显示之前就屏蔽了。 
-
-这种说法是想通过歪曲事实引起人们对 uBlock 的担忧，这类不实消息也恰巧有利于现有的广告过滤工具，甚至有利于对现有广告过滤工具的用户有兴趣的一部分人。
-
-还有一则流言，是我[最近](https://np.reddit.com/r/explainlikeimfive/comments/363569/eli5_how_come_adblockublock_doesnt_let_the_ad/crafo5p?context=3)在[多](https://np.reddit.com/r/AskReddit/comments/35s2je/whats_a_product_that_everybody_uses_but_nobody/cr7h8l6)[地](https://twitter.com/1v1MeInBed/status/611658444244951040)所[看到](https://www.reddit.com/r/softwaregore/comments/3g8gg3/youtube_has_found_a_new_way_to_prevent_you_from/ctvybvc)的说法：
-
-> ublock 屏蔽广告的方式和 adblock plus 类似，但会触发广告的 API 让人觉得广告已经看过了。
-
-完全不对。uBlock Origin 不会"触发"任何"广告的 API"（不管这是什么）。它是根据过滤规则列表或[动态过滤规则](https://github.com/fang5566/uBlock/wiki/动态过滤)来屏蔽网络请求，防止你的浏览器连接到远端服务器。
-
-***
-
-任何声称 uBlock 无法按照预期屏蔽网络请求的人都应该新建一个 [issue](https://github.com/gorhill/uBlock/issues) 并附带**所有**细节描述 。如果该 issue 无法得到满意处理，这些人应该向 [PRISM Break project](https://github.com/nylira/prism-break/issues) 报告他们发现的问题及证据以保证 [uBlock](https://prism-break.org/en/projects/ublock-origin/) 从该项目中移除。
-
-***
-
 uBlock 有两种[兼容 ABP 的过滤规则](https://adblockplus.org/zh_CN/filters)，分别是网络规则和修饰规则，其中_修饰规则_ 可以认为是 Adblock Plus("ABP") 的_元素隐藏_ 规则。
 
 #### 网络规则
