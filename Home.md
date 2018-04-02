@@ -1,8 +1,8 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
-- [关于 Chromium 版本需要获取的权限](https://github.com/fang5566/uBlock/wiki/关于扩展需要获取的权限)
+- [权限](https://github.com/fang5566/uBlock/wiki/权限)
     - [uBlock 还值得相信吗？](https://github.com/fang5566/uBlock/wiki/uBlock-还值得相信吗？)
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/隐私政策)
-- [“如何...”系列](https://github.com/fang5566/uBlock/wiki/“如何...”系列)
+- 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装。
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
         - [基于站点的开关](https://github.com/fang5566/uBlock/wiki/基于站点的开关)
@@ -46,12 +46,13 @@
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
     - [使用 Firefox uBO/webext 的用户请仔细阅读](https://github.com/fang5566/uBlock/wiki/Firefox-WebExtensions)
-- [常见问题](https://github.com/fang5566/uBlock/wiki/FAQ)
-- 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装
-    - [我对网上商店一些评论的回答](https://github.com/fang5566/uBlock/wiki/我对网上商店一些评论的回答)
-- [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
-- [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
-- 各种与性能/效率有关的话题
+- Good external guides:
+    - [How to use uBlock Origin advanced user mode tutorial](https://www.youtube.com/watch?v=2lisQQmWQkY)
+    - [Firefox: uBlock Origin – Firefox-Kompendium Teil2](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
+- Unsorted topics: <details><summary>expand</summary>
+    - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
+    - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
+    - [“如何...”系列](https://github.com/fang5566/uBlock/wiki/“如何...”系列)
     - [从内存占用角度阐述 uBlock 安装以后内部发生了什么](https://github.com/fang5566/uBlock/wiki/从内存占用角度阐述-uBlock-安装以后内部发生了什么)
     - [uBlock 和 ABP 在运行效率方面的对比](/fang5566/uBlock/wiki/uBlock-和-ABP-在运行效率方面的对比)
     - [不同时期测得的扩展本身内存占用值](https://github.com/fang5566/uBlock/wiki/不同时期测得的扩展本身内存占用值)
@@ -63,7 +64,4 @@
     - [uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](/fang5566/uBlock/wiki/uBlock-和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较)
     - [关于“那个扩展显示的屏蔽内容更多！”的说法](https://github.com/fang5566/uBlock/wiki/关于“那个扩展显示的屏蔽内容更多！”的说法)
     - [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/通过不同视频并排比较复杂网页的载入速度)
-- [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
-
-</br>
-</br>
+    - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
