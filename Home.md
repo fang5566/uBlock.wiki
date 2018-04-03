@@ -46,10 +46,10 @@
 - [故障排除](https://github.com/fang5566/uBlock/wiki/故障排除)
     - [已知会卸载 uBlock Origin 的软件](https://github.com/fang5566/uBlock/wiki/已知会卸载-uBlock-Origin-的软件)
     - [使用 Firefox uBO/webext 的用户请仔细阅读](https://github.com/fang5566/uBlock/wiki/Firefox-WebExtensions)
-- Good external guides:
+- 优秀的外部指南：
     - [How to use uBlock Origin advanced user mode tutorial](https://www.youtube.com/watch?v=2lisQQmWQkY)
     - [Firefox: uBlock Origin – Firefox-Kompendium Teil2](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
-- Unsorted topics: <details><summary>expand</summary>
+- 未分类的主题：<details><summary>展开</summary>
     - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
     - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
     - [“如何...”系列](https://github.com/fang5566/uBlock/wiki/“如何...”系列)
