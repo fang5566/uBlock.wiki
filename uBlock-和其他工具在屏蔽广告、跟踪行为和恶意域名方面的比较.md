@@ -91,7 +91,7 @@ uBlock 和 Disconnect 无需额外配置，其他过滤工具则需要额外配�
     facebook.com facebook.net * noop
     twitter.com twitter.com * noop
 
-有了这几条动态过滤规则，你就可以将 uBlock 中 _“成对的第一方/第三方网域 ”_数值从 491 减少到 318，附带网页载入速度明显提高。
+有了这几条动态过滤规则，你就可以将 uBlock 中 _“成对的第一方/第三方网域 ”_ 数值从 491 减少到 318，附带网页载入速度明显提高。
 
 如果要在特定站点将上面所屏蔽的域名放行也很简单，比如你想在访问 AnandTech 时使用 Twitter 的 widget，只要将 `twitter.com` 设置为本地 _noop_ 即可，在使用动态过滤矩阵时鼠标指向并点击一下就可以了。
 
