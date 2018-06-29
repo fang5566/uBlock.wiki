@@ -6,7 +6,7 @@
 
 管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
 
-对于 **Firefox**，请参考这条评论：https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002
+对于 **Firefox**，请参考 Mozilla 文档中关于 [“Native manifests”](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests) 的部分（["Managed storage manifests"](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests) 及[其路径](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests#Manifest_location)这段）。你也可以看看是 uBO issue 跟踪里的[这条评论](https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002)。
 
 对于 **Firefox 旧版**，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
 
