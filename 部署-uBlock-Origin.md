@@ -6,9 +6,11 @@
 
 管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
 
-对于 Firefox，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
+对于 **Firefox**，请参考这条评论：https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002
 
-对于 Chrome，`adminSettings` 设置项必须是扩展策略的一部分。参见 <http://www.chromium.org/administrators/configuring-policy-for-extensions>。
+对于 **Firefox 旧版**，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
+
+对于 **Chrome**，`adminSettings` 设置项必须是扩展策略的一部分。参见 <http://www.chromium.org/administrators/configuring-policy-for-extensions>。
 
 这种部署方式还是一个半成品，它有一些限制。例如，它还无法做到将管理员设置和用户设置进行合并，它只能是被覆盖。如果时间允许的话，我希望最终能解决这个问题（参见 https://github.com/gorhill/uBlock/issues/832#issuecomment-248138558）。
 
@@ -29,4 +31,4 @@
 下面是在部署 uBO 时与自定义设置有关的 issue，里面的一些建议可能会对你有所帮助：
 - https://github.com/gorhill/uBlock/issues/832
 - https://github.com/gorhill/uBlock/issues/531
-- https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002
+- https://github.com/gorhill/uBlock/issues/2986#issuecomment-333198882
