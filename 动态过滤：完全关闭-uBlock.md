@@ -8,7 +8,7 @@
 
 但不管怎样，我还是将完全"禁用" uBlock 的功能开放给了[高级用户](https://github.com/fang5566/uBlock/wiki/高级用户特性)，只不过它是通过创建一条针对所有网络请求的全局 `allow` 规则来实现的：
 
-![全局允许所有请求](https://vgy.me/5eUSeO.png)
+![全局允许所有请求](https://user-images.githubusercontent.com/886325/42134019-c298f4ba-7d33-11e8-8bba-f8f20aae8034.png)
 
 虽然它更像是 _"允许所有域名下的所有请求 "_，但作用和 _"全局关闭 uBlock"_ 是完全一样的。你可以点击橡皮擦按钮回退此操作。
 
