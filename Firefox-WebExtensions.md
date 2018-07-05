@@ -14,23 +14,29 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 部分旧式扩展会导致浏览器禁用多进程模式，显然**多进程被关闭**后会产生许多[页面载入失败](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27)问题。
 
+**Update (2018-06-30)**: if you experience above problems in Waterfox then this problem will probably be fixed in next Waterfox release (56.2.2-56.3?)
+
 所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。不妨看看你的旧式扩展里是否有对应的 beta webext 版本，例如这里就有[AMO 上的 beta webext 版本的 Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/beta)。
 
 还有一些特定的 webext 扩展会导致 Firefox 无法正确载入页面：
 
 - [Extension with listener at webRequest.onHeadersReceived breaks navigation (crash/blank page) when the previous page performs sync XHR upon unload](https://bugzilla.mozilla.org/show_bug.cgi?id=1401516)
+  - duplicate of [1396395 - Firefox crashes when submitting form](https://bugzilla.mozilla.org/show_bug.cgi?id=1396395) - RESOLVED FIXED in Firefox 58
 - [Empty page using uBo / ABP webext (even whitelisting the site)](https://bugzilla.mozilla.org/show_bug.cgi?id=1396226)
+  - duplicate of [1379148 - document.write does not synchronously modify a document if an extension has content scripts at document_start](https://bugzilla.mozilla.org/show_bug.cgi?id=1379148) - VERIFIED FIXED in Firefox 57
 - [Presence of an Webextension makes the head element missing on (iframe) load](https://bugzilla.mozilla.org/show_bug.cgi?id=1375875)
 
 另一个选择是安装 [uBO 1.13.8](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/?page=1#version-1.13.8) 并取消它的自动更新功能。
 
 你是否有遇到每次重启浏览器后 uBO 的缓存数据都被清空的情况？不妨看看这篇帖子<http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189>是否有帮助。
 
+**Update (2018-06-30)**: if you still have problems with filter list being out of date on every restart check this [Mozilla bug 944918 - indexedDB broken - UnknownError - Error opening Database](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) In overall your IndexedDB database may be corrupted ([in various ways](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c30)) and only way to fix this is to find database folder and remove it. One special case of "corruption" may appear when you browse database folders and you file explorer drops hidden files in database directory (for example `.directory` dropped by [Dolphin in KDE](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c32)) - deleting these unwanted files will fix the problem.
+
 ### Firefox for Android
 
-**Firefox for Android 56：**你可以使用 “uBlock Origin” 的菜单项来访问弹出面板，但无法通过 `about:addons` 访问控制面板。该问题已在 Android 57 得到修复。目前版本的临时解决办法是通过 uBO 的弹出面板来打开控制面板。一旦你打开了控制面板，你可以创建一个书签方便以后直接访问它。
+**Firefox for Android 56：** 你可以使用 “uBlock Origin” 的菜单项来访问弹出面板，但无法通过 `about:addons` 访问控制面板。该问题已在 Android 57 得到修复。目前版本的临时解决办法是通过 uBO 的弹出面板来打开控制面板。一旦你打开了控制面板，你可以创建一个书签方便以后直接访问它。
 
-**Firefox for Android 55：**根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有 Firefox 55 (beta) 版本才允许你直接打开 uBO 的弹出面板。
+**Firefox for Android 55：** 根据[文档](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Differences_between_desktop_and_Android)说明，只有 Firefox 55 (beta) 版本才允许你直接打开 uBO 的弹出面板。
 
 ### 与 uBO/legacy 的区别
 
@@ -54,3 +60,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 [Issue #2795](https://github.com/gorhill/uBlock/issues/2795) 集合了当前一系列 [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) 上只影响 uBO/webext 版本的问题。
 
 记得备份你的 uBO 设置，如果从 uBO/legacy 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的 _设置_ 版块里的备份/还原功能](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#备份和还原)）。
+
+***
+
+[1]: 2018-06-30 updates and solution for "corrupted database" problem thanks to [grahamperrin message](https://discourse.mozilla.org/t/support-ublock-origin/6746/734)
