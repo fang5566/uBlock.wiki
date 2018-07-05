@@ -8,7 +8,7 @@
     - 第一列表示"全局"
     - 绿色表示"允许"
 
-![全部允许](https://vgy.me/WyvT5C.png)
+![全部允许](https://user-images.githubusercontent.com/886325/42134033-079a8150-7d34-11e8-8ac1-d4177ae82709.png)
 
 这样就不会屏蔽任何资源，甚至静态过滤规则也不会生效，因为"绿色"表示"无条件允许"。
 
@@ -20,7 +20,7 @@
 
 这样当前站点就只会使用静态过滤规则（EasyList、EasyPrivacy 等生效的过滤规则列表）。
 
-![屏蔽这里](https://vgy.me/SnYE6y.png)
+![屏蔽这里](https://user-images.githubusercontent.com/886325/42134034-09835262-7d34-11e8-8253-847717c5739b.png)
 
 上图表示已针对当前站点关闭动态过滤功能："灰色"表示关闭动态过滤，但允许静态过滤。
 
