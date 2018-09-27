@@ -49,8 +49,8 @@
     - [使用 Firefox uBO/webext 的用户请仔细阅读](https://github.com/fang5566/uBlock/wiki/Firefox-WebExtensions)
     - [重新载入页面时去除了的元素又出现了](https://github.com/fang5566/uBlock/wiki/元素选择器#重新载入页面时去除了的元素怎么又出现了)
 - 优秀的外部指南：
-    - [How to use uBlock Origin advanced user mode tutorial](https://www.youtube.com/watch?v=2lisQQmWQkY)
-    - [Firefox: uBlock Origin – Firefox-Kompendium Teil2](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
+    - [如何使用 uBlock Origin 的高级用户模式（英文视频）](https://www.youtube.com/watch?v=2lisQQmWQkY)
+    - [Firefox: uBlock Origin 简要介绍的第二部分（德文）](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
 - 未分类的主题：<details><summary>展开</summary>
     - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
     - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
