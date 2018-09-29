@@ -28,9 +28,9 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 另一个选择是安装 [uBO 1.13.8](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/?page=1#version-1.13.8) 并取消它的自动更新功能。
 
-你是否有遇到每次重启浏览器后 uBO 的缓存数据都被清空的情况？不妨看看这篇帖子<http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189>是否有帮助。
+你是否有遇到每次重启浏览器后 uBO 的缓存数据都被清空的情况？不妨看看这篇帖子 <http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189> 是否有帮助。
 
-**Update (2018-06-30)**: if you still have problems with filter list being out of date on every restart check this [Mozilla bug 944918 - indexedDB broken - UnknownError - Error opening Database](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) In overall your IndexedDB database may be corrupted ([in various ways](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c30)) and only way to fix this is to find database folder and remove it. One special case of "corruption" may appear when you browse database folders and you file explorer drops hidden files in database directory (for example `.directory` dropped by [Dolphin in KDE](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c32)) - deleting these unwanted files will fix the problem.
+**2018 年 6 月 30 日更新**：如果你仍遇到每次重启浏览器后规则列表显示为过期的问题，请看一下这里 [Mozilla bug 944918 - indexedDB broken - UnknownError - Error opening Database](https://bugzilla.mozilla.org/show_bug.cgi?id=944918)。总的来说是你的 IndexedDB 数据可能在([各方面](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c30))损坏了。唯一的解决办法是从数据库文件夹里删除它。还有一个特别的“损坏”情况可能出现在你浏览数据库文件夹时，你的文件管理器把一些隐藏的文件放在该目录下（例如 [Dolphin in KDE](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c32) 把 `.directory` 文件放在这里），这时删除这些无用的文件就可以解决问题。
 
 ### Firefox for Android
 
@@ -63,4 +63,4 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 ***
 
-[1]: 2018-06-30 updates and solution for "corrupted database" problem thanks to [grahamperrin message](https://discourse.mozilla.org/t/support-ublock-origin/6746/734)
+[1]: 2018 月 6 月 30 日的更新和针对“数据库损坏”的解决办法要感谢 [grahamperrin 提供的消息](https://discourse.mozilla.org/t/support-ublock-origin/6746/734)
