@@ -2,7 +2,7 @@
 
 首先，uBlock Origin 的开发是完全公开的，所有源代码及其每次变动都能在 Github 上找到。
 
-其次，uBlock Origin 没有自己专门的服务器，不会"回传"你的浏览数据。所连接的只有 Github，但 Github 与 uBlock Origin 毫无关联。
+其次，uBlock Origin 没有自己专门的服务器，不会“回传”你的浏览数据。所连接的只有 Github，但 Github 与 uBlock Origin 毫无关联。
 
 再次，我无意利用 uBlock Origin 来赚钱，它起初是个人项目，也始终会是个人项目。所以 uBlock Origin 绝没有兴趣对你进行数据挖掘。
 
@@ -14,7 +14,7 @@ Chrome 商店里有这么一个扩展：[Web Protector - Reliable Phishing Prote
 
 这个扩展获取的权限和 uBlock 的一样，除了少获取一个 `privacy` 权限。有些人倾向于认为它比 uBlock 更可信，因为 uBlock 会获取 `privacy` 权限。
 
-但是 Web Protector 有自己的服务器，它会向服务器"回传"数据，而 uBlock 不会（本来就没有服务器）。
+但是 Web Protector 有自己的服务器，它会向服务器“回传”数据，而 uBlock 不会（本来就没有服务器）。
 
 对于你访问的**每个**网页，你可以看到 Web Protector 会发送后台网络请求到 `webovernet.com`：
 
@@ -22,7 +22,7 @@ Chrome 商店里有这么一个扩展：[Web Protector - Reliable Phishing Prote
 
 ***
 
-上例只是为了说明这些权限_本身_ 并不能反映事实真相，我们的评价标准还必须包括：
+上例只是为了说明这些权限 _本身_ 并不能反映事实真相，我们的评价标准还必须包括：
 
 - 代码开发是否**完全**公开？
 - 代码遵循何种许可协议？
