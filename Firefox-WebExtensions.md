@@ -53,7 +53,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 我不希望使用旧版本 Firefox 的用户测试并汇报 uBO 的问题，因为我没有时间对所有老版本 Firefox 的用户进行测试。
 
-如果你还是想使用 uBO/legacy 版本，这里有一个志愿者创建了一个扩展，允许 uBO/webext 实现自动更新：<https://github.com/JustOff/ublock0-updater>.
+如果你还是想使用 uBO/legacy 版本，这里有一个志愿者创建了一个扩展，允许 uBO/webext 实现自动更新：<https://github.com/JustOff/ublock0-updater>。
 
 ### 其他
 
@@ -63,4 +63,4 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 ***
 
-[1]: 2018 月 6 月 30 日的更新和针对“数据库损坏”的解决办法要感谢 [grahamperrin 提供的消息](https://discourse.mozilla.org/t/support-ublock-origin/6746/734)
+[1]：2018 月 6 月 30 日的更新和针对“数据库损坏”的解决办法要感谢 [grahamperrin 提供的消息](https://discourse.mozilla.org/t/support-ublock-origin/6746/734)
