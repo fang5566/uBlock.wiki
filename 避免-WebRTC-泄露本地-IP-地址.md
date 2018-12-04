@@ -22,8 +22,6 @@
 
 对于 Firefox 42 及更高的版本，**并且** uBlock Origin 为 1.3.4 及更高的版本，你不必完全禁用 WebRTC **也可以**避免泄露本地 IP 地址。
 
-WebRTC 是 Firefox Hello 正常工作所必需的功能。因此如果完全禁用了 WebRTC，Firefox Hello 将无法正常工作。
-
 #### 另见
 
 - [WebRTC WG / Privacy/IPAddresses](https://www.w3.org/wiki/Privacy/IPAddresses)
