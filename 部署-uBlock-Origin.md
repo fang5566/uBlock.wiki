@@ -26,11 +26,11 @@
 
 在这里，`adminSettings` 的值本身必须是一个普通字符串，这意味着我们需要使用 `JSON.stringify` 将上述文本编码为字符串。这里我提供一个小工具帮助各位处理这个环节：<http://raymondhill.net/ublock/adminSetting.html>。
 
-### 修改内置规则列表的内容Modifying the list of stock assets
+### 修改内置规则列表的内容
 
 “规则列表”版块的内容可以通过提供的自定义版本 [`assets.json`](https://github.com/gorhill/uBlock/blob/16a0ebbfb05c4582ecc68454ba3b45b403164dde/assets/assets.json) 文件进行配置。
 
-修改后的 `assets.json` 文件地址必须添加到 `assetsBootstrapLocation` 键值里。
+修改后的 `assets.json` 文件地址必须添加到 `assetsBootstrapLocation` 参数值里。
 
 具体实现方式详见：[#2314](https://github.com/gorhill/uBlock/pull/2314)
 
