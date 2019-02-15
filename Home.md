@@ -67,3 +67,4 @@
     - [关于“那个扩展显示的屏蔽内容更多！”的说法](https://github.com/fang5566/uBlock/wiki/关于“那个扩展显示的屏蔽内容更多！”的说法)
     - [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/通过不同视频并排比较复杂网页的载入速度)
     - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
+    - [uBO 在各个扩展商店的参考描述](https://github.com/fang5566/uBlock/wiki/uBO-在各个扩展商店的参考描述)
