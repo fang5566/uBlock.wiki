@@ -1,8 +1,9 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [权限](https://github.com/fang5566/uBlock/wiki/权限)
     - [uBlock Origin 还值得相信吗？](https://github.com/fang5566/uBlock/wiki/uBlock-Origin-还值得相信吗？)
-- [特权页面](https://github.com/fang5566/uBlock/wiki/特权页面)
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/隐私政策)
+- [特权页面](https://github.com/fang5566/uBlock/wiki/特权页面)
+- [资源库](https://github.com/fang5566/uBlock/wiki/资源库)
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装。
 - 快速指南：
     - [弹出界面](https://github.com/fang5566/uBlock/wiki/快速指南：弹出界面)
