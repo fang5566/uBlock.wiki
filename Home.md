@@ -1,5 +1,5 @@
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/chrisaljoudi/uBlock/releases) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
-- [权限](https://github.com/fang5566/uBlock/wiki/权限)
+- [权限](./权限)
     - [uBlock Origin 还值得相信吗？](https://github.com/fang5566/uBlock/wiki/uBlock-Origin-还值得相信吗？)
 - [隐私政策](https://github.com/fang5566/uBlock/wiki/隐私政策)
 - [特权页面](https://github.com/fang5566/uBlock/wiki/特权页面)
