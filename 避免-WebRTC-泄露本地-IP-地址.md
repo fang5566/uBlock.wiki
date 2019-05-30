@@ -22,6 +22,8 @@
 
 对于 Firefox 42 及更高的版本，**并且** uBlock Origin 为 1.3.4 及更高的版本，你不必完全禁用 WebRTC **也可以**避免泄露本地 IP 地址。
 
+由于不同浏览器在处理网络连接时有所不同，如因 Firefox 不配置为使用代理服务器，则 [1.18.12](https://github.com/gorhill/uBlock/commit/977178bef23c7711a050181be979a4668bfebcfb) 之前的版本将完全禁用 WebRTC。相关的 issue 参见：[#3009](https://github.com/gorhill/uBlock/issues/3009#issuecomment-329798696)
+
 #### 另见
 
 - [WebRTC WG / Privacy/IPAddresses](https://www.w3.org/wiki/Privacy/IPAddresses)
