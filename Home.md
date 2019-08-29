@@ -52,6 +52,7 @@
 - 优秀的外部指南：
     - [如何使用 uBlock Origin 的高级用户模式（英文视频）](https://www.youtube.com/watch?v=2lisQQmWQkY)
     - [Firefox: uBlock Origin 简要介绍的第二部分（德文）](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
+    - [新手参考手册 - “实际人们易读的语法意义”](https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md)
 - 未分类的主题：<details><summary>展开</summary>
     - [关于隐私的方方面面](https://github.com/fang5566/uBlock/wiki/关于隐私的方方面面)
     - [技巧和提示](https://github.com/fang5566/uBlock/wiki/技巧和提示)
