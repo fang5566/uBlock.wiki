@@ -22,9 +22,11 @@
             - [快速指南](https://github.com/fang5566/uBlock/wiki/动态过滤快速指南)
             - [动态过滤规则语法](https://github.com/fang5566/uBlock/wiki/动态过滤：规则语法)
             - [动态过滤优先级](https://github.com/fang5566/uBlock/wiki/动态过滤优先级)
+            - [屏蔽模式](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
         - [URL 过滤](https://github.com/fang5566/uBlock/wiki/动态-URL-过滤)
     - [_白名单_](https://github.com/fang5566/uBlock/wiki/控制面板的“白名单”版块) 版块
         - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
+    - [Keyboard shortcuts](https://github.com/gorhill/uBlock/wiki/Keyboard-shortcuts)
 - [记录台](https://github.com/fang5566/uBlock/wiki/记录台)
     - [DOM 查看器](https://github.com/fang5566/uBlock/wiki/DOM-查看器)
 - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
@@ -71,4 +73,5 @@
     - [通过不同视频并排比较复杂网页的载入速度](https://github.com/fang5566/uBlock/wiki/通过不同视频并排比较复杂网页的载入速度)
     - [为什么你不接受捐助？](https://github.com/fang5566/uBlock/wiki/为什么你不接受捐助？)
     - [uBO 在各个扩展商店的参考描述](https://github.com/fang5566/uBlock/wiki/uBO-在各个扩展商店的参考描述)
+    - [英文Wiki的草案](https://github.com/uBlockOrigin/uBlock-issues/wiki)
 </details>
