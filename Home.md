@@ -1,4 +1,4 @@
-- [本维基的英文版（原版）: English](https://github.com/gorhill/uBlock/wiki)
+- [本维基的英文原版: Original Wiki](https://github.com/gorhill/uBlock/wiki)
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/uBlock-LLC/uBlock/releases?after=0.9.3.0) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [权限](./权限)
     - [uBlock Origin 还值得相信吗？](./uBlock-Origin-还值得相信吗？)
@@ -13,7 +13,7 @@
             - [高级设置](./高级设置)
     - [_规则列表_](./控制面板的“第三方规则列表”版块) 版块
         - [来自互联网各处的过滤规则列表](./来自互联网各处的过滤规则列表)
-    - [_自定义静态规则_](https://github.com/gorhill/uBlock/wiki/Dashboard:-My-filters) 版块
+    - [_自定义静态规则_](./控制面板的“自定义静态规则”版块) 版块
         - [静态过滤规则语法](./静态过滤规则语法)
             - [过程式修饰规则](./过程式修饰规则)
             - [资源库（待完善翻译）](./资源库)
