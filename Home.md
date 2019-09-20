@@ -26,7 +26,7 @@
         - [URL 过滤](https://github.com/fang5566/uBlock/wiki/动态-URL-过滤)
     - [_白名单_](https://github.com/fang5566/uBlock/wiki/控制面板的“白名单”版块) 版块
         - [如何添加白名单](/fang5566/uBlock/wiki/如何添加白名单)
-    - [Keyboard shortcuts](https://github.com/gorhill/uBlock/wiki/Keyboard-shortcuts)
+    - [键盘快捷键](./键盘快捷键)
 - [记录台](https://github.com/fang5566/uBlock/wiki/记录台)
     - [DOM 查看器](https://github.com/fang5566/uBlock/wiki/DOM-查看器)
 - [元素选择器](https://github.com/fang5566/uBlock/wiki/元素选择器)
