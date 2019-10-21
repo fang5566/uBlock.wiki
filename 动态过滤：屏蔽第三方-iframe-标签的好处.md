@@ -1,4 +1,4 @@
-[返回_屏蔽模式_ 页面](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
+[返回 _屏蔽模式_ 页面](https://github.com/fang5566/uBlock/wiki/屏蔽模式)
 
 ***
 
@@ -8,6 +8,7 @@
 
 被攻击盗用 (Compromised) 的网站常常会使用 `iframe` 标签作为恶意代码 -- 使用第三方来源的 `<iframe>` 将渗透代码工具包注入到用户计算机是一种相当普遍的技术：
 
+- [_"Webkit zero-day exploit besieges Mac and iOS users with malvertising redirects"_](https://arstechnica.com/information-technology/2019/09/webkit-zeroday-exploit-besieges-mac-and-ios-users-with-malvertising-redirects/)
 - [_"Kovter Group malvertising campaign exposes millions to potential ad fraud malware infections"_](https://www.proofpoint.com/us/threat-insight/post/kovter-group-malvertising-campaign-exposes-millions-potential-ad-fraud-malware)
 - [_"Massive AdGholas Malvertising Campaigns Use Steganography and File Whitelisting to Hide in Plain Sight"_](https://www.proofpoint.com/us/threat-insight/post/massive-adgholas-malvertising-campaigns-use-steganography-and-file-whitelisting-to-hide-in-plain-sight)
 - [_"Prince of pop trash PerezHilton pwned, visitors hit with cryptxxx"_](http://www.theregister.co.uk/2016/05/10/pop_prince_perezhilton_pwned_pours_cryptxxx/)
