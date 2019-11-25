@@ -14,7 +14,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 部分旧式扩展会导致浏览器禁用多进程模式，显然**多进程被关闭**后会产生许多[页面载入失败](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27)问题。
 
-**Update (2018-06-30)**: if you experience above problems in Waterfox then this problem will probably be fixed in next Waterfox release (56.2.2-56.3?)
+**更新 (2018-06-30)**：如果你在 Waterfox 遇到上述问题，下个 Waterfox 正式版 (56.2.2-56.3?) 很可能会修复。
 
 所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。不妨看看你的旧式扩展里是否有对应的 beta webext 版本，例如这里就有[AMO 上的 beta webext 版本的 Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/beta)。
 
@@ -23,7 +23,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 - [Extension with listener at webRequest.onHeadersReceived breaks navigation (crash/blank page) when the previous page performs sync XHR upon unload](https://bugzilla.mozilla.org/show_bug.cgi?id=1401516)
   - duplicate of [1396395 - Firefox crashes when submitting form](https://bugzilla.mozilla.org/show_bug.cgi?id=1396395) - RESOLVED FIXED in Firefox 58
 - [Empty page using uBo / ABP webext (even whitelisting the site)](https://bugzilla.mozilla.org/show_bug.cgi?id=1396226)
-  - duplicate of [1379148 - document.write does not synchronously modify a document if an extension has content scripts at document_start](https://bugzilla.mozilla.org/show_bug.cgi?id=1379148) - VERIFIED FIXED in Firefox 57
+  - duplicate of [1379148 - document.write does not synchronously modify a document if an extension has content scripts at document_start](https://bugzilla.mozilla.org/show_bug.cgi?id=1379148) - VERIFIED FIXED in Firefox 57, supposedly fixed in Waterfox 2019.10 ([rel1](https://github.com/MrAlex94/Waterfox/issues/856#issuecomment-548203367), [rel2](https://github.com/MrAlex94/Waterfox/issues/1065), [rel3](https://github.com/MrAlex94/Waterfox/pull/1164), [merge](https://github.com/hawkeye116477/Waterfox/commit/e24033d5980d3dff8f474393f256a553353903ca))
 - [Presence of an Webextension makes the head element missing on (iframe) load](https://bugzilla.mozilla.org/show_bug.cgi?id=1375875)
 
 另一个选择是安装 [uBO 1.13.8](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/?page=1#version-1.13.8) 并取消它的自动更新功能。
