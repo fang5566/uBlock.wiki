@@ -1,16 +1,23 @@
 对于这些管理员要做的事我并不是很了解，所以我会让更在行的人来指导你：
 - 通过 [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504) 来[管理 Google Chrome 的广告屏蔽和安全功能](https://decentsecurity.com/enterprise/#/ublock-for-google-chrome-deployment/) 
-- 通过 [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504) 来[使用 CCK2 和组策略部署 Firefox 版本的 uBlock Origin](https://decentsecurity.com/enterprise/#/ublock-for-firefox-deployment/) 
+- 通过 [John](https://www.winsysadminblog.com/about-me/) 来[使用组策略来部署企业内的 Firefox（含有 uBlock Origin、HTTPS Everywhere 和 Privacy Badger）](https://www.winsysadminblog.com/2019/03/deploy-firefox-in-the-enterprise-with-ublock-origin-https-everywhere-and-privacy-badger-using-group-policy/) 
+- 通过 [Secjustice](https://twitter.com/secjuice) 来了解[如何为企业部署广告过滤工具](https://www.secjuice.com/how-to-deploy-adblocker-for-smbs/)
 
 ### 自定义设置
 
 管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
+
+根据需求新增单独的设置，参见[“部署 uBlock Origin：配置”](./部署-uBlock-Origin：配置)。
 
 对于 **Firefox**，请参考 Mozilla 文档中关于 [“Native manifests”](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests) 的部分（["Managed storage manifests"](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests) 及[其路径](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_manifests#Manifest_location)这段）。你也可以看看是 uBO issue 跟踪里的[这条评论](https://github.com/gorhill/uBlock/issues/2986#issuecomment-364035002)。
 
 对于 **Firefox 旧版**，`adminSettings` 设置项必须添加到 `about:config`，首选项名称为 `extensions.ublock0.adminSettings`，值必须为一个普通字符串以保证能被解析成 JSON。
 
 对于 **Chrome**，`adminSettings` 设置项必须是扩展策略的一部分。参见 <http://www.chromium.org/administrators/configuring-policy-for-extensions>。
+
+对于通过 **Google Workspace** 管理 **Chrome**，你可以使用这个 apps-script 生成一份策略 JSON，以便为所有指定用户修改受信任的站点。
+
+<https://github.com/Landsil/apps_script--GSuite_API/blob/master/uBlock_Origin_GSuite_policy.gs>
 
 这种部署方式还是一个半成品，它有一些限制。例如，它还无法做到将管理员设置和用户设置进行合并，它只能是被覆盖。如果时间允许的话，我希望最终能解决这个问题（参见 https://github.com/gorhill/uBlock/issues/832#issuecomment-248138558）。
 
