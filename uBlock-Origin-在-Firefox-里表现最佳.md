@@ -5,7 +5,7 @@
 通过使用 [CNAME record](https://en.wikipedia.org/wiki/CNAME_record) 解除伪装为第一方的第三方服务器。这个功能使得 Firefox 里的 uBO 在屏蔽第三方跟踪器方面，相较于其他浏览器或广告过滤工具，最为高效。
 
 ![c](https://user-images.githubusercontent.com/585534/103416937-b623c400-4b56-11eb-8e94-b4851a2248b7.png)
-<br>暗绿/暗红色的柱状分别 uBO 支持在 Firefox 里支持解除隐藏 CNAME 前后的对比。<br>来源：[_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/)，来自[Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)
+<br>暗绿/暗红色的柱状分别表示 Firefox 里 uBO 支持解除隐藏 CNAME 前后的屏蔽能力。<br>来源：[_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/)，来自[Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)
 
 ### HTML 过滤
 
