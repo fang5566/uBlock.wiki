@@ -2,14 +2,14 @@
 
 ### 解除隐藏 CNAME
 
-Ability to uncloak 3rd-party servers disguised as 1st-party through the use of [CNAME record](https://en.wikipedia.org/wiki/CNAME_record). The effect of this is to make uBO on Firefox the most efficient at blocking 3rd-party trackers relative to other other browser/blocker pairs:
+通过使用 [CNAME record](https://en.wikipedia.org/wiki/CNAME_record) 解除伪装为第一方的第三方服务器。这个功能使得 Firefox 里的 uBO 在屏蔽第三方跟踪器方面，相较于其他浏览器或广告过滤工具，最为高效。
 
 ![c](https://user-images.githubusercontent.com/585534/103416937-b623c400-4b56-11eb-8e94-b4851a2248b7.png)
-<br>The dark green/red bars are uBO before/after it gained ability to uncloak CNAMEs on Firefox.<br>Source: [_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/) at [Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)
+<br>暗绿/暗红色的柱状分别 uBO 支持在 Firefox 里支持解除隐藏 CNAME 前后的对比。<br>来源：[_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/)，来自[Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)
 
 ### HTML 过滤
 
-[HTML 过滤](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#html-filters) 的作用是在 HTML 文档的响应部分被浏览器解析 _之前_ 就对其进行过滤。
+[HTML 过滤](./静态过滤规则语法#html-规则) 的作用是在 HTML 文档的响应部分被浏览器解析 _之前_ 就对其进行过滤。
 
 例如它允许 HTML 文档中的特定 tag 在被浏览器解析和执行以前就将其移除，其他浏览器则没有可靠方式能做到。这项功能所需的 [`webRequest.filterResponseData()`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/filterResponseData) API，目前只有 Firefox 能提供。
 
@@ -23,19 +23,19 @@ Ability to uncloak 3rd-party servers disguised as 1st-party through the use of [
 
 ### 预读取
 
-Pre-fetching, which is disabled by default in uBO, is reliably prevented in Firefox, while this is not the case in Chromium-based browsers.
+预读取功能默认已被 uBO 禁用，Firefox 也能很可靠地阻止其生效，但基于 Chromium 的浏览器却做不到。
 
-Chromium-based browsers give precedence to websites over user settings when it comes to decide whether pre-fetching is disabled or not. 
+基于 Chromium的浏览器在决定是否禁止预读取功能是方面，给予网站的优先级高于用户设置。
 
-See [documentation for _"Disable pre-fetching"_ ](https://github.com/gorhill/uBlock/wiki/Dashboard:-Settings#disable-pre-fetching).
+参见[关于 _“禁止预读取”_ 的文档](./控制面板的“设置”版块#禁止预读取)。
 
 ### WebAssembly
 
-The Firefox version of uBO makes use of WebAssembly code for core filtering code paths. This is not the case with Chromium-based browsers because this would require an extra permission in the extension manifest which could cause friction when publishing the extension in the Chrome Web Store.
+Firefox 版本的 uBO 利用 WebAssembly 代码作为核心过滤机制的代码路径。但基于 Chromium 的浏览器却并非如此，因为它需要在扩展的 manifest 获取额外的权限，与在 Chrome 网上商店发布本扩展引起摩擦。
 
 ### 存储压缩
 
-The Firefox version of uBO use LZ4 compression by default to store raw filter lists, compiled list data, and memory snapshots to disk storage.
+Firefox 版本的 uBO 默认使用 LZ4 格式压缩用于存储原始的过滤规则列表、已编译的列表数据和内存快照到磁盘空间。
 
 
 
