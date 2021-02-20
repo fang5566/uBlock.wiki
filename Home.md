@@ -1,5 +1,5 @@
 - [本维基的英文原版: Original Wiki](https://github.com/gorhill/uBlock/wiki)
-- [更新日志](https://github.com/gorhill/uBlock/releases) / [0.9.3.0 - 0.2.0.0 的 fork 版本](https://github.com/uBlock-LLC/uBlock/releases?after=0.9.3.0) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
+- [更新日志](https://github.com/gorhill/uBlock/releases) / [0.8.2.1 - 0.2.0.0 的 fork 版本](https://github.com/uBlock-LLC/uBlock/releases?after=0.8.2.2) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [权限](./权限)
     - [uBlock Origin 还值得相信吗？](./uBlock-Origin-还值得相信吗？)
 - [隐私政策](./隐私政策)
@@ -23,9 +23,9 @@
             - [动态过滤规则语法](./动态过滤：规则语法)
             - [动态过滤优先级](./动态过滤优先级)
             - [屏蔽模式](./屏蔽模式)
-        - [URL 过滤](./动态-URL-过滤)
-    - [_白名单_](./控制面板的“白名单”版块) 版块
-        - [如何添加白名单](./如何添加白名单)
+        - [动态 URL 过滤](./动态-URL-过滤)
+    - [_受信任站点_](./控制面板的“受信任站点”版块) 版块
+        - [如何标记为受信任站点](./如何标记为受信任站点)
     - [键盘快捷键](./键盘快捷键)
 - [记录台](./记录台)
     - [DOM 查看器](./DOM-查看器)
@@ -56,7 +56,7 @@
     - [如何使用 uBlock Origin 的高级用户模式（英文视频）](https://www.youtube.com/watch?v=2lisQQmWQkY)
     - [Firefox: uBlock Origin 简要介绍的第二部分（德文）](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
     - [新手参考手册 - “实际人们易读的语法意义”](https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md)
-- 未分类的主题：<details><summary>展开</summary>
+- 未分类的主题：
     - [关于隐私的方方面面](./关于隐私的方方面面)
     - [技巧和提示](./技巧和提示)
     - [“如何...”系列](./“如何...”系列)
@@ -70,8 +70,9 @@
     - [其他一些不同观点](./不同观点)
     - [uBlock 和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较](./uBlock-和其他工具在屏蔽广告、跟踪行为和恶意域名方面的比较)
     - [关于“那个扩展显示的屏蔽内容更多！”的说法](./关于“那个扩展显示的屏蔽内容更多！”的说法)
+    - [关于 “uBlock 是因为功能低劣才在浏览器里显得更轻巧”的说法](./关于-“uBlock-是因为功能低劣才在浏览器里显得更轻巧”的说法)
+    - [关于“为什么 uBlock Origin 比 Pi hole 好用得多”？](./关于“为什么-uBlock-Origin-比-Pi-hole-好用得多”？)
     - [通过不同视频并排比较复杂网页的载入速度](./通过不同视频并排比较复杂网页的载入速度)
     - [为什么你不接受捐助？](./为什么你不接受捐助？)
     - [uBO 在各个扩展商店的参考描述](./uBO-在各个扩展商店的参考描述)
     - [英文 Wiki 的草案](https://github.com/uBlockOrigin/uBlock-issues/wiki)
-</details>
