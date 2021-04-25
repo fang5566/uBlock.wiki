@@ -1,12 +1,12 @@
-更准确来说是驳斥 [@christianbute](https://twitter.com/christianbute) 在 <https://twitter.com/christianbute/status/893462816270815232> 里的说法，我逐字引用了这两条推文：
+更准确来说，为了驳斥 [@christianbute](https://twitter.com/christianbute) 在 <https://twitter.com/christianbute/status/893462816270815232> 里的说法，我逐字引用了以下两条推文：
 
-> 根据我的测试，@MicrosoftEdge 最佳广告和恶意软件过滤器是 AdGuard，其他的都只会让性能恶化。
+> 根据我的测试，@MicrosoftEdge 的最佳广告和恶意软件过滤器是 AdGuard，其他的都只会让性能恶化。
 
 > 是的，甚至 uBlock Origin 也会减慢我的浏览体验。自带设置或自定义列表都是，和这没关系。其他的就不想提了。
 
-很遗憾我没用 Windows，所以无法在 Microsoft Edge 上调查这个说法。但是 Microsoft Edge 和 Chromium 上的扩展使用的是相同的代码，至少我可以在 Chromium 做一番基准测试。
+很遗憾我没用 Windows，所以没法在 Microsoft Edge 上调查这个说法。但 Microsoft Edge 和 Chromium 上的扩展用的是相同的代码，至少我可以在 Chromium 做一番基准测试。
 
-下面是我的客观测量过程，基准测试使用的是 Linux 64-bit 的 Chromium 59：
+下面是我客观的测量情况，基准测试使用的是 Linux 64-bit 的 Chromium 59：
 
 uBO 1.13.8
 - 默认设置和列表
@@ -33,7 +33,7 @@ Adguard 2.6.7
 
 针对“内存占用”的基准测试：所有步骤都相同，除了不打开扩展的开发工具，并且只考虑任务管理器。步骤 8 后等待至少 2 分钟再将任务管理器截图。
 
-书签栏的书签文件夹所包含的 20 个标签页（根据去年 Hacker News 精选出的热门网页，然后是“现实生活常用的网页”）：
+书签栏的书签文件夹所包含的 20 个标签页（根据去年 Hacker News 精选出的热门网页，也就是“现实生活常用的网页”）：
 - http://www.hntoplinks.com/year/2
 - https://www.susanjfowler.com/blog/2017/2/19/reflecting-on-one-very-strange-year-at-uber
 - http://www.nature.com/news/these-seven-alien-worlds-could-help-explain-how-planets-form-1.21512?WT.mc_id=TWT_NatureNews
@@ -72,7 +72,7 @@ CPU 使用率（参见下面图片）：
 
 ### 结论：
 
-Microsoft Edge 上的两个扩展和 Chromium 上的一样，使用的是相同的代码，所以预计它们相对的性能测试结果也是一致的。考虑到 uBlock Origin 还得额外消耗 1/3 的 CPU 资源来完成比 Adgurad 更多的测试任务（uBO 的默认设置还包含了 Peter Lowe's 和恶意网站列表），在 Microsoft Edge 上的测试结果会完全反转的这种说法那是相当的奇葩，支撑这一说法的不过是一个完全主观、缺乏数据支撑的估计，比如“方法论来自现实生活中的日常使用”。
+Microsoft Edge 上的两个扩展和 Chromium 上的一样，用的是相同的代码，所以预计它们相对的性能测试结果也是一致的。考虑到 uBlock Origin 还得额外消耗 1/3 的 CPU 资源来完成比 Adgurad 更多的测试任务（uBO 的默认设置还包含了 Peter Lowe's 和恶意网站列表），在 Microsoft Edge 上的测试结果会完全反转的这种说法那是相当的奇葩，支撑这一说法的不过是一个完全主观、缺乏数据支撑的估计，比如“方法论来自现实生活中的日常使用”。
 ***
 
-很显然，公布由数据和方法论共同支撑的测试结果来驳斥一个未经证实的说法是一种[“攻击”](https://twitter.com/christianbute/status/893523529437765632)。[主观想法](https://en.wikipedia.org/wiki/Subjectivity)、[偏见](https://en.wikipedia.org/wiki/Bias)、[安慰剂效应](https://en.wikipedia.org/wiki/Placebo)是一回事，对付它们的办法就是坚持使用客观数据，就像我在上面做的那样。
+很显然，公布由数据和方法论共同支撑的测试结果来驳斥一个未经证实的说法很有[“攻击性”](https://twitter.com/christianbute/status/893523529437765632)。[主观想法](https://en.wikipedia.org/wiki/Subjectivity)、[偏见](https://en.wikipedia.org/wiki/Bias)、[安慰剂效应](https://en.wikipedia.org/wiki/Placebo)是一回事，对付它们的办法就是坚持使用客观数据，就像我在上面做的那样。
