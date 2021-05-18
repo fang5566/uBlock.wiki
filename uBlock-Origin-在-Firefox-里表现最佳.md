@@ -21,6 +21,8 @@
 
 能够在浏览器启动前就可靠屏蔽对使用默认拒绝模式屏蔽第三方资源和 JavaScript 来说尤为重要。
 
+uBO 提供了一项高级设置（默认关闭），可暂时减轻该问题对 Chromium 类浏览器的影响，请参见 [`suspendTabsUntilReady`](./高级设置#suspendtabsuntilready)（Firefox 类浏览器请不要修改该设置）。
+
 ### 预读取
 
 预读取功能默认已被 uBO 禁用，Firefox 也能很可靠地阻止其生效，但基于 Chromium 的浏览器却做不到。
