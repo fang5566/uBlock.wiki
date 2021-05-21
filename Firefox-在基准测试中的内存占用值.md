@@ -1,7 +1,7 @@
 **注意：** 以下是使用 Firefox 52 和 Chromium 59 测试得到的最新结果。之前的基准测试情况参见：
 
-- Firefox 41/Chromium 45: [参见该历史版本](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC/dbeb5a2a6b01411413d9b29071374c0b5d5bed79)
-- Firefox 35/Chromium 39: [参见该文章](https://github.com/fang5566/uBlock/wiki/Firefox-%E5%9C%A8%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E5%80%BC%EF%BC%882015-03-07%EF%BC%89)
+- Firefox 41/Chromium 45: [参见该历史版本](./Firefox-在基准测试中的内存占用值)
+- Firefox 35/Chromium 39: [参见该文章](./Firefox-在基准测试中的内存占用值（2015-03-07）)
 
 #### 初始设置
 
@@ -14,7 +14,7 @@
 #### 测试步骤
 
 1. 启用测试所要用到的过滤扩展并正确设置
-1. 只打开"新标签页"
+1. 只打开“新标签页”
 1. 退出 Firefox
 1. 启动 Firefox
 1. 在地址栏粘贴上 <http://news.yahoo.com/>，等待页面载入完毕
@@ -30,9 +30,9 @@
 1. 新建标签页并在地址栏粘贴上 <https://news.ycombinator.com/>，等待页面载入完毕
 1. 保持浏览器处于空闲状态 2 分钟
 1. 新建标签页并在地址栏粘贴上 `about:memory`，等待页面载入完毕
-1. 对于 Firefox，点击 _"Free memory"_ 区域处的 _"Minimize memory usage"_ 按钮
-1. 对于 Firefox，点击 _"Show memory reports"_ 区域处的 _"Measure"_ 按钮
-1. 对于 Firefox，记录下 _"Explicit Allocations"_ 显示的值（参见下面的注意事项）/ 对于 Chromium：记录下 _Σ_ 的值
+1. 对于 Firefox，点击 _“Free memory”_ 区域处的 _“Minimize memory usage”_ 按钮
+1. 对于 Firefox，点击 _“"Show memory reports”_ 区域处的 _“Measure”_ 按钮
+1. 对于 Firefox，记录下 _“Explicit Allocations”_ 显示的值（参见下面的注意事项）/ 对于 Chromium：记录下 _Σ_ 的值
 
 在测试不安装过滤扩展、ABP 和 uBlock 时我都**严格**按上述步骤操作。
 
@@ -54,8 +54,8 @@
 
 本次测试不存在其他任何扩展。
 
-对于 Firefox，我采用 _"Explicit Allocations"_ （显式分配）的值，因为它是内存使用方面“最值得关注的一个数值”。
+对于 Firefox，我采用 _“Explicit Allocations”_ （显式分配）的值，因为它是内存使用方面“最值得关注的一个数值”。
 
-没有更多的细节说明，本次测试的硬件配置为 i5 四核 CPU 加 8 GB 物理内存。
+细节不多说，本次测试的硬件配置为 i5 四核 CPU 加 8 GB 物理内存。
 
 如果任何人有兴趣重复我的测试，那很好，能确认一下我测试结果的正确性。
