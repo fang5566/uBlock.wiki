@@ -1,4 +1,4 @@
-uBO/webext 的稳定版早在 2017 年 9 月就在 AMO 上发布了，兼容 Firefox 52 及更高版本。对于 Firefox 52，uBO/webext 部分功能可能会被禁用。
+uBO/webext 的稳定版早在 2017 年 9 月初就在 AMO 上发布了，兼容 Firefox 52 及更高版本。对于 Firefox 52，uBO/webext 部分功能可能会被禁用。
 
 - [使用 uBO/webext 的用户请仔细阅读](#使用-ubowebext-的用户请仔细阅读)
 - [Firefox for Android](#firefox-for-android)
@@ -6,17 +6,17 @@ uBO/webext 的稳定版早在 2017 年 9 月就在 AMO 上发布了，兼容 Fir
 
 ### 使用 uBO/webext 的用户请仔细阅读
 
-uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使用。
+uBO/webext 在 Firefox 57 及更高版本，并开启多进程功能时表现最佳。
 
 有许多用户[报告](http://forums.mozillazine.org/viewtopic.php?p=14764474#p14764474)说使用时遇到部分网站无法正常显示，或图片无法正常加载等问题。我发现其中有许多问题是由于在 uBO/webext 以外还使用了一些旧式扩展。例如，在 [GreaseMonkey](https://www.reddit.com/r/uBlockOrigin/comments/6xl3em/image_links_suddenly_blocked_by_ublock_origin/) 里开启了 Reek's AAK 脚本[导致](https://www.reddit.com/r/firefox/comments/6x8hbe/ublock_origin_is_a_webextension_in_amo_stable/dmf6j5k/) 图片无法载入。
 
-如果遇到这类问题，你必须禁用所有旧式扩展看看问题是否解决。如果问题解决，你再一个一个启用旧式扩展来查找是哪个扩展引起的问题。
+如果遇到这类问题，你得禁用所有旧式扩展看看问题是否解决。如果问题解决，你再逐一启用来查找是哪个扩展引起的。
 
 部分旧式扩展会导致浏览器禁用多进程模式，显然**多进程被关闭**后会产生许多[页面载入失败](https://bugzilla.mozilla.org/show_bug.cgi?id=1348497#c27)问题。
 
 **更新 (2018-06-30)**：如果你在 Waterfox 遇到上述问题，下个 Waterfox 正式版 (56.2.2-56.3?) 很可能会修复。
 
-所有扩展都在逐步过渡到 WebExtensions，现在正是你开启弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。不妨看看你的旧式扩展里是否有对应的 beta webext 版本，例如这里就有[AMO 上的 beta webext 版本的 Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/beta)。
+所有扩展都在逐步过渡到 WebExtensions，现在正是你开始弃用旧式扩展的好时机，毕竟再过几周 Firefox 57 发布时就将停止支持旧式扩展。不妨看看你的旧式扩展里是否有对应的 beta webext 版本，例如这里就有[AMO 上的 beta webext 版本的 Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/beta)。
 
 还有一些特定的 webext 扩展会导致 Firefox 无法正确载入页面：
 
@@ -28,7 +28,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 另一个选择是安装 [uBO 1.13.8](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/versions/?page=1#version-1.13.8) 并取消它的自动更新功能。
 
-你是否有遇到每次重启浏览器后 uBO 的缓存数据都被清空的情况？不妨看看这篇帖子 <http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189> 是否有帮助。
+你是否有遇到每次重启浏览器后 uBO 的缓存都被清空的情况？不妨看看这篇帖子 <http://forums.mozillazine.org/viewtopic.php?f=9&t=3034189> 是否有帮助。
 
 **2018 年 6 月 30 日更新**：如果你仍遇到每次重启浏览器后规则列表显示为过期的问题，请看一下这里 [Mozilla bug 944918 - indexedDB broken - UnknownError - Error opening Database](https://bugzilla.mozilla.org/show_bug.cgi?id=944918)。总的来说是你的 IndexedDB 数据可能在([各方面](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c30))损坏了。唯一的解决办法是从数据库文件夹里删除它。还有一个特别的“损坏”情况可能出现在你浏览数据库文件夹时，你的文件管理器把一些隐藏的文件放在该目录下（例如 [Dolphin in KDE](https://bugzilla.mozilla.org/show_bug.cgi?id=944918#c32) 把 `.directory` 文件放在这里），这时删除这些无用的文件就可以解决问题。
 
@@ -47,7 +47,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 ### uBO/legacy 版本的未来
 
-对于所有基于 Firefox 52 及以下版本的 Firefox 及其衍生浏览器，来自 <https://addons.mozilla.org/> 的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须[手动安装这个 `xpi` 版本](https://github.com/gorhill/uBlock/tree/master/dist#firefox-legacy)。
+对于所有基于 Firefox 52 及以下版本的 Firefox 及其衍生浏览器，来自 <https://addons.mozilla.org/> 的 uBO 将无法使用，想继续使用 uBO 开发版本的用户都必须从仓库[手动安装这个 `xpi` 版本](https://github.com/gorhill/uBlock/tree/master/dist#firefox-legacy)。
 
 就在写作本文时，我还没有计划停止开发 uBO/legacy 版本。但做一番假设，如果继续维护旧版变得不轻松的话，或许未来某个时候计划会有所改变。
 
@@ -59,7 +59,7 @@ uBO/webext 最适合 Firefox 57 及更高版本，并开启多进程功能时使
 
 [Issue #2795](https://github.com/gorhill/uBlock/issues/2795) 集合了当前一系列 [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) 上只影响 uBO/webext 版本的问题。
 
-记得备份你的 uBO 设置，如果从 uBO/legacy 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的 _设置_ 版块里的备份/还原功能](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#备份和还原)）。
+记得备份你的 uBO 设置，如果从 uBO/legacy 转换到 uBO/webext 失败了，你还可以从备份的文件还原所有设置（参见 [控制面板的 _设置_ 版块里的备份/还原功能](./控制面板的“设置”版块#备份和还原)）。
 
 ***
 
