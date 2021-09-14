@@ -6,6 +6,7 @@
 - 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装。
 - [弹出界面](./快速指南：弹出界面)
     - [基于站点的开关](./基于站点的开关)
+- [右键菜单](./右键菜单)
 - [控制面板](./控制面板)
     - [_设置_](./控制面板的“设置”版块) 版块
         - [云存储](./云存储)
