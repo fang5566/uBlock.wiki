@@ -6,7 +6,7 @@ uBO 支持通过中央策略进行配置，请参见管理员浏览器文档：
 
 - Chromium：["Configuring Apps and Extensions by Policy"](https://www.chromium.org/administrators/configuring-policy-for-extensions)
 - Firefox：["Managed storage manifests"](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests)
-- [Tutorial: Deploying uBO configuration for Microsoft Edge Chromium and Google Chrome - newer way](https://old.reddit.com/r/uBlockOrigin/comments/o7q2ou/control_trusted_sites_with_gpo/h3crkxf/) by [u/DefinitelyYou](https://old.reddit.com/user/DefinitelyYou)
+- [Tutorial: Deploying uBO configuration for Microsoft Edge Chromium and Google Chrome - newer way](https://old.reddit.com/r/uBlockOrigin/comments/o7q2ou/control_trusted_sites_with_gpo/h3crkxf/)，来自 [u/DefinitelyYou](https://old.reddit.com/user/DefinitelyYou)
 
 以下设置说明仅适用于 uBO 1.33.0 及更高版本。
 
