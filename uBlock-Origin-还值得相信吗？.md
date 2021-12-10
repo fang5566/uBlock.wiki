@@ -10,7 +10,7 @@
 
 #### Web Protector - Reliable Phishing Protection
 
-Chrome 商店里有这么一个扩展：[Web Protector - Reliable Phishing Protection](https://chrome.google.com/webstore/detail/web-protector-reliable-ph/kfecnpmgnlnbmipaogfhoacoioifjgko)。
+Chrome 商店里有这么一个扩展：Web Protector - Reliable Phishing Protection（现已不存在）。
 
 这个扩展获取的权限和 uBO 的一样，除了少获取一个 `privacy` 权限。有些人倾向于认为它比 uBO 更可信，因为 uBO 会获取 `privacy` 权限。
 
