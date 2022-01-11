@@ -22,6 +22,8 @@
   * 示例：`wetteronline.de##^script:has-text(runCount)`
 * 阻止没用的弹窗
   * 示例：`&link_type=offer$popup,third-party`
+- 移除网站的用于跟踪的参数
+    - example: `||wuzhuiso.com^$removeparam=src`
 * 通过一指一点，你可以轻松（缩小/扩大生效范围）覆盖过滤规则列表里的任意规则，定制你自己的规则，或者快速修复因规则过度屏蔽造成的网页破损
 
 Pi-Hole 的主要优点是可过滤你网络上所有设备的流量，但在过滤能力方面却不如浏览器扩展。
