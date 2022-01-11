@@ -18,7 +18,7 @@
   * 示例：`##.AdHeader`
 * 小脚本插入过滤，即插入 JS 小脚本修改网页行为，有助于对付反广告过滤机制
   * 示例：`wallstreet-online.de##+js(nostif, userHasAdblocker)`
-* HTML 过滤，即在网页文档被浏览器解析前移除其中的 DOM 元素
+* HTML 过滤（仅支持 Tor 浏览器和 Firefox），即在网页文档被浏览器解析前移除其中的 DOM 元素
   * 示例：`wetteronline.de##^script:has-text(runCount)`
 * 阻止没用的弹窗
   * 示例：`&link_type=offer$popup,third-party`
