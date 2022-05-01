@@ -1,6 +1,6 @@
 我之所以写这篇文章，是因为下面这条以炮制 _假消息_（没有客观证据支持，只是说 _“相信我吧”_ ）为目的的评论：
  
- > Ublock 在浏览器里更轻巧，所以功能必然[比 ABP] 低下[[原文](http://forums.mozillazine.org/viewtopic.php?p=14743232#p14743232)]
+ > Ublock 在浏览器里更轻巧，所以功能必然[比 ABP] 低下[[原文](https://forums.mozillazine.org/viewtopic.php?p=14743232#p14743232)]
  
 喜欢 ABP 胜过 uBO 没什么不对，但一些人因为喜欢 ABP 就忙着拿 uBO 造谣就有些不妥了。
  
@@ -9,13 +9,13 @@
  uBlock Origin 更轻巧源于过滤引擎内部设计方面所做的诸多选择。这些选择我粗略列举如下：
  - 在内存中使用精简的过滤规则表达
  - 尽可能使用普通字符串而非正则表达式进行比对
-     - 大多数网络规则可精简为普通字符串的比对，这正是 uBO 内部处理它们的方式。相反，ABP 会将 _所有_ 网络规则转换为正则表达式。
+     - 大多数网络规则可精简为基本的字符串比对，这正是 uBO 内部处理它们的方式。相反，ABP 会将 _所有_ 网络规则转换为正则表达式。
      - 例如 `&ad_zones=` 这条规则（来自 EasyList）
          - ABP 的代码在概念上是：`/&ad_zones=/.test(url)` -- 整条 URL 都必须被扫描一遍
          - uBO 的代码在概念上是：`url.startsWith('&ad_zones=', i)` -- 无需扫描整条 URL
  - 避免不加区分地将 18,000 多条（仅开启 EasyList）通用 CSS 规则插入到所有页面或帧框架里<br><sup>这样不会产生[内存占用过大的问题](https://bugzilla.mozilla.org/show_bug.cgi?id=1320872)</sup>
  
-相比 ABP，这些设计上的选择真的让 uBO 变得 _“功能低下”_ 吗？看看下表里的功能对比再来回答吧（就在写作本文的时候）：
+相比 ABP，这些设计上的选择让 uBO 变得 _“功能低下”_ 吗？看看下表里的功能对比再来回答吧（就在写作本文的时候）：
  
  特性 |  ABP  |  uBO
  -------- | :---: | :---:
@@ -26,9 +26,9 @@
  解除隐藏 CNAME |    | [是](./静态过滤规则语法#cname)
  `denyallow` |    | [是](./静态过滤规则语法#denyallow)
  `domain` 支持实体匹配 |    | [是](./静态过滤规则语法#domain)
- `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748) | [是](./静态过滤规则语法#内联脚本)
+ `inline-script`<br><sup>可阻止执行内联的 Javascript</sup> | [否](https://issues.adblockplus.org/ticket/748/) | [是](./静态过滤规则语法#内联脚本)
  `important`<br><sup>可覆盖例外规则</sup> |     | [是](./静态过滤规则语法#important)
- `popunder` | [否](https://issues.adblockplus.org/ticket/2095) | 是
+ `popunder` | [否](https://issues.adblockplus.org/ticket/2095/) | 是
  `redirect`<br><sup>可重定向到本地资源，是保护隐私和对付反过滤机制的关键</sup> |     | 是
  `csp=`<br><sup>参见[原理说明](https://github.com/gorhill/uBlock/issues/1930#issuecomment-301055346)</sup> |     | 是
  `badfilter`<br><sup>可禁用一条已有的过滤规则</sup> |     | 是
@@ -38,18 +38,18 @@
  **修饰过滤**
  基于实体的过滤规则 |     | [是](./静态过滤规则语法#基于实体的修饰规则)
  `-abp-properties` | 是 | [否](https://github.com/gorhill/uBlock/issues/139)
- `:has` | ~~[尚未支持](https://issues.adblockplus.org/ticket/2360)~~ 是 (`:-abp-has`) | 是
- `:has-text` | [是](https://issues.adblockplus.org/ticket/5249) (`-abp-contains`) | 是
+ `:has` | ~~[尚未支持](https://issues.adblockplus.org/ticket/2360/)~~ 是 (`:-abp-has`) | 是
+ `:has-text` | [是](https://issues.adblockplus.org/ticket/5249/) (`-abp-contains`) | 是
  `:if` `:if-not`<br>`:matches-css` `:matches-css-before` `:matches-css-after`<br>`:xpath` |     | 是
  `:remove` |    | 是
- `:style` | [否](https://issues.adblockplus.org/ticket/756) | 是
+ `:style` | [否](https://issues.adblockplus.org/ticket/756/) | 是
  `:upward` |    | 是
  **小脚本过滤**
  `+js(...)`<br>可在页面内容区域插入小脚本<br><sup>对付反过滤工具机制的关键</sup> |     | [是](./静态过滤规则语法#小脚本插入)
  **HTML 过滤**
  可即时修改响应数据<br><sup>WebExtensions uBO 1.15+</sup> |     | [是](./静态过滤规则语法#html-规则)
  **隐私**
- 高级用户默认设置<br><sup>uBO 没有获利，没有对高级用户[妥协](https://adblockplus.org/forum/viewtopic.php?f=17&t=50215)的压力</sup> |     | 是
+ 高级用户默认设置<br><sup>uBO 没有获利，没有对高级用户[妥协](https://forum.adblockplus.org/viewtopic.php?f=17&t=50215)的压力</sup> |     | 是
  禁止预读取 |     | [是](./控制面板的“设置”版块#禁止预读取)
  禁止超链接审计 |     | [是](https://github.com/fang5566/uBlock/wiki/控制面板的“设置”版块#禁止-hyperlink-auditing（超链接审核）)
  禁止通过 WebRTC 泄露本地 IP 地址 |     | [是](./控制面板的“设置”版块#避免-webrtc-泄露本地-ip-地址)
@@ -58,7 +58,7 @@
  预编译规则列表以便更快加载过滤规则 |     | [是](./启动性能和过滤规则列表加载性能)
  “可接受的广告” | 是 | [否](https://github.com/fang5566/uBlock/blob/master/MANIFESTO.md)
  完全禁用 | 是 |
- 过滤规则生效计数 | 是，[默认禁用](https://issues.adblockplus.org/ticket/5298) | [否](https://github.com/gorhill/uBlock/issues/1353)
+ 过滤规则生效计数 | 是，[默认禁用](https://issues.adblockplus.org/ticket/5298/) | [否](https://github.com/gorhill/uBlock/issues/1353)
  可全局忽略通用修饰规则<br><sup>适用于低性能移动设备</sup> |     | 是
  云存储 |  仅支持 Firefox   | 是
  可一指一点实现类似于防火墙的过滤<br><sup>可使用[休闲](./屏蔽模式：中等模式)或[严格](./屏蔽模式：困难模式)的默认拒绝方式</up> |     | 是
