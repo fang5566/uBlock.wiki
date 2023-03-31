@@ -3,7 +3,14 @@
 - [权限](./权限)
     - [uBlock Origin 还值得相信吗？](./uBlock-Origin-还值得相信吗？)
 - [隐私政策](./隐私政策)
-- 从 [Mozilla Firefox 附加组件中心](https://addons.mozilla.org/firefox/addon/ublock-origin/)、[Chrome 网上商店](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)、[Opera 商店](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)下载安装。
+- 安装渠道：
+    - [Firefox 附加组件中心 ↗︎](https://addons.mozilla.org/firefox/addon/ublock-origin/)
+    - [Chrome 网上商店 ↗︎](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)
+    - [Opera 商店 ↗︎](https://addons.opera.com/en-gb/extensions/details/ublock/)安装或[手动](/gorhill/uBlock/tree/master/dist#install)
+    - [Microsoft Edge 外接程序 ↗︎](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak)
+- [下载安装包](https://github.com/gorhill/uBlock/tree/master/dist#install),
+    - [构建指南（针对开发者）](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
+- [工具栏图标](./工具栏图标)
 - [弹出界面](./快速指南：弹出界面)
     - [基于站点的开关](./基于站点的开关)
 - [右键菜单](./右键菜单)
@@ -13,7 +20,6 @@
         - [高级用户特性](./高级用户特性)
             - [高级设置](./高级设置)
     - [_规则列表_](./控制面板的“第三方规则列表”版块) 版块
-        - [来自互联网各处的过滤规则列表](./来自互联网各处的过滤规则列表)
     - [_自定义静态规则_](./控制面板的“自定义静态规则”版块) 版块
         - [静态过滤规则语法](./静态过滤规则语法)
             - [过程式修饰规则](./过程式修饰规则)
@@ -54,10 +60,14 @@
     - [重新载入页面时去除了的元素又出现了](./元素选择器#重新载入页面时去除了的元素怎么又出现了)
     - [使用 Firefox uBO/webext 的用户请仔细阅读](./Firefox-WebExtensions)
 - 优秀的外部指南：
-    - [如何使用 uBlock Origin 的高级用户模式（英文视频）](https://www.youtube.com/watch?v=2lisQQmWQkY)
-    - [Firefox: uBlock Origin 简要介绍的第二部分（德文）](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
-    - [新手参考手册 - “实际人们易读的语法意义”](https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md)
-- 未分类的主题：
+    - [如何使用 uBlock Origin 的高级用户模式（英文视频）↗︎](https://www.youtube.com/watch?v=2lisQQmWQkY)
+    - [Firefox: uBlock Origin 简要介绍的第二部分（德文）↗︎](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
+    - [新手参考手册 - “实际人们易读的语法意义” ↗︎](https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md)
+- [科技论文](./科技论文)
+
+
+<details><summary>未分类主题：</summary>
+
     - [关于隐私的方方面面](./关于隐私的方方面面)
     - [技巧和提示](./技巧和提示)
     - [“如何...”系列](./“如何...”系列)
@@ -74,7 +84,8 @@
     - [关于 “uBlock 在浏览器里更轻巧，必然功能低下”的说法](./关于-“uBlock-在浏览器里更轻巧，必然功能低下”的说法)
     - [关于“为什么 uBlock Origin 比 Pi hole 好用得多”？](./关于“为什么-uBlock-Origin-比-Pi-hole-好用得多”？)
     - [通过不同视频并排比较复杂网页的载入速度](./通过不同视频并排比较复杂网页的载入速度)
-    - [科技论文](./科技论文)
+
     - [为什么你不接受捐助？](./为什么你不接受捐助？)
     - [uBO 在各个扩展商店的参考描述](./uBO-在各个扩展商店的参考描述)
     - [英文 Wiki 的草案](https://github.com/uBlockOrigin/uBlock-issues/wiki)
+</details>
