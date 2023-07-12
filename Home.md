@@ -8,7 +8,7 @@
     - [Chrome 网上商店 ↗︎](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)
     - [Microsoft Edge 外接程序 ↗︎](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak)
     - [Opera 商店 ↗︎](https://addons.opera.com/en-gb/extensions/details/ublock/)
-    - [Thunderbird Add-ons ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
+    - [Thunderbird 附加组件 ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
     - [下载安装包](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [构建指南（针对开发者）](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
 - [工具栏图标](./工具栏图标)
