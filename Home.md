@@ -6,9 +6,10 @@
 - 安装渠道：
     - [Firefox 附加组件中心 ↗︎](https://addons.mozilla.org/firefox/addon/ublock-origin/)
     - [Chrome 网上商店 ↗︎](https://chrome.google.com/webstore/detail/µblock/cjpalhdlnbpafiamejdnhcphjbkeiagm)
-    - [Opera 商店 ↗︎](https://addons.opera.com/en-gb/extensions/details/ublock/)
     - [Microsoft Edge 外接程序 ↗︎](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak)
-- [下载安装包](https://github.com/gorhill/uBlock/tree/master/dist#install)
+    - [Opera 商店 ↗︎](https://addons.opera.com/en-gb/extensions/details/ublock/)
+    - [Thunderbird Add-ons ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
+    - [下载安装包](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [构建指南（针对开发者）](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
 - [工具栏图标](./工具栏图标)
 - [弹出界面](./快速指南：弹出界面)
