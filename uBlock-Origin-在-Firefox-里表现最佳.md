@@ -2,10 +2,13 @@
 
 ### 解除隐藏 CNAME
 
-通过使用 [CNAME record](https://en.wikipedia.org/wiki/CNAME_record) 解除伪装为第一方的第三方服务器。这个功能使得 Firefox 里的 uBO 在屏蔽第三方跟踪器方面，相较于其他浏览器或广告过滤工具，最为高效。
+通过 [CNAME record](https://en.wikipedia.org/wiki/CNAME_record) 解除伪装为第一方的第三方服务器。这个功能使得 Firefox 里的 uBO 在屏蔽第三方跟踪器方面，相较于其他浏览器或广告过滤工具，最为高效。
 
 ![c](https://user-images.githubusercontent.com/585534/103416937-b623c400-4b56-11eb-8e94-b4851a2248b7.png)
-<br>暗绿/暗红色的柱状分别表示 Firefox 里 uBO 支持解除隐藏 CNAME 前后的屏蔽能力。<br>来源：[_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/)，来自[Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)，发布于 2020 年 8 月。
+
+暗绿/暗红色的柱状分别表示 Firefox 里 uBO 支持解除隐藏 CNAME 前后的屏蔽能力。
+
+来源：[_"Characterizing CNAME Cloaking-Based Tracking on the Web"_](https://blog.apnic.net/2020/08/04/characterizing-cname-cloaking-based-tracking/)，来自 [Asia Pacific Network Information Centre](https://www.apnic.net/about-apnic/)，发布于 2020 年 8 月。
 
 ### HTML 过滤
 
@@ -17,25 +20,25 @@
 
 浏览器启动时，Firefox 会等待 uBO 准备好并从已打开的标签页屏蔽网络请求。
 
-但基于 Chromium 的浏览器却并非如此。跟踪器和广告可能在 uBO 启动前就找到钻入已打开标签页的办法，而在 Firefox 里它们都被正确屏蔽了。
+但对于 Chromium 类浏览器却并非如此。跟踪器和广告可能在 uBO 启动前就钻入已打开的标签页，而在 Firefox 里它们都被正确屏蔽了。
 
 能够在浏览器启动前就可靠屏蔽对使用默认拒绝模式屏蔽第三方资源和 JavaScript 来说尤为重要。
 
-uBO 提供了一项设置（默认关闭），可暂时减轻该问题对 Chromium 类浏览器的影响，请参见[_暂停网络活动直至所有规则列表都被载入_](./控制面板的“规则列表”版块#暂停网络活动直至所有规则列表都被载入)。
+uBO 提供了一项设置（默认关闭），可暂时减轻该问题对 Chromium 类浏览器的影响，请参见[_暂停网络活动直至所有规则列表都被载入_](./控制面板的“规则列表”版块#暂停网络活动直至所有规则列表都被载入)。但该设置不是 100% 有效，有时候会有遗漏。
 
 ### 预读取
 
-预读取功能默认已被 uBO 禁用，Firefox 也能很可靠地阻止其生效，但基于 Chromium 的浏览器却做不到。
+预读取功能默认已被 uBO 禁用，Firefox 也能很可靠地阻止其生效，但 Chromium 类浏览器却做不到。
 
-基于 Chromium的浏览器在决定是否禁止预读取功能是方面，给予网站的优先级高于用户设置。
+Chromium 类浏览器在决定是否禁止预读取功能是方面，给予网站的优先级高于用户设置。
 
-参见[关于 _“禁止预读取”_ 的文档](./控制面板的“设置”版块#禁止预读取)。
+参考文档：[禁止预读取](./控制面板的“设置”版块#禁止预读取)。
 
 ### WebAssembly
 
-Firefox 版本的 uBO 利用 WebAssembly 代码作为核心过滤机制的代码路径。但基于 Chromium 的浏览器却并非如此，因为它需要在扩展的 manifest 获取额外的权限，与在 Chrome 网上商店发布本扩展引起摩擦。
+Firefox 版本的 uBO 使用 WebAssembly 代码作为核心过滤机制的代码路径。但 Chromium 类浏览器却并非如此，因为它需要在扩展的 manifest 获取额外的权限，与 Chrome 网上商店发布本扩展会起冲突。
 
-更多信息请参见：<https://github.com/WebAssembly/content-security-policy/issues/7#issuecomment-441259729>
+更多信息：<https://github.com/WebAssembly/content-security-policy/issues/7#issuecomment-441259729>
 
 ### 存储压缩
 
