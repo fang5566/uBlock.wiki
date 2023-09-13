@@ -18,7 +18,7 @@ Chrome 商店里有这么一个扩展：Web Protector - Reliable Phishing Protec
 
 对于你访问的**每个**网页，你可以看到 Web Protector 会发送后台网络请求到 `webovernet.com`：
 
-![c](https://cloud.githubusercontent.com/assets/585534/8253895/fe92dd8c-1661-11e5-9134-5c2b9159a57c.png)
+![uBlock Origin 的记录台，显示每次访问一个网站都会有网络请求发送到 webovernet.com](https://cloud.githubusercontent.com/assets/585534/8253895/fe92dd8c-1661-11e5-9134-5c2b9159a57c.png)
 
 ***
 
@@ -28,6 +28,6 @@ Chrome 商店里有这么一个扩展：Web Protector - Reliable Phishing Protec
 - 代码遵循何种许可协议？
 - 是否有自己的服务器？
 - 扩展在后台发送何种网络请求？
-    - uBlock Origin 的记录台允许你查看所有后台网络请求，包括扩展本身（例如更新过滤规则列表时连到 Github）的请求。
+    - uBlock Origin 的记录台允许你查看自身的[后台网络请求](https://github.com/uBlockOrigin/uBlock-issues/wiki/Behind-the-scene-network-requests)（主要是更新过滤规则列表时连到 Github的请求）。
 - 扩展是怎么通过自己来赚钱的？
     - 这是为了帮助你充分了解扩展作者的兴趣和你的兴趣是相近还是相左。
