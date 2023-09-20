@@ -1,3 +1,5 @@
+* [入门](https://github.com/fang5566/uBlock/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E7%AE%80%E5%8D%95%E7%89%88%EF%BC%89)
+
 - [本维基的英文原版: Original Wiki](https://github.com/gorhill/uBlock/wiki)
 - [更新日志](https://github.com/gorhill/uBlock/releases) / [0.8.2.1 - 0.2.0.0 的 fork 版本](https://github.com/uBlock-LLC/uBlock/releases?after=0.8.2.2) / [0.1.4.8 及以下的 fork 版本](https://github.com/gorhill/uBlock/wiki/Change-log)
 - [权限](./权限)
