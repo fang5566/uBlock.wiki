@@ -16,7 +16,7 @@
 
 例如它允许 HTML 文档中的特定标签（tag）在被浏览器解析和执行以前就将其移除，其他浏览器则没有可靠方式能做到。这项功能所需的 [`webRequest.filterResponseData()`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/filterResponseData) API，目前只有 Firefox 能提供。
 
-### Response body 过滤
+### 响应本体（Response body）过滤
 
 参见 [Implement network filter option `replace=`](https://github.com/gorhill/uBlock/commit/7c3e060c01)>
 
