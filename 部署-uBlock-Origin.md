@@ -7,7 +7,7 @@
 
 ### 自定义设置
 
-管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。
+管理员可以强制已部署的 uBlock Origin("uBO") 套用特定的配置。在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。请注意配置变更后 Chromium 浏览器首次启动时管理存储并不会准备就绪，有时候浏览器最多需要三次重新启动设置才会生效，参见 [#1547](https://github.com/uBlockOrigin/uBlock-issues/issues/1547)、[#1608](https://github.com/uBlockOrigin/uBlock-issues/issues/1608)。
 
 根据需求新增单独的设置，参见[“部署 uBlock Origin：配置”](./部署-uBlock-Origin：配置)。
 
