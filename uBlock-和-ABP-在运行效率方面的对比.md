@@ -1,3 +1,9 @@
+**注意**：本文内的数据收集于 2015 年，并不是最新的（而[_打开网页后增加的内存占用值_ 这段](#打开网页后增加的内存占用值) 数据还值得参考）。
+
+所有内容过滤器的代码库这些年已经发生了很大的变化。然而，在[近期基准测试](https://www.debugbear.com/blog/chrome-extension-performance-2021#how-do-ad-blockers-and-privacy-tools-affect-browser-performance)中，与拥有类似功能和能力的内容过滤器相比，uBO 在内存和 CPU 效率方面仍然是最出色的。
+
+---
+
 本文从多个角度图文对比两者的运行效率。每个扩展都是单独安装测试，不启用其他扩展。基准测试运行于 64 位 Linux Mint 的 Chromium 浏览器。
 
 - [自身内存占用值](#自身内存占用值)
