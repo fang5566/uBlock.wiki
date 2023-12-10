@@ -1,1 +1,0 @@
-[维基首页](https://github.com/fang5566/uBlock/wiki/)
