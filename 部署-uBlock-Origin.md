@@ -14,7 +14,6 @@
 对于 **Chrome**，参见 <http://www.chromium.org/administrators/configuring-policy-for-extensions>。
 
 <details><summary>下面已弃用的方法，可以的话尽量避免使用</summary>
-
 在启动期间，uBO 会查找一个名为 `adminSettings` 的设置，如果有找到，则会使用管理员指定的设置来解析、提取和覆盖用户自己的设置。请注意配置变更后 Chromium 浏览器首次启动时管理存储并不会准备就绪，有时候最多需要三次重新启动浏览器，设置才会生效，参见 [#1547](https://github.com/uBlockOrigin/uBlock-issues/issues/1547)、[#1608](https://github.com/uBlockOrigin/uBlock-issues/issues/1608)。
 
 `adminSettings` 的内容相当直观：根据你的需要为你的用户配置好 uBO，接着使用 _设置_ 版块的_“备份到文件”_ 功能创建一个备份。现在你可以使用一个文本编辑器打开这个备份文件，删除所有你不想覆盖的设置项，并注意以一个有效的 JSON 文件作为结尾（注意使用逗号结尾等）。用户侧其余的设置项就将被覆盖。
@@ -30,6 +29,7 @@
 现在，这个 JSON 对象可以用作 `adminSettings` 的值了。
 
 对于通过 **Google Workspace** 管理 **Chrome**，你可以使用这个 [apps-script](https://github.com/Landsil/apps_script--GoogleWorkspace-API/blob/master/uBlock_Origin_GSuite_policy.gs) 生成一份策略 JSON，以便为所有指定用户修改受信任的站点。
+</details>
 
 ### 修改内置规则列表的内容
 
