@@ -1,7 +1,7 @@
 我不是很清楚管理员要做的事，所以我会让更在行的人来指导你：
 - 通过 [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504) 来[管理 Google Chrome 的广告屏蔽和安全功能](https://decentsecurity.com/enterprise/#/ublock-for-google-chrome-deployment/) 
 - 通过 [John](https://www.winsysadminblog.com/about-me/) 来[使用组策略部署企业内的 Firefox（含有 uBlock Origin、HTTPS Everywhere 和 Privacy Badger）](https://www.winsysadminblog.com/2019/03/deploy-firefox-in-the-enterprise-with-ublock-origin-https-everywhere-and-privacy-badger-using-group-policy/) 
-- 通过 [Secjustice](https://twitter.com/secjuice) 来了解[如何为企业部署广告过滤工具](https://www.secjuice.com/how-to-deploy-adblocker-for-smbs/)
+- 通过 [Secjuice](https://twitter.com/secjuice) 来了解[如何为企业部署广告过滤工具](https://www.secjuice.com/how-to-deploy-adblocker-for-smbs/)
 - [指南：将 uBO 配置部署到 Microsoft Edge Chromium 和 Google Chrome - 老办法](https://www.reddit.com/r/uBlockOrigin/comments/o7q2ou/comment/h3cplhd/) ，来自[u/DefinitelyYou](https://www.reddit.com/user/DefinitelyYou)
 - [添加组策略模板，帮助配置 Windows 平台下的 Chrome、Edge 和 Firefox](https://github.com/gorhill/uBlock/pull/3865)
 
