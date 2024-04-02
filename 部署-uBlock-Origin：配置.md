@@ -1,4 +1,4 @@
-- 返回[“部署 uBlock Origin”](./部署-uBlock-Origin)
+返回[“部署 uBlock Origin”](./部署-uBlock-Origin)
 
 ***
 
