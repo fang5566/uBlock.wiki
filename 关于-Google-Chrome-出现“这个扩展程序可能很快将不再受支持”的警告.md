@@ -2,22 +2,22 @@
 
 ![a](https://github.com/user-attachments/assets/40c6c11f-aef5-4b97-ba2b-c63dc76f219e)
 
-原因是 Chrome 即将弃用对 [Manifest v2 的支持](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline) ，转而支持[Manifest v3](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)。
+原因是 Chrome 即将弃用对 [Manifest v2 的支持](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline)，转而支持 [Manifest v3](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)。
 
 uBO 是一款 Manifest v2 扩展，因此 Google Chrome 浏览器有此警告。而 uBO 又没有 Manifest v3 版本的扩展，浏览器进而会建议你使用其他扩展替代：
 
 ![b](https://github.com/user-attachments/assets/2dc9d217-5c52-441a-b406-e29180707df8)
 
-[uBO Lite (uBOL)](https://github.com/uBlockOrigin/uBOL-home) 是 uBO 的简化版，旨在尽最大努力将 uBO 所使用的过滤规则列表转换为适合 Manifest-v3 的方式，并专注于保证它的可靠性和效率与 2014 年 6 月首次发布的 uBO 一致。
+[uBO Lite (uBOL)](https://github.com/uBlockOrigin/uBOL-home) 是 uBO 的简化版，意在尽最大努力将 uBO 所使用的过滤规则列表转换为适合 Manifest-v3 的方式，并专注于保证它的可靠性和效率与 2014 年 6 月首次发布的 uBO 一致。
 
-However the focus on reliability and efficiency in a Manifest v3 environment meant having to sacrifice many features beyond those not possible within a Manifest v3 framework.
+然而，在 Manifest v3 环境中关注可靠性和效率就意味着不得不放弃 Manifest v3 框架内无法实现的功能之外的许多功能。
 
-See the [official uBOL FAQ webpage](https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ)) for more details about how uBOL compares to uBO.
+请查阅 [uBOL 官方 FAQ页面](https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ))，了解更多关于 UBOL 对比 uBO 的详细信息。
 
-Manifest v2 uBO will not be automatically replaced by Manifest v3 uBOL. uBOL is too different from uBO for it to silently replace uBO -- you will have to explicitly make a choice as to which extension should replace uBO according to your own prerogatives.
+Manifest v2 uBO 不会自动被 Manifest v3 uBOL 取代。uBOL 和 uBO 有很大的不同，并不会悄悄取代 uBO -- 你得根据自己的优先权明确选择哪个扩展来替代 uBO。
 
-Ultimately whether uBOL is an acceptable alternative to uBO is up to you, it's not a choice that will be made for you.
+最终 uBOL 是否能替代 uBO 取决于你，这个选择要由你来做出。
 
-### Will development of uBO continue?
+### uBO 还会继续开发吗？
 
-Yes, there are other browsers which are not deprecating Manifest v2.
+是的，还有其他浏览器没放弃 Manifest v2 呢。
