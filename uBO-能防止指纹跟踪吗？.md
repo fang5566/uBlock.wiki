@@ -15,7 +15,7 @@ uBO 可屏蔽与隐私/安全有关的内容，但主要目的并不是完全替
 - (05.2021) [More uBlock Options](https://github.com/uBlockOrigin/uBlock-issues/discussions/1752)
 - (05.2024) [Allow removing `Accept-CH` response headers](https://github.com/uBlockOrigin/uBlock-issues/issues/3230)
 
-因此没必要在 issue 跟踪器一遍又一遍创建重复的 issue，只需在已有的主题下继续讨论和分享观点就可以了，新开的主题会被标记为 `invalid` or `duplicate` 并关闭。
+因此没必要在 issue 跟踪器一遍又一遍创建重复的 issue，只需在已有的主题下继续讨论和分享观点就可以了，新开的主题会被标记为 `invalid` 或 `duplicate` 并关闭。
 
 不过，经过多年来大量的请求以后，作为特例，最近 uBO 实现了以下 2个小脚本：
 - (05.2023) [`spoof-css`](./Resources-Library#spoof-cssjs-) (related discussion: [Scriptlet to spoof CSS property value](https://github.com/uBlockOrigin/uBlock-issues/issues/2618) )
