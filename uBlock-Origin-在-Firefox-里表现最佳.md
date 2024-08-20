@@ -18,7 +18,7 @@
 
 ### 响应本体（Response body）过滤
 
-参见 [Implement network filter option `replace=`](https://github.com/gorhill/uBlock/commit/7c3e060c01)>
+参见 [Implement network filter option `replace=`](https://github.com/gorhill/uBlock/commit/7c3e060c01)。
 
 ### 浏览器启动
 
@@ -29,6 +29,8 @@
 能够在浏览器启动前就可靠屏蔽对使用默认拒绝模式屏蔽第三方资源和 JavaScript 来说尤为重要。
 
 uBO 提供了一项设置（默认关闭），可暂时减轻该问题对 Chromium 类浏览器的影响，请参见[_暂停网络活动直至所有规则列表都被载入_](./控制面板的“规则列表”版块#暂停网络活动直至所有规则列表都被载入)。但该设置不是 100% 有效，有时候会有遗漏。
+
+也可查阅相关讨论：[Blocking "early" requests is not possible](https://github.com/gorhill/uBlock/issues/1327)
 
 ### 预读取
 
