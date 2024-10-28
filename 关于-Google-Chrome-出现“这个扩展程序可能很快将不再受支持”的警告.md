@@ -20,4 +20,4 @@ Manifest v2 uBO 不会自动被 Manifest v3 uBOL 取代。uBOL 和 uBO 有很大
 
 ### uBO 还会继续开发吗？
 
-是的，还有其他浏览器没放弃 Manifest v2 呢。
+是的，还有其他浏览器没放弃 Manifest v2 呢，比如 [Firefox](https://blog.mozilla.org/addons/2024/03/13/manifest-v3-manifest-v2-march-2024-update/)。
